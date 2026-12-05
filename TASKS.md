@@ -28,6 +28,6 @@
 
 ## Later / optional
 - [ ] Watch the size of `data/catalogue.json` (about 25 MB estimated for 6.8k topics). If repository growth becomes a problem, trim descriptions or split the file.
-- [ ] Tune `refresh`: 400 per week re-checks every topic about every 17 weeks.
+- [ ] Tune `refresh`: 150 per daily run re-checks every topic about every 45 days.
 - [ ] Revisit the hoster table when Hydra Neo's source is published, or when the docs add Filesyard or FileKeeper.
 - [ ] Consider emitting `uriGroups` if Hydra documents it for source files.

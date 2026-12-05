@@ -22,9 +22,9 @@ on:
       refresh:
         description: "Unchanged topics re-checked this run, oldest first"
         required: false
-        default: "400"
+        default: "150"
   schedule:
-    - cron: "17 3 * * 1"   # weekly, Monday 03:17 UTC
+    - cron: "17 3 * * *"   # daily, 03:17 UTC
 
 permissions:
   contents: read
@@ -69,7 +69,7 @@ jobs:
           python -m hydra_sources build
           --max-minutes "${{ github.event.inputs.max_minutes || '300' }}"
           --max-topics "${{ github.event.inputs.max_topics || '0' }}"
-          --refresh "${{ github.event.inputs.refresh || '400' }}"
+          --refresh "${{ github.event.inputs.refresh || '150' }}"
 
       - name: Save resume checkpoint
         if: always()

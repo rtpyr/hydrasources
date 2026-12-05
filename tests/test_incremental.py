@@ -1,4 +1,4 @@
-"""Full-index coverage: bootstrap, resume, weekly refresh, stale removal."""
+"""Full-index coverage: bootstrap, resume, daily refresh, stale removal."""
 
 import json
 

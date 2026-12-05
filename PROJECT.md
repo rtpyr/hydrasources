@@ -1,7 +1,7 @@
 # Project: ZeiGames → Hydra download source
 
 ## Goal
-Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGames catalogue on GitHub Pages. Refresh it weekly and on demand. Publish only when at least 30 unique, fully valid downloads exist, and never invent links or entries. The owner has confirmed rights to all ZeiGames catalogue download links and to public hosting.
+Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGames catalogue on GitHub Pages. Refresh it daily and on demand. Publish only when at least 30 unique, fully valid downloads exist, and never invent links or entries. The owner has confirmed rights to all ZeiGames catalogue download links and to public hosting.
 
 ## Layout
 
@@ -23,7 +23,7 @@ Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGame
 | `data/validation-report.json` | Validation result, conversion report and catalogue audit from the last successful build |
 | `public/zeigames.json`, `public/index.html` | The GitHub Pages site |
 | `tests/` | Offline tests and real-page fixtures (CSRF tokens and IDs redacted) |
-| `.github/workflows/` | `build-source.yml` (manual, weekly, Pages), `tests.yml` |
+| `.github/workflows/` | `build-source.yml` (manual, daily, Pages), `tests.yml` |
 
 ## Data contracts
 
@@ -41,7 +41,7 @@ Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGame
 
 ## Known limits
 - The Hydra Neo client source is not public (`hydralauncher/hydra-neo` returns 404), so the hoster table follows the docs and the Electron client v4.4.3.
-- The first complete build takes about 3 hours at the polite delay, which fits in one Actions job. Later runs are incremental. Link health of unchanged topics is re-checked on a rotation of about 17 weeks at 400 topics per week.
+- The first complete build takes about 3 hours at the polite delay, which fits in one Actions job. Later runs are incremental. Link health of unchanged topics is re-checked on a rotation of about 45 days at 150 topics per daily run (about 5 minutes per run).
 - `uploadDate` is the topic's `datePublished`. When a game is updated, ZeiGames renames the topic, so it is re-scraped, but the publish date may stay the original one.
 - Title matching to Hydra's catalogue happens on Hydra's servers and has not been verified from here.
 
@@ -56,7 +56,7 @@ python -m venv .venv
 
 | Command | What it does |
 |---|---|
-| `build [--max-minutes M] [--max-topics N] [--refresh N]` | Updates the catalogue from the full index, then converts and validates. Defaults: 300 minutes, no topic cap, 400 refreshes. Writes `data/` and `public/zeigames.json` together, and only when every listed topic is covered and validation passes. |
+| `build [--max-minutes M] [--max-topics N] [--refresh N]` | Updates the catalogue from the full index, then converts and validates. Defaults: 300 minutes, no topic cap, 150 refreshes. Writes `data/` and `public/zeigames.json` together, and only when every listed topic is covered and validation passes. |
 | `build --from-catalogue FILE` | Rebuilds offline from a complete catalogue. |
 | `update` | Runs the incremental scrape into `build/checkpoint.json` only. Never publishes. |
 | `convert` / `validate` | Individual stages. `validate` exits with 1 when the source is invalid. |
@@ -83,7 +83,7 @@ Exit codes: 0 published; 1 validation failed (for example fewer than 30 valid do
 - No login and no captcha or challenge bypass.
 
 **GitHub Actions:**
-- `build-source.yml` runs weekly (Monday 03:17 UTC) or by hand, with inputs `max_minutes`, `max_topics` and `refresh`. Job limit is 350 minutes.
+- `build-source.yml` runs daily (03:17 UTC) or by hand, with inputs `max_minutes`, `max_topics` and `refresh`. Job limit is 350 minutes.
 - The checkpoint is restored from and saved to the Actions cache, even when a run fails.
 - On success the workflow commits `data/` and `public/zeigames.json`, then deploys `public/` to Pages.
 - On any failure nothing is committed or deployed, and the report and checkpoint are uploaded as an artifact.

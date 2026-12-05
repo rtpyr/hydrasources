@@ -53,7 +53,7 @@ class IndexShrunkError(FetchError):
 class UpdateSettings:
     max_topics: int = 0          # 0 = no count limit
     max_minutes: float = 300.0   # stop starting new topics after this; 0 = no limit
-    refresh: int = 400           # unchanged topics re-checked per run (oldest first)
+    refresh: int = 150           # unchanged topics re-checked per run (oldest first)
     checkpoint_every: int = 25
     limit: int = 0               # dev only: restrict the index to newest N (never publishable)
 
