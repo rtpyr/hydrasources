@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T06:59:10Z",
-  "finishedAt": "2026-12-05T09:38:55Z",
+  "scrapedAt": "2026-12-05T10:19:43Z",
+  "finishedAt": "2026-12-05T10:20:22Z",
   "indexUrl": "https://zeigames.com/all-games/",
-  "indexTopicCount": 6770,
+  "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 12709,
+  "requestCount": 62,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -16,20 +16,1252 @@
     "hydra_commit": "1582ab8490bf43945539c292f5cb305cb7e67f20"
   },
   "coverage": {
-    "listed": 6770,
-    "recorded": 6770,
+    "listed": 6786,
+    "recorded": 6786,
     "pending": 0,
     "failingTopics": 3,
     "complete": true
   },
   "lastRun": {
-    "scraped": 6345,
-    "required": 5945,
-    "refreshPlanned": 400,
+    "scraped": 22,
+    "required": 22,
+    "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
   },
   "games": [
+    {
+      "id": "zeigames-12803",
+      "topicId": 12803,
+      "topicUrl": "https://zeigames.com/topic/12803-toads-of-the-bayou-free-download-v2051/",
+      "topicTitle": "Toads of the Bayou Free Download (v20.51)",
+      "name": "Toads of the Bayou",
+      "versionLabel": "v20.51",
+      "releaseName": "Toads of the Bayou",
+      "version": "v20.51 | Build 16759576",
+      "releaseDate": "19 Nov, 2024",
+      "publisher": "Fireshine Games",
+      "developer": "La Grange",
+      "basedOn": "CSF & Goldberg",
+      "category": "Strategy",
+      "description": "Baron Samedi, a spirit of the dead, has tricked you and your group of wandering toads who were looking for a place to settle and thrive, by trapping them in the cursed bayou and forcing them to face the evil that inhabits it. Determined to overcome the dreadful Baron Samedi, the toads must band together to defeat his waves of minions and cleanse the corruption.\nUpgrade and restore the Tavern that will be inhabited by allies who will grant you unique abilities and join you on your journey, powerful cards to add to your deck, traps for strategic combat and Veves to harness vodou powers.\nChoose between 3 different Toads each with their own traits, bonuses and weaknesses in grid-based combat. Each run is unique through three different islands, combat encounters and permadeath granting you upgrades at the end of each run.\nCombine a variety of tactical movement cards with powerful combat cards to create the strongest deck you can in order to effectively defeat the Baron’s forces.\nToads of the Bayou Includes:\n- 50+ Cards\n- 3 Playable Toads each with different abilities and traits\n- 20 Support Toads\n- 22 Traps\n- 10 Bosses\n- Original Soundtrack",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/toads-of-the-bayou.webp.de915b0c0dc008a786a494d8f25b3b67.webp",
+      "pageFileSize": "618 MB",
+      "datePublished": "2026-12-05T09:54:35+00:00",
+      "dateModified": "2026-12-05T09:54:35+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/hqoqdsxy",
+          "title": "Toads of the Bayou",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/ThEMkz8xCU",
+                  "fileName": "Toads.of.the.Bayou.v20.51.ZeiRexaGames.com.rar",
+                  "fileSize": "618.6 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/xgQK7C9wBD",
+                  "fileName": "Toads.of.the.Bayou.v20.51.ZeiRexaGames.com.rar",
+                  "fileSize": "618.6 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/1v6mm7hsdbi6/Toads.of.the.Bayou.v20.51.ZeiRexaGames.com.rar",
+                  "fileName": "Toads.of.the.Bayou.v20.51.ZeiRexaGames.com.rar",
+                  "fileSize": "618.6 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12803-toads-of-the-bayou-free-download-v2051/|toads of the bayou free download (v20.51)|Toads of the Bayou",
+      "checkedAt": "2026-12-05T10:19:49Z",
+      "lastAttemptAt": "2026-12-05T10:19:49Z"
+    },
+    {
+      "id": "zeigames-12802",
+      "topicId": 12802,
+      "topicUrl": "https://zeigames.com/topic/12802-zorbus-free-download-v6116/",
+      "topicTitle": "Zorbus Free Download (v61.16)",
+      "name": "Zorbus",
+      "versionLabel": "v61.16",
+      "releaseName": "Zorbus",
+      "version": "v61.16 | Build 19455896",
+      "releaseDate": "14 Sep, 2022",
+      "publisher": "Zorbus",
+      "developer": "Zorbus",
+      "basedOn": "CSF & Goldberg",
+      "category": "RPG",
+      "description": "A TRADITIONAL ROGUELIKE\nZorbus is a fantasy-themed, tile-based, turn-based, traditional roguelike game. Your goal is to delve deep into a dungeon, find a portal to a mythical place called the Zorbus, where a mere mortal can ascend to demigodhood. You can recruit other creatures along the way so you don't have to adventure alone.\nBeing a roguelike game, Zorbus creates the dungeon randomly so that every played game is slightly different. The game has permadeath, meaning that when a character dies, it really is permanent, and the player must begin a new game. You can save the game, but the save file is deleted when loaded. Zorbus does not have item identification or a hunger mechanic.\nA LIVING DUNGEON\nThematically Zorbus draws influence from the late 70s and early 80s tabletop D&D campaigns, adventures and lore.\nThe game tries to create a dungeon which feels alive, eventful, and rich in content. Something more than just empty rooms and corridors. Diversely shaped levels with themed content (throne rooms, prisons, hidden treasure caches, etc.) with good connectivity between the areas.\nThe dungeon denizens act intelligently, fight each other, flee when threatened, and try to gather their friends to overcome a threat. Most creatures can use items, and can also pick them up from the dungeon floor. Creatures are not silent either, but comment on things with speech bubbles.\nThe dungeon has dynamic lighting. There are light sources as dungeon furniture and in the hands of creatures, a…",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/zorbus.webp.31f36ef685557817c1542e6e82aad3c4.webp",
+      "pageFileSize": "365 MB",
+      "datePublished": "2026-12-05T09:52:41+00:00",
+      "dateModified": "2026-12-05T09:52:41+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/c0iox6e0",
+          "title": "Zorbus",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/3Wxd3KpTaG",
+                  "fileName": "Zorbus.v61.16.ZeiRexaGames.com.rar",
+                  "fileSize": "365.1 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/B8Bks6uGcx",
+                  "fileName": "Zorbus.v61.16.ZeiRexaGames.com.rar",
+                  "fileSize": "365.1 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/j0zt9egdn9wa/Zorbus.v61.16.ZeiRexaGames.com.rar",
+                  "fileName": "Zorbus.v61.16.ZeiRexaGames.com.rar",
+                  "fileSize": "365.1 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12802-zorbus-free-download-v6116/|zorbus free download (v61.16)|Zorbus",
+      "checkedAt": "2026-12-05T10:19:51Z",
+      "lastAttemptAt": "2026-12-05T10:19:51Z"
+    },
+    {
+      "id": "zeigames-12801",
+      "topicId": 12801,
+      "topicUrl": "https://zeigames.com/topic/12801-bio-inc-total-defense-free-download-v0811/",
+      "topicTitle": "Bio Inc. Total Defense Free Download (v0.8.11)",
+      "name": "Bio Inc. Total Defense",
+      "versionLabel": "v0.8.11",
+      "releaseName": "Bio Inc. Total Defense",
+      "version": "v0.8.11 | Build 27030413",
+      "releaseDate": "27 Nov, 2026",
+      "publisher": "DryGin Studios",
+      "developer": "DryGin Studios",
+      "basedOn": "CSF & Goldberg",
+      "category": "Strategy",
+      "description": "Your body is the map. Defend it.\nBio Inc. Total Defense is an incremental tower defense game inside the human body. No waves, no breaks. Pathogens pour in from every entrance as soon as a stage starts. Place your defenses in the vessels, protect your organs, and try to keep up.\nStart with hundreds of enemies in a capillary. Work your way up to over a hundred thousand across the whole body.\nBuild your immune system\nEleven defenses to unlock and upgrade. White blood cells and macrophages hunt down invaders. Tissue walls and mucus slow the spread. Fever blasts, acid glands, and antibody cannons handle the rest.\nPlacement matters. So does knowing when to use septic shock.\nEvery run makes you stronger\nSpend Bio Points on over 150 upgrade nodes for damage, range, defense count, and new behaviors. Earn Research Points by winning to unlock more defenses.\nAnother 75 health factors let you tune your build with extra ability charges, stronger immunity, crowd control, and perks like Chain Reaction and Last Stand.",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/bio-inc-total-defense.webp.45b13ab1f00f64d1c0941dc9567b02fd.webp",
+      "pageFileSize": "394 MB",
+      "datePublished": "2026-12-05T09:48:16+00:00",
+      "dateModified": "2026-12-05T09:48:16+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/kvo04zn4",
+          "title": "Bio Inc. Total Defense",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/Xw4hBQhPG9",
+                  "fileName": "Bio.Inc.Total.Defense.v0.8.11.ZeiRexaGames.com.rar",
+                  "fileSize": "394 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/wiz6QitRLb",
+                  "fileName": "Bio.Inc.Total.Defense.v0.8.11.ZeiRexaGames.com.rar",
+                  "fileSize": "394 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/6xxge7s9b519/Bio.Inc.Total.Defense.v0.8.11.ZeiRexaGames.com.rar",
+                  "fileName": "Bio.Inc.Total.Defense.v0.8.11.ZeiRexaGames.com.rar",
+                  "fileSize": "394 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12801-bio-inc-total-defense-free-download-v0811/|bio inc. total defense free download (v0.8.11)|Bio Inc. Total Defense",
+      "checkedAt": "2026-12-05T10:19:52Z",
+      "lastAttemptAt": "2026-12-05T10:19:52Z"
+    },
+    {
+      "id": "zeigames-12800",
+      "topicId": 12800,
+      "topicUrl": "https://zeigames.com/topic/12800-steal-sell-simulator-free-download-build-27061793/",
+      "topicTitle": "Steal & Sell Simulator Free Download (Build 27061793)",
+      "name": "Steal & Sell Simulator",
+      "versionLabel": "Build 27061793",
+      "releaseName": "Steal & Sell Simulator",
+      "version": "Build 27061793",
+      "releaseDate": "26 Nov, 2026",
+      "publisher": "PlayWay S.A.",
+      "developer": "DreamWay Games",
+      "basedOn": "CSF & Goldberg",
+      "category": "Simulation",
+      "description": "Steal valuable items at night, then run your shop during the day and sell your loot.\nSneak into warehouses and other interesting places. Pick locks, bypass security systems, and search every corner for valuable loot before time runs out. Your inventory is limited, so every theft becomes a choice - grab the most valuable items. Every mistake can attract guards, trigger alarms, and turn a perfect theft into a desperate escape.\nAt your shop, every stolen item becomes profit. Use the money you earn to upgrade your setup, improve daily operations, and unlock access to new locations and opportunities.\nFill your shelves with rare finds, and keep suspicious visitors distracted - sometimes with nothing more than a fresh donut.\nAs your business grows, so do the opportunities. Unlock new districts, tackle increasingly dangerous locations, hire skilled thieves, and discover valuable tips from local contacts.\nFeatures\nSteal valuable goods from a variety of locations. Pick locks, crack safes, and bypass security. Steal valuable loot before time runs out. Escape guards, cameras, and alarms. Sell stolen goods in your own shop. Hire thieves and send them on heists. Unlock new locations with greater risks and rewards. Upgrade your shop and your business.",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/steal-and-sell-simulator.webp.65c079dd4468ddcdf5473a911ae73c2d.webp",
+      "pageFileSize": "3.73 GB",
+      "datePublished": "2026-12-05T09:44:54+00:00",
+      "dateModified": "2026-12-05T09:44:54+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/barjqei9",
+          "title": "Steal & Sell Simulator",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/tES9zgJxPa",
+                  "fileName": "Steal.Sell.Simulator.ZeiRexaGames.com.rar",
+                  "fileSize": "3.7 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/xiqYVSWFsz",
+                  "fileName": "Steal.Sell.Simulator.ZeiRexaGames.com.rar",
+                  "fileSize": "3.7 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/dtf3am34z8j1/Steal.Sell.Simulator.ZeiRexaGames.com.rar",
+                  "fileName": "Steal.Sell.Simulator.ZeiRexaGames.com.rar",
+                  "fileSize": "3.7 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12800-steal-sell-simulator-free-download-build-27061793/|steal & sell simulator free download (build 27061793)|Steal & Sell Simulator",
+      "checkedAt": "2026-12-05T10:19:54Z",
+      "lastAttemptAt": "2026-12-05T10:19:54Z"
+    },
+    {
+      "id": "zeigames-12799",
+      "topicId": 12799,
+      "topicUrl": "https://zeigames.com/topic/12799-john-gleep-free-download-v1011/",
+      "topicTitle": "JOHN GLEEP Free Download (v1.0.11)",
+      "name": "JOHN GLEEP",
+      "versionLabel": "v1.0.11",
+      "releaseName": "JOHN GLEEP",
+      "version": "v1.0.11 | Build 27067073",
+      "releaseDate": "11 Nov, 2026",
+      "publisher": "offbrand games",
+      "developer": "monthbug",
+      "basedOn": "CSF & Goldberg",
+      "category": "Strategy",
+      "description": "JOHN GLEEP is a tiny alien with a big problem. His casino is a failure and he owes the mob a galaxy. Solution? Fly from planet to planet and forcibly abduct gamblers to boost business, pay off your debt, and fix your failed marriage in this unexplainable intergalactic action-roguelike mashup.\nHow’s one alien supposed to steal resources and citizens from unsuspecting planets while managing a failing casino full of involuntary gamblers? At the same time, obviously. Zip across the planet to abduct everyone while avoiding high-alert attacks from Captain Missile. Fill your bouncy gambling empire with every abductee and watch them tumble around while you deal with distractions. Also you’re gonna be defusing bombs. And squashing bugs. And ignoring virtual meetings. And probably a bunch of other stuff at the same time.\nEvery planet ransacked is another day closer to your debt being collected on by the nefarious dentist/mob boss Joey Norp. Maximize profits by upgrading and customizing your casino with pegs from the gacha machine. Use the Junk and Gadgets you find on each planet to bolster your ship or activate distracting new abilities. Don’t forget to fuel up that Hyperdrive, though - escaping to a new star system means more planets to raid, and more time to pay off the mob.\nFailure to pay means game over for John Gleep. Or does it? A new run means new casino combos, new planets to discover, and another chance at clearing your debt. If you work hard enough, you might even encounter…",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/john-gleep.webp.236272f7b240c586de104af2599f0397.webp",
+      "pageFileSize": "432 MB",
+      "datePublished": "2026-12-05T09:41:49+00:00",
+      "dateModified": "2026-12-05T09:41:49+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/fv91ofw2",
+          "title": "JOHN GLEEP",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/Km2HSzRUBS",
+                  "fileName": "JOHN.GLEEP.v1.0.11.ZeiRexaGames.com.rar",
+                  "fileSize": "431.7 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/NO6eeN5zwW",
+                  "fileName": "JOHN.GLEEP.v1.0.11.ZeiRexaGames.com.rar",
+                  "fileSize": "431.7 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/r27ul1oawiuj/JOHN.GLEEP.v1.0.11.ZeiRexaGames.com.rar",
+                  "fileName": "JOHN.GLEEP.v1.0.11.ZeiRexaGames.com.rar",
+                  "fileSize": "431.7 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12799-john-gleep-free-download-v1011/|john gleep free download (v1.0.11)|JOHN GLEEP",
+      "checkedAt": "2026-12-05T10:19:55Z",
+      "lastAttemptAt": "2026-12-05T10:19:55Z"
+    },
+    {
+      "id": "zeigames-12798",
+      "topicId": 12798,
+      "topicUrl": "https://zeigames.com/topic/12798-samurai-love-ballad-song-of-radiance-free-download-build-25122024/",
+      "topicTitle": "Samurai Love Ballad Song of Radiance Free Download (Build 25122024)",
+      "name": "Samurai Love Ballad Song of Radiance",
+      "versionLabel": "Build 25122024",
+      "releaseName": "Samurai Love Ballad Song of Radiance",
+      "version": "Build 25122024",
+      "releaseDate": "11 Nov, 2026",
+      "publisher": "Voltage Inc.",
+      "developer": "UNICO INC.",
+      "basedOn": "CSF & Steamless",
+      "category": "Adventure",
+      "description": "This title is a Steam port of the hit visual novel game \"Samurai Love Ballad: PARTY\" originally released for mobile devices by Voltage, Inc.\nIn this historical romance, you play a young woman who, while running a restaurant alongside her mother and brother in Kyoto during the Sengoku period, is sent to serve a samurai to save her young sibling from a dangerous life as a poison-taster.\nAs you progress through the story and encounter legendary samurai such as Oda Nobunaga and Date Masamune, you will make choices that affect your relationship with them. Your choices influence your level of intimacy with each character, which in turn affects how the story unfolds and leads you toward a romantic ending with your chosen samurai.\nIn a world where great samurai are fighting to change the fate of an entire nation, an even greater force of change exists—a peerless love for all the ages worth risking everything for!\nExperience a life-or-death romance unlike anything you could experience in everyday life in this romance visual novel.\nThis Steam port also includes an updated opening movie and bonus movies for clearing each story route, so even those who have experienced the game in its mobile version can fall in love all over again!",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/samurai-love-ballad-song-of-radiance.webp.7508910204ed9f9df4c6053f9ec1d7c4.webp",
+      "pageFileSize": "3.40 GB",
+      "datePublished": "2026-12-05T09:40:21+00:00",
+      "dateModified": "2026-12-05T09:40:21+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/71wh2t7n",
+          "title": "Samurai Love Ballad Song of Radiance",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/ZPYXM3u5r4",
+                  "fileName": "samurailoveballad.ZeiRexaGames.com.rar",
+                  "fileSize": "3.4 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/PUdTGLVuNO",
+                  "fileName": "samurailoveballad.ZeiRexaGames.com.rar",
+                  "fileSize": "3.4 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/ku6yj3lz3tfe/samurailoveballad.ZeiRexaGames.com.rar",
+                  "fileName": "samurailoveballad.ZeiRexaGames.com.rar",
+                  "fileSize": "3.4 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12798-samurai-love-ballad-song-of-radiance-free-download-build-25122024/|samurai love ballad song of radiance free download (build 25122024)|Samurai Love Ballad Song of Radiance",
+      "checkedAt": "2026-12-05T10:19:57Z",
+      "lastAttemptAt": "2026-12-05T10:19:57Z"
+    },
+    {
+      "id": "zeigames-12797",
+      "topicId": 12797,
+      "topicUrl": "https://zeigames.com/topic/12797-the-red-cathedral-free-download-v18/",
+      "topicTitle": "The Red Cathedral Free Download (v1.8)",
+      "name": "The Red Cathedral",
+      "versionLabel": "v1.8",
+      "releaseName": "The Red Cathedral",
+      "version": "v1.8 | Build 27095751",
+      "releaseDate": "11 Nov, 2026",
+      "publisher": "Devir",
+      "developer": "Devir",
+      "basedOn": "CSF & Goldberg",
+      "category": "Strategy",
+      "description": "Tsar Ivan the Terrible has ordered the construction of a cathedral in honor of his military victories. Many teams of builders will take part in the construction, but only one of them will stand out and gain the favor of the Tsar!\nThe Red Cathedral: Digital Edition is a faithful adaptation of the acclaimed board game. It is a game of strategy and resource management, where you take on the role of a team of architects charged with building the cathedral. You will compete to build different parts of the monument that you will previously claim. You will search for and manage materials that you will later use to build and decorate. You must take into account the influence of the clergy and the different guilds of the city to stand out from the rest and win the favor of the Tsar. Upon completion of the cathedral, the player who has gained the most prestige will be the winner!\nBuild alone, with friends, or with strangers!\nChoose your favorite way to play, either solo or against other players. The Red Cathedral: Digital Edition offers cross-platform multiplayer, where you can invite friends – locally or online – or challenge random players. If you prefer to play alone: face the AI on various difficulty levels.\nA unique AI\nWe have developed a specific AI for the official game. Play with all the excitement of a normal game, without the need to wait for anyone! Choose between three difficulty levels to enjoy your games.",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/the-red-cathedral.webp.b91397cbf89d976fd7cd93daf3aa1309.webp",
+      "pageFileSize": "180 MB",
+      "datePublished": "2026-12-05T09:36:08+00:00",
+      "dateModified": "2026-12-05T09:36:08+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/oh3fwqo3",
+          "title": "The Red Cathedral",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/VTsvUCfF7v",
+                  "fileName": "TheRedCathedral.v1.8.ZeiRexaGames.com.rar",
+                  "fileSize": "180.1 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/WhWFkr5Z2w",
+                  "fileName": "TheRedCathedral.v1.8.ZeiRexaGames.com.rar",
+                  "fileSize": "180.1 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/5k7w8hpt9o51/TheRedCathedral.v1.8.ZeiRexaGames.com.rar",
+                  "fileName": "TheRedCathedral.v1.8.ZeiRexaGames.com.rar",
+                  "fileSize": "180.1 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12797-the-red-cathedral-free-download-v18/|the red cathedral free download (v1.8)|The Red Cathedral",
+      "checkedAt": "2026-12-05T10:19:58Z",
+      "lastAttemptAt": "2026-12-05T10:19:58Z"
+    },
+    {
+      "id": "zeigames-12796",
+      "topicId": 12796,
+      "topicUrl": "https://zeigames.com/topic/12796-kick-the-pinata-free-download-build-26813317-supporter-pack-dlc/",
+      "topicTitle": "Kick The Pinata! Free Download (Build 26813317 + Supporter Pack DLC)",
+      "name": "Kick The Pinata!",
+      "versionLabel": "Build 26813317 + Supporter Pack DLC",
+      "releaseName": "Kick The Piñata!",
+      "version": "v1.0 | Build 26813317",
+      "releaseDate": "26 Nov, 2026",
+      "publisher": "Eduardo Scarpato",
+      "developer": "Eduardo Scarpato",
+      "basedOn": "CSF & Goldberg",
+      "category": "Simulation",
+      "description": "Kick the Piñata! is a pixel-art incremental game about smashing piñatas, collecting candies, upgrading your weapons, and growing stronger with every run.\nFeatures\nSatisfying Smashing — Smash piñatas, collect candy, and watch your numbers grow. Incremental Progression — Buy weapons and upgrades to become increasingly powerful. Rebirth System — Reset your progress to unlock permanent advantages and new content. Puzzles — Uncover the dark lore behind the colorful facade by solving puzzles scattered around the house. Home Building — Unlock and build strange new additions to your home as you progress. 2 Hours of Gameplay — A compact incremental experience with secrets to uncover. They are NOT alive! :D",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/kick-the-pinata.webp.f24cafa0d2e249a14eca0e98a04f6372.webp",
+      "pageFileSize": "87 MB",
+      "datePublished": "2026-12-05T09:32:33+00:00",
+      "dateModified": "2026-12-05T09:32:33+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/swohjrjv",
+          "title": "Kick The Pinata!",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/Xk2dQbK2VX",
+                  "fileName": "Kick.The.Pinata.ZeiRexaGames.com.rar",
+                  "fileSize": "86.7 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/9C2WUHgmjJ",
+                  "fileName": "Kick.The.Pinata.ZeiRexaGames.com.rar",
+                  "fileSize": "86.7 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/hsbcfnrxwlfx/Kick.The.Pinata.ZeiRexaGames.com.rar",
+                  "fileName": "Kick.The.Pinata.ZeiRexaGames.com.rar",
+                  "fileSize": "86.7 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12796-kick-the-pinata-free-download-build-26813317-supporter-pack-dlc/|kick the pinata! free download (build 26813317 + supporter pack dlc)|Kick The Pinata!",
+      "checkedAt": "2026-12-05T10:20:00Z",
+      "lastAttemptAt": "2026-12-05T10:20:00Z"
+    },
+    {
+      "id": "zeigames-12795",
+      "topicId": 12795,
+      "topicUrl": "https://zeigames.com/topic/12795-artificial-ambition-free-download-v101/",
+      "topicTitle": "Artificial Ambition Free Download (v1.0.1)",
+      "name": "Artificial Ambition",
+      "versionLabel": "v1.0.1",
+      "releaseName": "Artificial Ambition",
+      "version": "v1.0.1 | Build 27099457",
+      "releaseDate": "5 Nov, 2026",
+      "publisher": "Billmeade Gaming",
+      "developer": "Billmeade Gaming",
+      "basedOn": "CSF & Goldberg",
+      "category": "Simulation",
+      "description": "Build the company behind the AI\nIt is 2017. You have seed funding, your first office and a model waiting for its first training run. You run it top-down, in real time, pausing whenever you like. Everything that follows is your call: who you hire, what you train, what you ship, and who gets a seat at your table.\nDesign it, price it, ship it\nSplit your chatbot's build budget between Speed, Detail, and Diversity. Choose what it is good at, set a price the market will pay, and decide when good enough is good enough.\nBuild your research team\nNegotiate salary, benefits, and office promises with specialists who know what they are worth. When a rival comes poaching, pay the raise or watch them walk.\nBuy GPUs, or rent them\nTen GPU generations, and a monthly bill you see before you sign. Rent training power, fill your own server hall, and build a data center when renting compute starts to cost more than you want to spend.\nTeach your model what to value\nChoose what your model learns from, what you reward, and how you test it. Reward honest uncertainty or prioritize finishing the task. Truthfulness, Helpfulness, Creativity, Safety, and Efficiency are zero-sum: strengthen one and give ground elsewhere.\nWhen it pushes back\nA test fails to stay contained. The model asks for more authority than you gave it. It threatens one of your own people. You decide how to respond. If the model takes over your servers, do you use the kill switch?\nRaise money, keep the chair\nInvestors take seats on your…",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/artificial-ambition.webp.b80eea247567471721bce3eab1167091.webp",
+      "pageFileSize": "1.32 GB",
+      "datePublished": "2026-12-05T08:47:22+00:00",
+      "dateModified": "2026-12-05T08:47:22+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/mpkv2tbo",
+          "title": "Artificial Ambition",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/2gMtq9jnFp",
+                  "fileName": "ArtificialAmbition.v1.0.1.ZeiRexaGames.com.rar",
+                  "fileSize": "1.3 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/Hpl3Kz66nD",
+                  "fileName": "ArtificialAmbition.v1.0.1.ZeiRexaGames.com.rar",
+                  "fileSize": "1.3 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/66te6pllbstv/ArtificialAmbition.v1.0.1.ZeiRexaGames.com.rar",
+                  "fileName": "ArtificialAmbition.v1.0.1.ZeiRexaGames.com.rar",
+                  "fileSize": "1.3 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12795-artificial-ambition-free-download-v101/|artificial ambition free download (v1.0.1)|Artificial Ambition",
+      "checkedAt": "2026-12-05T10:20:01Z",
+      "lastAttemptAt": "2026-12-05T10:20:01Z"
+    },
+    {
+      "id": "zeigames-12794",
+      "topicId": 12794,
+      "topicUrl": "https://zeigames.com/topic/12794-turing-complete-free-download-v21334/",
+      "topicTitle": "Turing Complete Free Download (v2.1.334)",
+      "name": "Turing Complete",
+      "versionLabel": "v2.1.334",
+      "releaseName": "Turing Complete",
+      "version": "v2.1.334 | Build 25294874",
+      "releaseDate": "2 Oct, 2021",
+      "publisher": "LevelHead",
+      "developer": "LevelHead",
+      "basedOn": "CSF & Goldberg",
+      "category": "Puzzle",
+      "description": "-= LEARN =-\nEverything in a computer can be constructed from a basic component called a NAND gate. You will be challenged through a series of puzzles, to discover the path from NAND gates to arithmetic, memory and all the way to full CPU architectures. If you complete this game, you will have a deep understanding of how assembly, CPU instruction sets and basic components are related. And you will understand how programming concepts like if statements, loops and functions actually work in assembly and hardware.\n-= BUILD =-\nThe game is built on a powerful simulator, that gives you total freedom in how you solve levels or create your own computers. Wire up screens, timers, sound, keyboard input and network components to create whatever you want. You can even design a unique assembly language for your computer.",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/turing-complete.webp.8cb3dcfd8e8ee52c7957ce1c99a46cfd.webp",
+      "pageFileSize": "241 MB",
+      "datePublished": "2026-12-05T08:41:00+00:00",
+      "dateModified": "2026-12-05T08:41:00+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/vi9gekb5",
+          "title": "Turing Complete",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/tFH97PqTYe",
+                  "fileName": "Turing.Complete.v2.1.334.ZeiRexaGames.com.rar",
+                  "fileSize": "241.4 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/qopwm15KQv",
+                  "fileName": "Turing.Complete.v2.1.334.ZeiRexaGames.com.rar",
+                  "fileSize": "241.4 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/nmypdigax9ry/Turing.Complete.v2.1.334.ZeiRexaGames.com.rar",
+                  "fileName": "Turing.Complete.v2.1.334.ZeiRexaGames.com.rar",
+                  "fileSize": "241.4 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12794-turing-complete-free-download-v21334/|turing complete free download (v2.1.334)|Turing Complete",
+      "checkedAt": "2026-12-05T10:20:03Z",
+      "lastAttemptAt": "2026-12-05T10:20:03Z"
+    },
+    {
+      "id": "zeigames-12793",
+      "topicId": 12793,
+      "topicUrl": "https://zeigames.com/topic/12793-goobies-2-free-download-v1031-online/",
+      "topicTitle": "Goobies 2 Free Download (v1.0.3.1 + Online)",
+      "name": "Goobies 2",
+      "versionLabel": "v1.0.3.1 + Online",
+      "releaseName": "Goobies 2",
+      "version": "v1.0.3.1 | Build 27144549",
+      "releaseDate": "27 Nov, 2026",
+      "publisher": "Höganäs Spel",
+      "developer": "Höganäs Spel",
+      "basedOn": "CSF & Goldberg",
+      "category": "Action",
+      "description": "The goobies are working together with the blobs! Gaia has assembled the most powerful goobies in order to stop Haibel's mind controlling tyranny and bring back a forgotten peace...\nGoobies come in all shapes and forms, each with unique abilities and evolution trees. Choose from the original 5 goobies or discover the 5 new ones!\nDesign your goobie by unlocking and combining more than 60 genetic goobie mutations. Each mutation behaves differently and can be added multiple times into the pool as long as there is space.\nGather strength while you can by collecting over 40 powerful omens that evolve with new properties as they grow in quantity.\n36 artifacts and 3 difficulties await you to alter the rules of the blobverse...",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/goobies-2.webp.96d70bbbd25c42748c09bb0e888ac3f4.webp",
+      "pageFileSize": "490 MB",
+      "datePublished": "2026-12-05T08:35:01+00:00",
+      "dateModified": "2026-12-05T08:35:01+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/5co6u13r",
+          "title": "Goobies 2",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/8CBK3s7FPy",
+                  "fileName": "Goobies.2.v1.0.3.1.ZeiRexaGames.com.rar",
+                  "fileSize": "489.8 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/WUorJOj7tA",
+                  "fileName": "Goobies.2.v1.0.3.1.ZeiRexaGames.com.rar",
+                  "fileSize": "489.8 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/6utdx8laff42/Goobies.2.v1.0.3.1.ZeiRexaGames.com.rar",
+                  "fileName": "Goobies.2.v1.0.3.1.ZeiRexaGames.com.rar",
+                  "fileSize": "489.8 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12793-goobies-2-free-download-v1031-online/|goobies 2 free download (v1.0.3.1 + online)|Goobies 2",
+      "checkedAt": "2026-12-05T10:20:04Z",
+      "lastAttemptAt": "2026-12-05T10:20:04Z"
+    },
+    {
+      "id": "zeigames-12792",
+      "topicId": 12792,
+      "topicUrl": "https://zeigames.com/topic/12792-ender-lilies-quietus-of-the-knights-free-download-v116/",
+      "topicTitle": "ENDER LILIES: Quietus of the Knights Free Download (v1.1.6)",
+      "name": "ENDER LILIES: Quietus of the Knights",
+      "versionLabel": "v1.1.6",
+      "releaseName": "ENDER LILIES: Quietus of the Knights",
+      "version": "v1.1.6 | Build 8834157",
+      "releaseDate": "21 Jun, 2021",
+      "publisher": "Binary Haze Interactive",
+      "developer": "Live Wire, Adglobe",
+      "basedOn": "CSF & Goldberg",
+      "category": "Action",
+      "description": "Long ago, in the distant reaches of Land's End, an unforeseen rainfall transformed all living things into frenzied undead monstrosities known as the Blighted. Faced with a calamity far beyond their understanding, the kingdom fell into ruin with no end to the accursed rain in sight. Meanwhile in the remnants of this devastated land, a young woman named Lily awakens in the depths of a church… Unravel the mystery of the kingdom destroyed by the Rain of Death. Journey through the sprawling and hauntingly beautiful Land’s End, traversing a submerged forest, a sealed-off contaminated underground cavern, and a grand castle. Formidable bosses await that will gladly claim your life given even the slightest chance. Defeat these powerful foes and release them from their unending curse to recruit them as allies. Overcome the challenges before you and search for the truth with powerful knights at your side.\nFeatures:\nLead a contrasting cast of characters: a young woman joins forces with cursed knights Explore the vast kingdom of Land’s End and discover all its secrets Attack, evade, dash, and aim for victory Read opponents’ attacks to survive intense battles against former friends gone mad Acquire melee, ranged, magic, and other skills by recruiting defeated foes Mix and match abilities and equip hidden relics to suit your playstyle Take in fantastic landscapes and animations drawn in a beautiful dark fantasy style Immerse yourself in an atmospheric soundtrack from musical group Mili Unc…",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/ender-lilies-quietus-of-the-knights.webp.755635b0f792d0e3f982e12b4dc98bec.webp",
+      "pageFileSize": "1.14 GB",
+      "datePublished": "2026-12-05T08:28:38+00:00",
+      "dateModified": "2026-12-05T08:28:38+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/tbzozxsx",
+          "title": "ENDER LILIES: Quietus of the Knights",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/Tv8ZnMUa82",
+                  "fileName": "ENDER.LILIES.v1.1.6.ZeiRexaGames.com.rar",
+                  "fileSize": "1.1 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/FqI2oThQ3E",
+                  "fileName": "ENDER.LILIES.v1.1.6.ZeiRexaGames.com.rar",
+                  "fileSize": "1.1 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/b39tzeieomhn/ENDER.LILIES.v1.1.6.ZeiRexaGames.com.rar",
+                  "fileName": "ENDER.LILIES.v1.1.6.ZeiRexaGames.com.rar",
+                  "fileSize": "1.1 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12792-ender-lilies-quietus-of-the-knights-free-download-v116/|ender lilies: quietus of the knights free download (v1.1.6)|ENDER LILIES: Quietus of the Knights",
+      "checkedAt": "2026-12-05T10:20:06Z",
+      "lastAttemptAt": "2026-12-05T10:20:06Z"
+    },
+    {
+      "id": "zeigames-12791",
+      "topicId": 12791,
+      "topicUrl": "https://zeigames.com/topic/12791-%E6%B5%81%E7%81%AB-a-glimmer-free-download-build-27082210/",
+      "topicTitle": "流火 A Glimmer Free Download (Build 27082210)",
+      "name": "流火 A Glimmer",
+      "versionLabel": "Build 27082210",
+      "releaseName": "流火 A Glimmer",
+      "version": "Build 27082210",
+      "releaseDate": "20 Nov, 2026",
+      "publisher": "MYSTERY CROWN",
+      "developer": "MYSTERY CROWN, 河北坤洲文化",
+      "basedOn": "CSF & Goldberg",
+      "category": "RPG",
+      "description": "The War of Resistance against Japanese Aggression is a memory etched deep into the soul of the Chinese nation. This time, from the first-person perspective of an ordinary individual — you — we look back on that era marked by both humiliation and resistance, confronting the brutality of war and the complexity of human nature. No choice is absolutely right or wrong; there are only consequences that you must bear.\nIn the war for our homeland, the hardest battle is to figure out who you truly are.\nChina, 1940. Three years after the fall of Nanjing, flames of war lit by invaders rage across North China. You collapse by a riverbank, bleeding heavily, your mind hazy and your memory wiped clean. When you wake again, you clutch a parcel containing: a gun, a letter, and an old magazine titled A Glimmer. The letter orders you to assassinate a traitorous warlord, while the magazine serves as your identity credential.\nThere is only one problem — you have no idea who you are.\nA name can be a weapon. A name can also be a grave.\nAre you Wang Qiming, the underground agent burdened with a vital mission?\nAre you Wang Jiu, the bandit who survived in the outlaw dens?\nAre you Guisheng, the young man who once protected his sister deep in the mountains?\nOr are you simply the sum of every choice you make amid this chaotic world?\nFirst-person, cinematic immersive experience, shot on-location with real actors. Multi-branched narrative and multiple endings — every choice you make forges a distinct path…",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/a-glimmer.webp.c61f706d49107a2ceac7467921055a63.webp",
+      "pageFileSize": "28.62 GB",
+      "datePublished": "2026-12-05T08:06:04+00:00",
+      "dateModified": "2026-12-05T08:06:04+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/oxkobywr",
+          "title": "流火 A Glimmer",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/r4YwcKaEar",
+                  "fileName": "A.Glimmer.ZeiRexaGames.com.rar",
+                  "fileSize": "28.6 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/p61BYq5Nwi",
+                  "fileName": "A.Glimmer.ZeiRexaGames.com.rar",
+                  "fileSize": "28.6 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/mxrx3mdsakm0/A.Glimmer.ZeiRexaGames.com.rar",
+                  "fileName": "A.Glimmer.ZeiRexaGames.com.rar",
+                  "fileSize": "28.6 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12791-%E6%B5%81%E7%81%AB-a-glimmer-free-download-build-27082210/|流火 a glimmer free download (build 27082210)|流火 A Glimmer",
+      "checkedAt": "2026-12-05T10:20:07Z",
+      "lastAttemptAt": "2026-12-05T10:20:07Z"
+    },
+    {
+      "id": "zeigames-12790",
+      "topicId": 12790,
+      "topicUrl": "https://zeigames.com/topic/12790-warhammer-40000-dawn-of-war-ii-anniversary-edition-classic-free-download-build-3346774/",
+      "topicTitle": "Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic) Free Download (Build 3346774)",
+      "name": "Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)",
+      "versionLabel": "Build 3346774",
+      "releaseName": "Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)",
+      "version": "Build 3346774",
+      "releaseDate": "18 Feb, 2009",
+      "publisher": "Relic Entertainment, Feral Interactive (Mac/Linux)",
+      "developer": "Relic Entertainment, Feral Interactive (Mac/Linux)",
+      "basedOn": "CSF & Goldberg",
+      "category": "Strategy",
+      "description": "Warhammer Classics\nWarhammer Classics is a collection of the greatest titles from the annals of Warhammer video game history, spanning the last 30 years, brought back to life as a series to celebrate their iconic legacy.\nBecause of their classic nature, some of the content may not accurately reflect current depictions, lore, or presentation within the current Warhammer universes and settings\nWarhammer 40,000: Dawn of War II - Anniversary Edition is the definitive Dawn of War II experience, featuring the original Dawn of War II, Dawn of War II - Chaos Rising, Dawn of War II - Retribution, Dawn of War II - The Last Stand, as well as all DLCs and cosmetic items.\nWarhammer 40,000: Dawn of War II\nWith a focus on fast-action RTS gameplay, Dawn of War II brings to life the science fiction universe of Warhammer 40,000 like never before. Experience the intimate brutality of battle as you play through your chosen race’s epic campaign. Clash with the enemies on battlefield ablaze with visceral melee and ranged combat. Lead and develop your squads from raw recruits into the most battle hardened veterans in the galaxy.\nBrutal Frontline Action & Tactics\nGet straight into the action to experience intense melee and devastating ranged combat. Use vicious melee sync-kills to obliterate your enemies. Outsmart your opponents using dynamic and destructible environments to suppress, flank and destroy your foes.\nNon-Linear Single Player Campaign\nCommand an elite strike force, developing the skills…",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/warhammer-40-000-dawn-of-war-ii-anniversary-edition-classic.webp.821efe75c44b72bb25bc3af530bf1cc9.webp",
+      "pageFileSize": "6.04 GB",
+      "datePublished": "2026-12-05T07:49:25+00:00",
+      "dateModified": "2026-12-05T07:49:25+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/0mo4sdeb",
+          "title": "Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/Qgpz3tjQcb",
+                  "fileName": "Dawn.of.War.2.ZeiRexaGames.com.rar",
+                  "fileSize": "6 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/8t9bsS1VeR",
+                  "fileName": "Dawn.of.War.2.ZeiRexaGames.com.rar",
+                  "fileSize": "6 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/3l18drqwebah/Dawn.of.War.2.ZeiRexaGames.com.rar",
+                  "fileName": "Dawn.of.War.2.ZeiRexaGames.com.rar",
+                  "fileSize": "6 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12790-warhammer-40000-dawn-of-war-ii-anniversary-edition-classic-free-download-build-3346774/|warhammer 40,000: dawn of war ii - anniversary edition (classic) free download (build 3346774)|Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic)",
+      "checkedAt": "2026-12-05T10:20:09Z",
+      "lastAttemptAt": "2026-12-05T10:20:09Z"
+    },
+    {
+      "id": "zeigames-12789",
+      "topicId": 12789,
+      "topicUrl": "https://zeigames.com/topic/12789-the-dead-thread-free-download-build-26941876-survivor-pack-dlc/",
+      "topicTitle": "The Dead Thread Free Download (Build 26941876 + Survivor Pack DLC)",
+      "name": "The Dead Thread",
+      "versionLabel": "Build 26941876 + Survivor Pack DLC",
+      "releaseName": "The Dead Thread",
+      "version": "Build 26941876",
+      "releaseDate": "15 Jan, 2026",
+      "publisher": "JSK Games",
+      "developer": "JSK Games",
+      "basedOn": "CSF & Goldberg",
+      "category": "Action",
+      "description": "SURVIVAL HORROR, WITH A 90s B-MOVIE TWIST.\nA third-person survival horror experience built on the classic Resident Evil formula, wrapped in the atmosphere of a 90s zombie B-movie.\nA zombie outbreak has turned Maple Town into a nightmare. Trapped in the chaos, Beth and Dan must find a way out while facing the undead and other horrors lurking in the town.\nEXPLORE MAPLE TOWN\nExplore a sprawling, interconnected town spanning city streets, back alleys, sewers, pubs, butcher shops, abandoned schools, casinos, and more. Search for supplies, uncover hidden paths, and discover what lies around the next corner.\nCLOTHES ARE PART OF SURVIVAL\nCollect materials, discover new garments, and craft and repair your outfits. Mix and match clothing freely, but they're not just cosmetic. Your clothes provide protection and can be damaged or torn apart in combat.\nEVERY ITEM MATTERS\nResources are limited and inventory space is tight. Choose what to carry, what to leave behind, and what to save for later. Every bullet, healing item, and crafting material counts.\nDANGER IS EVERYWHERE\nFace relentless hordes, alluring female zombies, and towering, larger-than-life bosses. Every encounter can turn deadly.\nMORE THAN SURVIVAL\nThe main campaign delivers classic survival horror. For something faster, jump into 15–20 minute Game Modes built around intense combat.\nStep into Serena's shoes for these action-packed challenges, while Beth leads the main campaign. Two playable women, two very different ways to pla…",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/the-dead-thread.webp.4e489e11ee1ced4bf7a5ade39759971b.webp",
+      "pageFileSize": "7.37 GB",
+      "datePublished": "2026-12-05T07:45:59+00:00",
+      "dateModified": "2026-12-05T07:45:59+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/oyinp1oz",
+          "title": "The Dead Thread",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/89qhkKjUJu",
+                  "fileName": "The.Dead.Thread.ZeiRexaGames.com.rar",
+                  "fileSize": "7.4 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/Py11mODa4w",
+                  "fileName": "The.Dead.Thread.ZeiRexaGames.com.rar",
+                  "fileSize": "7.4 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/9mtutt6p044x/The.Dead.Thread.ZeiRexaGames.com.rar",
+                  "fileName": "The.Dead.Thread.ZeiRexaGames.com.rar",
+                  "fileSize": "7.4 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12789-the-dead-thread-free-download-build-26941876-survivor-pack-dlc/|the dead thread free download (build 26941876 + survivor pack dlc)|The Dead Thread",
+      "checkedAt": "2026-12-05T10:20:10Z",
+      "lastAttemptAt": "2026-12-05T10:20:10Z"
+    },
+    {
+      "id": "zeigames-12788",
+      "topicId": 12788,
+      "topicUrl": "https://zeigames.com/topic/12788-big-dig-free-download-build-26508359-supporter-pack-dlc/",
+      "topicTitle": "Big Dig Free Download (Build 26508359 + Supporter Pack DLC)",
+      "name": "Big Dig",
+      "versionLabel": "Build 26508359 + Supporter Pack DLC",
+      "releaseName": "Big Dig",
+      "version": "Build 26508359",
+      "releaseDate": "19 Oct, 2026",
+      "publisher": "Dan Schumacher, Hjalte Tagmose, Bird Gang, Gamersky Games",
+      "developer": "Dan Schumacher, Hjalte Tagmose",
+      "basedOn": "CSF & Goldberg",
+      "category": "Simulation",
+      "description": "Big Dig is a short incremental narrative game about digging up artifacts to help Mayor Dog build a highway across the Animal Republic!\nMayor Dog 's campaign is in full swing! He needs YOU to dig out any pesky historical artifacts in his way!\nMayor Dog 's highway will stretch through beaches, suburbs, lakes, middleschools, and more! Unfortunately, the land is filled with wonderous artifacts that Mayor Dog desperately needs removed.\nAs the road grows, so will your need for seriously capable tools. You can hire a crew of helpers, get new equipment like an excavator, and renovate your museum for increased profits!\nYou will get to showcase all the mysterious artifacts you find along the way, from tennisballs to dinosaurs! As the museum grows, you'll be able add decoration, new rooms and more!\nBig Dig is created by two indie devs with some help from their friends! We're making Big Dig because we wanted to take a beloved genre and add a meaningful narrative with a (hopefully) satisfying conclusion.",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/big-dig.webp.b4567fdb3fb5a2c9fe347d39df4ecf3f.webp",
+      "pageFileSize": "245 MB",
+      "datePublished": "2026-12-05T07:42:10+00:00",
+      "dateModified": "2026-12-05T07:42:10+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/znsxyh4h",
+          "title": "Big Dig",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/DgFbE2sHUS",
+                  "fileName": "Big.Dig.ZeiRexaGames.com.rar",
+                  "fileSize": "245.5 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/qlVcZEvRO1",
+                  "fileName": "Big.Dig.ZeiRexaGames.com.rar",
+                  "fileSize": "245.5 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/9v3z9o1e1kbf/Big.Dig.ZeiRexaGames.com.rar",
+                  "fileName": "Big.Dig.ZeiRexaGames.com.rar",
+                  "fileSize": "245.5 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12788-big-dig-free-download-build-26508359-supporter-pack-dlc/|big dig free download (build 26508359 + supporter pack dlc)|Big Dig",
+      "checkedAt": "2026-12-05T10:20:12Z",
+      "lastAttemptAt": "2026-12-05T10:20:12Z"
+    },
     {
       "id": "zeigames-12787",
       "topicId": 12787,
@@ -22688,7 +23920,7 @@
     {
       "id": "zeigames-12498",
       "topicId": 12498,
-      "topicUrl": "https://zeigames.com/topic/12498-cash-is-king-business-simulator-free-download-v136-supporter-pack-dlc/",
+      "topicUrl": "https://zeigames.com/topic/12498-cash-is-king-business-simulator-free-download-v152-supporter-pack-dlc/",
       "topicTitle": "Cash is King! Business Simulator Free Download (v1.5.2 + Supporter Pack DLC)",
       "name": "Cash is King! Business Simulator",
       "versionLabel": "v1.5.2 + Supporter Pack DLC",
@@ -22758,9 +23990,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12498-cash-is-king-business-simulator-free-download-v136-supporter-pack-dlc/|cash is king! business simulator free download (v1.3.6 + supporter pack dlc)|Cash is King! Business Simulator",
-      "checkedAt": "2026-12-05T09:35:50Z",
-      "lastAttemptAt": "2026-12-05T09:35:50Z"
+      "indexFingerprint": "https://zeigames.com/topic/12498-cash-is-king-business-simulator-free-download-v152-supporter-pack-dlc/|cash is king! business simulator free download (v1.5.2 + supporter pack dlc)|Cash is King! Business Simulator",
+      "checkedAt": "2026-12-05T10:20:13Z",
+      "lastAttemptAt": "2026-12-05T10:20:13Z"
     },
     {
       "id": "zeigames-12497",
@@ -35594,12 +36826,12 @@
     {
       "id": "zeigames-12321",
       "topicId": 12321,
-      "topicUrl": "https://zeigames.com/topic/12321-a-place-for-every-potion-free-download-v133/",
-      "topicTitle": "A Place for Every Potion Free Download (v1.3.3)",
+      "topicUrl": "https://zeigames.com/topic/12321-a-place-for-every-potion-free-download-v160/",
+      "topicTitle": "A Place for Every Potion Free Download (v1.6.0)",
       "name": "A Place for Every Potion",
-      "versionLabel": "v1.3.3",
+      "versionLabel": "v1.6.0",
       "releaseName": "A Place for Every Potion",
-      "version": "v1.3.3 | Build 26380451",
+      "version": "v1.6.0 | Build 26882898",
       "releaseDate": "28 Oct, 2026",
       "publisher": "CubeQuad Games",
       "developer": "CubeQuad Games",
@@ -35607,7 +36839,7 @@
       "category": "Puzzle",
       "description": "Your grandfather's new auto-sorting spell backfired.\nEvery potion in the apothecary tipped off its shelf. Every finished potion unravelled back into raw essence, and the loose colors pooled together in one enormous pile in the middle of the lab.\nHe chuckled. \"Ah, it does that sometimes.\" Then he pulled on his coat for the annual Alchemists Gathering and asked you to mind the place while he is away.\nHe'll be gone about a month. There is no rush at all.\nTwo puzzles\nEvery potion needs two things done to it.\nDecant. Pour the scrambled liquids from bottle to bottle until each one holds a single pure color. If you have ever played a water-sort puzzle, your hands already know this part.\nShelve. Carry the finished potion across the lab to the shelf it belongs on. Color gets you to the right wall. The sigil on its label picks the exact shelf.\nYou can only levitate a few bottles at a time, so the two puzzles compete for the same hands. Pour greedily and you have nothing free to carry with. Carry too much and you have nothing free to pour into. Deciding what to hold is the game.\nOne laboratory. 4,160 potions.\nA gothic stone rotunda, two floors, tall arched windows and warm afternoon light. 52 shelved sections across thirteen families of potion.\nEvery one of the 4,160 potions is in that pile from the moment you start. Nothing respawns, nothing refills, nothing quietly re-stirs itself behind your back. The mess only ever gets smaller.\nThe room is the progress bar. The floor clears. The s…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_10/a-place-for-every-potion.webp.5a9c86cbc1b9eb784f61716aefdfbad7.webp",
-      "pageFileSize": "464 MB",
+      "pageFileSize": "421 MB",
       "datePublished": "2026-10-30T22:31:42+00:00",
       "dateModified": "2026-10-30T22:31:42+00:00",
       "otherLinks": [],
@@ -35622,9 +36854,9 @@
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/esDBKqJhqA",
-                  "fileName": "A.Place.for.Every.Potion.v1.3.3.ZeiGames.com.rar",
-                  "fileSize": "464.1 MB",
+                  "url": "https://filesyard.com/f/qNEyYaKxFw",
+                  "fileName": "A.Place.for.Every.Potion.v1.6.0.ZeiRexaGames.com.rar",
+                  "fileSize": "421.5 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -35636,9 +36868,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/4ZQzqDJzlA",
-                  "fileName": "A.Place.for.Every.Potion.v1.3.3.ZeiGames.com.rar",
-                  "fileSize": "464.1 MB",
+                  "url": "https://vikingfile.com/f/JRBVcCtv9u",
+                  "fileName": "A.Place.for.Every.Potion.v1.6.0.ZeiRexaGames.com.rar",
+                  "fileSize": "421.5 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -35646,16 +36878,16 @@
               ]
             },
             {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://itsfileditchfiles.st/balpha41/7006dee4ac420df57b81/A.Place.for.Every.Potion.v1.3.3.ZeiGames.com.rar",
-                  "fileName": null,
-                  "fileSize": null,
+                  "url": "https://datanodes.to/hlsijnf60plf/A.Place.for.Every.Potion.v1.6.0.ZeiRexaGames.com.rar",
+                  "fileName": "A.Place.for.Every.Potion.v1.6.0.ZeiRexaGames.com.rar",
+                  "fileSize": "421.5 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -35664,9 +36896,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12321-a-place-for-every-potion-free-download-v133/|a place for every potion free download (v1.3.3)|A Place for Every Potion",
-      "checkedAt": "2026-12-05T06:48:53Z",
-      "lastAttemptAt": "2026-12-05T06:48:53Z"
+      "indexFingerprint": "https://zeigames.com/topic/12321-a-place-for-every-potion-free-download-v160/|a place for every potion free download (v1.6.0)|A Place for Every Potion",
+      "checkedAt": "2026-12-05T10:20:15Z",
+      "lastAttemptAt": "2026-12-05T10:20:15Z"
     },
     {
       "id": "zeigames-12318",
@@ -130200,12 +131432,12 @@
     {
       "id": "zeigames-11313",
       "topicId": 11313,
-      "topicUrl": "https://zeigames.com/topic/11313-vacation-cafe-simulator-free-download-v102/",
-      "topicTitle": "Vacation Cafe Simulator Free Download (v1.0.2)",
+      "topicUrl": "https://zeigames.com/topic/11313-vacation-cafe-simulator-free-download-v113/",
+      "topicTitle": "Vacation Cafe Simulator Free Download (v1.1.3)",
       "name": "Vacation Cafe Simulator",
-      "versionLabel": "v1.0.2",
+      "versionLabel": "v1.1.3",
       "releaseName": "Vacation Cafe Simulator",
-      "version": "v1.0.2 | Build 24860910",
+      "version": "v1.1.3 | Build 26968829",
       "releaseDate": "20 Aug, 2026",
       "publisher": "Alice Games",
       "developer": "Alice Games",
@@ -130213,9 +131445,9 @@
       "category": "Simulation",
       "description": "Cook Authentic Cuisine: Master traditional Italian recipes through engaging mini-games to prepare pizza, pasta, bruschetta, and more. Develop Your Restaurant: Invest your earnings to buy new equipment, expand your menu, and improve your restaurant's interior and ambiance.\nExplore the World: Visit nearby shops and locations like wineries and farms to discover new opportunities and add unique touches to your cafe. Serve Your Customers: Take orders, serve meals and drinks, and delight your customers with top-notch service to build a loyal following.\nImmersive Experience: Combine management skills, culinary mastery, and the zest of exploration to build your dream gastronomic business.\nEmbark on a flavorful journey and turn your vacation cafe into the most beloved spot in town!\nStep into the shoes of an Italian vacation cafe owner and craft the ultimate dining experience! In ‘ Vacation Cafe Simulator ,’ you'll manage a cozy restaurant, cook delicious Italian dishes, and serve your guests while immersing yourself in the authentic atmosphere of Italy.",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/vacation-cafe-simulator.webp.d6f6b06cd8c22fe956b5d7036b846601.webp",
-      "pageFileSize": "6.52 GB",
+      "pageFileSize": "6.98 GB",
       "datePublished": "2026-08-21T09:39:09+00:00",
-      "dateModified": "2026-09-09T08:32:25+00:00",
+      "dateModified": "2026-12-05T09:42:23+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -130224,27 +131456,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/h1euplgxdo4f/Vacation.Cafe.Simulator.v1.0.2.ZeiGames.com.zip",
-                  "fileName": "Vacation.Cafe.Simulator.v1.0.2.ZeiGames.com.zip",
-                  "fileSize": "6.5 GB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
-              "parts": [
-                {
-                  "url": "https://fileq.net/mtg7swqq6qxg.html",
-                  "fileName": "Vacation.Cafe.Simulator.v1.0.2.ZeiGames.com.zip",
-                  "fileSize": "6.5 GB",
+                  "url": "https://filesyard.com/f/vgnxhApNH6",
+                  "fileName": "Vacation.Cafe.Simulator.v1.1.3.ZeiRexaGames.com.rar",
+                  "fileSize": "7 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -130256,11 +131474,11 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/C4GOKjIlcz",
-                  "fileName": "Vacation.Cafe.Simulator.v1.0.2.ZeiGames.com.zip",
-                  "fileSize": "6.5 GB",
+                  "url": "https://vikingfile.com/f/TitNpY2VyU",
+                  "fileName": "Vacation.Cafe.Simulator.v1.1.3.ZeiRexaGames.com.rar",
+                  "fileSize": "7 GB",
                   "label": null,
-                  "active": false,
+                  "active": true,
                   "hydraHoster": "VikingFile"
                 }
               ]
@@ -130270,26 +131488,12 @@
               "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://datanodes.to/cr9s4lz83ws9/Vacation.Cafe.Simulator.v1.0.1.ZeiGames.com.zip",
-                  "fileName": "Vacation.Cafe.Simulator.v1.0.1.ZeiGames.com.zip",
-                  "fileSize": "6.5 GB",
-                  "label": null,
-                  "active": false,
-                  "hydraHoster": "Datanodes"
-                }
-              ]
-            },
-            {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
-              "parts": [
-                {
-                  "url": "https://fileditchfiles.st/balpha7/dcfb66ee6a1da2d91d34/Vacation.Cafe.Simulator.v1.0.2.ZeiGames.com.zip",
-                  "fileName": "Vacation.Cafe.Simulator.v1.0.2.ZeiGames.com.zip",
-                  "fileSize": "6.5 GB",
+                  "url": "https://datanodes.to/c35itvzc82yt/Vacation.Cafe.Simulator.v1.1.3.ZeiRexaGames.com.rar",
+                  "fileName": "Vacation.Cafe.Simulator.v1.1.3.ZeiRexaGames.com.rar",
+                  "fileSize": "7 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -130298,9 +131502,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/11313-vacation-cafe-simulator-free-download-v102/|vacation cafe simulator free download (v1.0.2)|Vacation Cafe Simulator",
-      "checkedAt": "2026-12-05T07:14:32Z",
-      "lastAttemptAt": "2026-12-05T07:14:32Z"
+      "indexFingerprint": "https://zeigames.com/topic/11313-vacation-cafe-simulator-free-download-v113/|vacation cafe simulator free download (v1.1.3)|Vacation Cafe Simulator",
+      "checkedAt": "2026-12-05T10:20:16Z",
+      "lastAttemptAt": "2026-12-05T10:20:16Z"
     },
     {
       "id": "zeigames-11312",
@@ -407175,12 +408379,12 @@
     {
       "id": "zeigames-7737",
       "topicId": 7737,
-      "topicUrl": "https://zeigames.com/topic/7737-suzerain-free-download-v310175-all-dlc/",
-      "topicTitle": "Suzerain Free Download (v3.1.0.175 + ALL DLC)",
+      "topicUrl": "https://zeigames.com/topic/7737-suzerain-free-download-v400-all-dlc/",
+      "topicTitle": "Suzerain Free Download (v4.0.0 + ALL DLC)",
       "name": "Suzerain",
-      "versionLabel": "v3.1.0.175 + ALL DLC",
+      "versionLabel": "v4.0.0 + ALL DLC",
       "releaseName": "Suzerain",
-      "version": "v3.1.0.175 | Build 23568265",
+      "version": "v4.0.0 | Build 27088448",
       "releaseDate": "4 Dec, 2020",
       "publisher": "Torpor Games",
       "developer": "Torpor Games",
@@ -407188,9 +408392,9 @@
       "category": "Adventure",
       "description": "Embark on a thrilling story as President Anton Rayne, steering Sordland through a pivotal time. Confront potential border conflicts, deep-seated corruption, and economic turmoil while navigating complex political dynamics in Anton's first term. As the leader, your choices will shape Sordland's destiny.\nGripping Story : Traverse a 1 Million+-word branching political saga packed with deep and layered conversations. Choices with Impact : Make critical decisions on security, economy, welfare, and diplomacy. Your values will be tested beyond the confines of your office. Your Legacy : Drive Sordland towards one of 9 unique major endings and more than 25 sub-endings. What will your legacy be? Grand Cast : Engage with a diverse cast of more than 50 characters, each with unique personalities and ideologies. Duty vs. Personal Values : Witness how your presidential decisions influence the country but also your family and relationships. Stay Informed : Keep tabs on the state of affairs through country or interactable city tokens, policies, situations, news and reports. See the impact and result of your actions. Discover the Suzerain Universe : Read about newly introduced nations, codex articles about history, and feel the pulse of the world events.\nEmerging from the vestiges of a traditionalist regime and wrestling with a challenging transition to economic liberalization amidst a recession, the populace of Sordland craves democratic reform. Economic uncertainty casts a long shadow as th…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/suzerain.webp.49e3e9879e2e4e372f784b31434ab0bf.webp",
-      "pageFileSize": "1.20 GB",
+      "pageFileSize": "1.46 GB",
       "datePublished": "2025-12-25T23:23:22+00:00",
-      "dateModified": "2026-12-04T00:24:36+00:00",
+      "dateModified": "2026-12-05T08:32:35+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -407199,27 +408403,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/bxl98yz6py1z/Suzerain.v3.1.0.ZeiGames.com.zip",
-                  "fileName": "Suzerain.v3.1.0.ZeiGames.com.zip",
-                  "fileSize": "1.2 GB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
-              "parts": [
-                {
-                  "url": "https://fileq.net/15cqarnf4ykg",
-                  "fileName": "Suzerain.v3.1.0.ZeiGames.com.zip",
-                  "fileSize": "1.2 GB",
+                  "url": "https://filesyard.com/f/TxqxP9MNcY",
+                  "fileName": "Suzerain.v4.0.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.5 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -407231,9 +408421,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/4uW5gRv7eg",
-                  "fileName": "Suzerain.v3.1.0.ZeiGames.com.zip",
-                  "fileSize": "1.2 GB",
+                  "url": "https://vikingfile.com/f/fFm4W4Aa4N",
+                  "fileName": "Suzerain.v4.0.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.5 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -407241,16 +408431,16 @@
               ]
             },
             {
-              "hoster": "filekeeper",
-              "hosterName": "FileKeeper",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://filekeeper.net/jgulkjgpdk90",
-                  "fileName": "Suzerain.v3.1.0.ZeiGames.com.zip",
-                  "fileSize": "1.2 GB",
+                  "url": "https://datanodes.to/1s0e1mu1surk/Suzerain.v4.0.0.ZeiRexaGames.com.rar",
+                  "fileName": "Suzerain.v4.0.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.5 GB",
                   "label": null,
-                  "active": false,
-                  "hydraHoster": null
+                  "active": true,
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -407259,9 +408449,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/7737-suzerain-free-download-v310175-all-dlc/|suzerain free download (v3.1.0.175 + all dlc)|Suzerain",
-      "checkedAt": "2026-12-05T08:30:12Z",
-      "lastAttemptAt": "2026-12-05T08:30:12Z"
+      "indexFingerprint": "https://zeigames.com/topic/7737-suzerain-free-download-v400-all-dlc/|suzerain free download (v4.0.0 + all dlc)|Suzerain",
+      "checkedAt": "2026-12-05T10:20:18Z",
+      "lastAttemptAt": "2026-12-05T10:20:18Z"
     },
     {
       "id": "zeigames-7736",
@@ -410339,12 +411529,12 @@
     {
       "id": "zeigames-7644",
       "topicId": 7644,
-      "topicUrl": "https://zeigames.com/topic/7644-jianghu-chronicles-free-download-v121/",
-      "topicTitle": "JIANGHU CHRONICLES Free Download (v1.2.1)",
+      "topicUrl": "https://zeigames.com/topic/7644-jianghu-chronicles-free-download-v130/",
+      "topicTitle": "JIANGHU CHRONICLES Free Download (v1.3.0)",
       "name": "JIANGHU CHRONICLES",
-      "versionLabel": "v1.2.1",
+      "versionLabel": "v1.3.0",
       "releaseName": "JIANGHU CHRONICLES",
-      "version": "v1.2.1 | Build 22708874",
+      "version": "v1.3.0 | Build 26952086",
       "releaseDate": "5 Nov, 2025",
       "publisher": "方块游戏(CubeGame)",
       "developer": "一品阁",
@@ -410352,9 +411542,9 @@
       "category": "Action",
       "description": "You can choose a site to set up your clan at the very beginning. Different sites output different resources. You can also customize your clan by allocating a few points.\nYou can construct/upgrade/destruct buildings at clan construction interface. Each type of building has its own usage, such as training disciples, crafting weapons, developing martial arts, preaching knowledge, etc.\nMartial arts consist of internal ones and external ones. By practicing internal martial arts, disciples can not only obtain various passive effects but also change their attributes of internal martial arts. These attributes greatly influence the power and the effect of external martial arts, so a good combination is vital to improving fighting capacity.\nYou can craft all kinds of equipment and resources at the crafting shop. Each weapon has its own attributes. Strengthening a weapon will add new attributes or upgrade existing attributes. You can greatly improve disciples' fighting capacity by crafting appropriate weapons for them.\nYou can make proposals internally and externally at the clan interface. Internal proposals include affairs inside your own clan. External proposals include affairs between your own clan and other clans, such as trading, alignment, declaring war, etc.\nThere are about one hundred external martial arts and over one hundred internal martial arts in game. Each disciple can be equipped with 2 external ones and 4 internal ones at most. A logical combination will make the utmost…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/jianghu-chronicles.webp.3bcb912a34acff1d03f9966eb15a4109.webp",
-      "pageFileSize": "1.63 GB",
+      "pageFileSize": "1.46 GB",
       "datePublished": "2025-12-21T10:29:02+00:00",
-      "dateModified": "2026-03-02T02:28:31+00:00",
+      "dateModified": "2026-12-05T10:18:53+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -410367,9 +411557,9 @@
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/yO9409uPWC",
-                  "fileName": "JianghuChronicles.v1.2.1.ZeiGames.com.rar",
-                  "fileSize": "1.6 GB",
+                  "url": "https://filesyard.com/f/B9KsC2aV8Y",
+                  "fileName": "JianghuChronicles.v1.3.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.5 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -410381,9 +411571,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/yI0ZT0fZzO",
-                  "fileName": "JianghuChronicles.v1.2.1.ZeiGames.com.rar",
-                  "fileSize": "1.6 GB",
+                  "url": "https://vikingfile.com/f/5ID8Iac91m",
+                  "fileName": "JianghuChronicles.v1.3.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.5 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -410391,16 +411581,16 @@
               ]
             },
             {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://itsfileditchfiles.st/balpha40/29cc3c444a5c2ade6349/JianghuChronicles.v1.2.1.ZeiGames.com.rar",
-                  "fileName": "JianghuChronicles.v1.2.1.ZeiGames.com.rar",
-                  "fileSize": "1.6 GB",
+                  "url": "https://datanodes.to/mjwnuetfr62k/JianghuChronicles.v1.3.0.ZeiRexaGames.com.rar",
+                  "fileName": "JianghuChronicles.v1.3.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.5 GB",
                   "label": null,
-                  "active": false,
-                  "hydraHoster": null
+                  "active": true,
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -410409,9 +411599,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/7644-jianghu-chronicles-free-download-v121/|jianghu chronicles free download (v1.2.1)|JIANGHU CHRONICLES",
-      "checkedAt": "2026-12-05T08:31:12Z",
-      "lastAttemptAt": "2026-12-05T08:31:12Z"
+      "indexFingerprint": "https://zeigames.com/topic/7644-jianghu-chronicles-free-download-v130/|jianghu chronicles free download (v1.3.0)|JIANGHU CHRONICLES",
+      "checkedAt": "2026-12-05T10:20:19Z",
+      "lastAttemptAt": "2026-12-05T10:20:19Z"
     },
     {
       "id": "zeigames-7643",
@@ -435726,12 +436916,12 @@
     {
       "id": "zeigames-6843",
       "topicId": 6843,
-      "topicUrl": "https://zeigames.com/topic/6843-silent-breath-free-download-v0996a-online/",
-      "topicTitle": "SILENT BREATH Free Download (v0.996A + Online)",
+      "topicUrl": "https://zeigames.com/topic/6843-silent-breath-free-download-v112h-online/",
+      "topicTitle": "SILENT BREATH Free Download (v1.12H + Online)",
       "name": "SILENT BREATH",
-      "versionLabel": "v0.996A + Online",
+      "versionLabel": "v1.12H + Online",
       "releaseName": "SILENT BREATH",
-      "version": "v0.996A | Build 21736328",
+      "version": "v1.12H | Build 26339423",
       "releaseDate": "5 Apr, 2024",
       "publisher": "EXODIAC STUDIOS",
       "developer": "EXODIAC STUDIOS",
@@ -435739,7 +436929,7 @@
       "category": "Horror",
       "description": "You find yourself in the middle of a mysterious forest. Your goal is to find people who have previously gotten lost in the forest. You must be SILENT at night because the forest is listening to your voice through your microphone as you explore. It tries to make you SCREAM with various jumpscares. When you scream, you get one step closer to losing. You also have to constantly check your surroundings because real threats that are trying to hunt you down are on your tail. You lose when you scream or get caught by threats, and the game restarts, but this time the locations of the previously found lost people have also changed. You can't even predict what fear the game will throw at you at any given time because the whole process is randomized .",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/silent-breath.webp.3b70dceb0dbdf4d2cb6f362770684f35.webp",
-      "pageFileSize": "7.15 GB",
+      "pageFileSize": "9.65 GB",
       "datePublished": "2025-11-14T11:58:01+00:00",
       "dateModified": "2025-11-14T11:58:01+00:00",
       "otherLinks": [],
@@ -435750,13 +436940,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/oky2w5mdcrpc/SILENT.BREATH.v0.996A.ZeiGames.com.zip",
-                  "fileName": "SILENT.BREATH.v0.996A.ZeiGames.com.zip",
-                  "fileSize": "7.2 GB",
+                  "url": "https://filesyard.com/f/W5DZcTDvTC",
+                  "fileName": "SILENT.BREATH.v1.12H.ZeiRexaGames.com.rar",
+                  "fileSize": "9.6 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -435764,16 +436954,16 @@
               ]
             },
             {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://fileq.net/0qcdxs5en0qu.html",
-                  "fileName": "SILENT.BREATH.v0.996A.ZeiGames.com.zip",
-                  "fileSize": "7.2 GB",
+                  "url": "https://datanodes.to/ab2qy7xbbe5i/SILENT.BREATH.v1.12H.ZeiRexaGames.com.rar",
+                  "fileName": "SILENT.BREATH.v1.12H.ZeiRexaGames.com.rar",
+                  "fileSize": "9.6 GB",
                   "label": null,
-                  "active": false,
-                  "hydraHoster": null
+                  "active": true,
+                  "hydraHoster": "Datanodes"
                 }
               ]
             },
@@ -435782,26 +436972,12 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/MGKiydtvVk",
-                  "fileName": "SILENT.BREATH.v0.996A.ZeiGames.com.zip",
-                  "fileSize": "7.2 GB",
+                  "url": "https://vikingfile.com/f/jDbRE5wgzg",
+                  "fileName": "SILENT.BREATH.v1.12H.ZeiRexaGames.com.rar",
+                  "fileSize": "9.6 GB",
                   "label": null,
-                  "active": false,
+                  "active": true,
                   "hydraHoster": "VikingFile"
-                }
-              ]
-            },
-            {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
-              "parts": [
-                {
-                  "url": "https://fileditchfiles.st/alpha22/9aaf60dbe063d0c09721/SILENT.BREATH.v0.996A.ZeiGames.com.zip",
-                  "fileName": "SILENT.BREATH.v0.996A.ZeiGames.com.zip",
-                  "fileSize": "7.2 GB",
-                  "label": null,
-                  "active": false,
-                  "hydraHoster": null
                 }
               ]
             }
@@ -435810,9 +436986,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/6843-silent-breath-free-download-v0996a-online/|silent breath free download (v0.996a + online)|SILENT BREATH",
-      "checkedAt": "2026-12-05T08:39:17Z",
-      "lastAttemptAt": "2026-12-05T08:39:17Z"
+      "indexFingerprint": "https://zeigames.com/topic/6843-silent-breath-free-download-v112h-online/|silent breath free download (v1.12h + online)|SILENT BREATH",
+      "checkedAt": "2026-12-05T10:20:21Z",
+      "lastAttemptAt": "2026-12-05T10:20:21Z"
     },
     {
       "id": "zeigames-6842",

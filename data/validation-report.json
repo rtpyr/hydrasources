@@ -1,17 +1,17 @@
 {
   "valid": true,
-  "scrapedAt": "2026-12-05T06:59:10Z",
+  "scrapedAt": "2026-12-05T10:19:43Z",
   "coverage": {
-    "listed": 6770,
-    "recorded": 6770,
+    "listed": 6786,
+    "recorded": 6786,
     "pending": 0,
     "failingTopics": 3,
     "complete": true
   },
   "lastRun": {
-    "scraped": 6345,
-    "required": 5945,
-    "refreshPlanned": 400,
+    "scraped": 22,
+    "required": 22,
+    "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
   },
@@ -25,17 +25,129 @@
   "validation": {
     "valid": true,
     "errors": [],
-    "downloadCount": 3434,
-    "validUniqueCount": 3434,
+    "downloadCount": 3452,
+    "validUniqueCount": 3452,
     "minimumRequired": 30,
     "invalidDownloads": [],
     "duplicateDownloads": []
   },
   "conversion": {
-    "catalogueRecords": 6770,
-    "emitted": 3434,
-    "rejected": 3336,
+    "catalogueRecords": 6786,
+    "emitted": 3452,
+    "rejected": 3334,
     "emittedRecords": [
+      {
+        "id": "zeigames-12803",
+        "title": "Toads of the Bayou (v20.51)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12802",
+        "title": "Zorbus (v61.16)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12801",
+        "title": "Bio Inc. Total Defense (v0.8.11)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12800",
+        "title": "Steal & Sell Simulator (Build 27061793)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12799",
+        "title": "JOHN GLEEP (v1.0.11)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12798",
+        "title": "Samurai Love Ballad Song of Radiance (Build 25122024)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12797",
+        "title": "The Red Cathedral (v1.8)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12796",
+        "title": "Kick The Pinata! (Build 26813317 + Supporter Pack DLC)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12795",
+        "title": "Artificial Ambition (v1.0.1)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12794",
+        "title": "Turing Complete (v2.1.334)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12793",
+        "title": "Goobies 2 (v1.0.3.1 + Online)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12792",
+        "title": "ENDER LILIES: Quietus of the Knights (v1.1.6)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12791",
+        "title": "流火 A Glimmer (Build 27082210)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12790",
+        "title": "Warhammer 40,000: Dawn of War II - Anniversary Edition (Classic) (Build 3346774)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12789",
+        "title": "The Dead Thread (Build 26941876 + Survivor Pack DLC)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12788",
+        "title": "Big Dig (Build 26508359 + Supporter Pack DLC)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
       {
         "id": "zeigames-12787",
         "title": "Family Time (Episode 1-4)",
@@ -2193,10 +2305,9 @@
       },
       {
         "id": "zeigames-12321",
-        "title": "A Place for Every Potion (v1.3.3)",
+        "title": "A Place for Every Potion (v1.6.0)",
         "notes": [
-          "unsupported hoster: Filesyard",
-          "unsupported hoster: Fileditch"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -8724,6 +8835,13 @@
           "unsupported hoster: FileQ",
           "inactive link: Datanodes",
           "unsupported hoster: Fileditch"
+        ]
+      },
+      {
+        "id": "zeigames-11313",
+        "title": "Vacation Cafe Simulator (v1.1.3)",
+        "notes": [
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -20575,11 +20693,9 @@
       },
       {
         "id": "zeigames-7737",
-        "title": "Suzerain (v3.1.0.175 + ALL DLC)",
+        "title": "Suzerain (v4.0.0 + ALL DLC)",
         "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: FileQ",
-          "unsupported hoster: FileKeeper"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -20704,10 +20820,9 @@
       },
       {
         "id": "zeigames-7644",
-        "title": "JIANGHU CHRONICLES (v1.2.1)",
+        "title": "JIANGHU CHRONICLES (v1.3.0)",
         "notes": [
-          "unsupported hoster: Filesyard",
-          "unsupported hoster: Fileditch"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -21711,6 +21826,13 @@
           "unsupported hoster: Datavaults",
           "unsupported hoster: Akirabox",
           "unsupported hoster: FileQ"
+        ]
+      },
+      {
+        "id": "zeigames-6843",
+        "title": "SILENT BREATH (v1.12H + Online)",
+        "notes": [
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -36635,21 +36757,6 @@
         "id": "zeigames-11314",
         "topicUrl": "https://zeigames.com/topic/11314-unusual-tales-after-bark-free-download-v13/",
         "name": "Unusual Tales: After Bark",
-        "reasons": [
-          "no active link on a supported Hydra hoster"
-        ],
-        "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: FileQ",
-          "inactive link: Vikingfile",
-          "inactive link: Datanodes",
-          "unsupported hoster: Fileditch"
-        ]
-      },
-      {
-        "id": "zeigames-11313",
-        "topicUrl": "https://zeigames.com/topic/11313-vacation-cafe-simulator-free-download-v102/",
-        "name": "Vacation Cafe Simulator",
         "reasons": [
           "no active link on a supported Hydra hoster"
         ],
@@ -63093,20 +63200,6 @@
         ]
       },
       {
-        "id": "zeigames-6843",
-        "topicUrl": "https://zeigames.com/topic/6843-silent-breath-free-download-v0996a-online/",
-        "name": "SILENT BREATH",
-        "reasons": [
-          "no active link on a supported Hydra hoster"
-        ],
-        "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: FileQ",
-          "inactive link: Vikingfile",
-          "unsupported hoster: Fileditch"
-        ]
-      },
-      {
         "id": "zeigames-6842",
         "topicUrl": "https://zeigames.com/topic/6842-assetto-corsa-rally-free-download-v06/",
         "name": "Assetto Corsa Rally",
@@ -75187,7 +75280,7 @@
     ]
   },
   "catalogueAudit": {
-    "records": 6770,
+    "records": 6786,
     "missingFields": {
       "versionLabel": [
         "zeigames-11093",
@@ -75678,22 +75771,22 @@
       ]
     },
     "supportedLinksByHoster": {
-      "vikingfile": 6651,
-      "datanodes": 1337,
+      "vikingfile": 6667,
+      "datanodes": 1357,
       "rootz": 2
     },
     "unsupportedLinksByHoster": {
-      "filesyard": 1069,
-      "filekeeper": 1069,
-      "fileditch": 3278,
-      "fileq": 4985,
-      "datavaults": 5920,
+      "filesyard": 1088,
+      "filekeeper": 1068,
+      "fileditch": 3274,
+      "fileq": 4982,
+      "datavaults": 5917,
       "cloudfam": 298,
       "vikingfile": 1,
       "akirabox": 2085,
       "transfer": 16,
       "rootz": 3
     },
-    "inactiveLinks": 12269
+    "inactiveLinks": 12262
   }
 }
