@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T19:23:15Z",
-  "finishedAt": "2026-12-05T19:23:24Z",
+  "scrapedAt": "2026-12-05T21:12:16Z",
+  "finishedAt": "2026-12-05T21:12:28Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 20,
+  "requestCount": 26,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 1,
-    "required": 1,
+    "scraped": 4,
+    "required": 4,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -12415,7 +12415,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_11/pc-store-together.webp.f1f7ffe0dcb0e3a1d50cde59a9b5e23a.webp",
       "pageFileSize": "1.83 GB",
       "datePublished": "2026-11-24T23:26:00+00:00",
-      "dateModified": "2026-12-03T09:34:43+00:00",
+      "dateModified": "2026-12-05T19:44:31+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -12471,8 +12471,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12643-pc-store-together-free-download-v140-online/|pc store together free download (v1.4.0 + online)|PC Store Together",
-      "checkedAt": "2026-12-05T11:17:00Z",
-      "lastAttemptAt": "2026-12-05T11:17:00Z"
+      "checkedAt": "2026-12-05T21:12:21Z",
+      "lastAttemptAt": "2026-12-05T21:12:21Z"
     },
     {
       "id": "zeigames-12642",
@@ -54112,7 +54112,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_10/japanese-ramen-simulator.webp.e24f19dcd9c8829238dce36fcfe29d1b.webp",
       "pageFileSize": "3.94 GB",
       "datePublished": "2026-10-09T18:19:15+00:00",
-      "dateModified": "2026-12-05T05:35:25+00:00",
+      "dateModified": "2026-12-05T19:44:17+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -54168,8 +54168,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12104-japanese-ramen-simulator-free-download-v019321226-online/|japanese ramen simulator free download (v0.1.93.21226 + online)|Japanese Ramen Simulator",
-      "checkedAt": "2026-12-05T06:54:10Z",
-      "lastAttemptAt": "2026-12-05T06:54:10Z"
+      "checkedAt": "2026-12-05T21:12:23Z",
+      "lastAttemptAt": "2026-12-05T21:12:23Z"
     },
     {
       "id": "zeigames-12103",
@@ -248543,7 +248543,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/rayman-legends.webp.a602b34a4eb785107a9ba2168e9ed409.webp",
       "pageFileSize": "4.88 GB",
       "datePublished": "2026-06-11T00:52:21+00:00",
-      "dateModified": "2026-06-11T00:52:21+00:00",
+      "dateModified": "2026-12-05T20:19:07+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -248613,8 +248613,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/10062-rayman-legends-free-download-build-11244312-online/|rayman legends free download (build 11244312 + online)|Rayman Legends",
-      "checkedAt": "2026-12-05T07:44:14Z",
-      "lastAttemptAt": "2026-12-05T07:44:14Z"
+      "checkedAt": "2026-12-05T21:12:25Z",
+      "lastAttemptAt": "2026-12-05T21:12:25Z"
     },
     {
       "id": "zeigames-10061",
@@ -295520,7 +295520,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/forza-horizon-6.webp.bbd2a675d76ec6d18f356b6ae966d86c.webp",
       "pageFileSize": "147.55 GB",
       "datePublished": "2026-05-10T21:07:35+00:00",
-      "dateModified": "2026-12-05T17:01:35+00:00",
+      "dateModified": "2026-12-05T20:28:45+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -295624,8 +295624,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/9529-forza-horizon-6-free-download-v498592-all-dlc-online/|forza horizon 6 free download (v498.592 + all dlc + online)|Forza Horizon 6",
-      "checkedAt": "2026-12-05T17:14:45Z",
-      "lastAttemptAt": "2026-12-05T17:14:45Z"
+      "checkedAt": "2026-12-05T21:12:26Z",
+      "lastAttemptAt": "2026-12-05T21:12:26Z"
     },
     {
       "id": "zeigames-9527",
