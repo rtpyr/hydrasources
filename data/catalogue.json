@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T17:14:39Z",
-  "finishedAt": "2026-12-05T17:14:51Z",
+  "scrapedAt": "2026-12-05T17:37:08Z",
+  "finishedAt": "2026-12-05T17:41:03Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 22,
+  "requestCount": 318,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,9 +23,9 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 2,
-    "required": 2,
-    "refreshPlanned": 0,
+    "scraped": 150,
+    "required": 0,
+    "refreshPlanned": 150,
     "removed": [],
     "stoppedEarly": null
   },
@@ -33000,8 +33000,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12372-arcade-motel-simulator-together-free-download-v091-online/|arcade & motel simulator together free download (v0.9.1 + online)|Arcade & Motel Simulator Together",
-      "checkedAt": "2026-12-05T06:47:40Z",
-      "lastAttemptAt": "2026-12-05T06:47:40Z"
+      "checkedAt": "2026-12-05T17:37:14Z",
+      "lastAttemptAt": "2026-12-05T17:37:14Z"
     },
     {
       "id": "zeigames-12371",
@@ -33077,8 +33077,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12371-piecework-the-jigsaw-museum-free-download-v110/|piecework: the jigsaw museum free download (v1.1.0)|Piecework: The Jigsaw Museum",
-      "checkedAt": "2026-12-05T06:47:41Z",
-      "lastAttemptAt": "2026-12-05T06:47:41Z"
+      "checkedAt": "2026-12-05T17:37:16Z",
+      "lastAttemptAt": "2026-12-05T17:37:16Z"
     },
     {
       "id": "zeigames-12370",
@@ -33168,8 +33168,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12370-sonar-submarine-operators-not-actually-ready-free-download-v1130-super-fan-supporter-pack-dlc-online/|s.o.n.a.r. - submarine operators not actually ready free download (v1.1.3.0 + super fan supporter pack dlc + online)|S.O.N.A.R. - Submarine Operators Not Actually Ready",
-      "checkedAt": "2026-12-05T06:47:43Z",
-      "lastAttemptAt": "2026-12-05T06:47:43Z"
+      "checkedAt": "2026-12-05T17:37:18Z",
+      "lastAttemptAt": "2026-12-05T17:37:18Z"
     },
     {
       "id": "zeigames-12369",
@@ -33235,7 +33235,7 @@
                   "fileSize": "438.2 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             }
@@ -33245,8 +33245,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12369-legend-of-defenders-free-download-v107-all-dlc/|legend of defenders free download (v1.0.7 + all dlc)|Legend of Defenders",
-      "checkedAt": "2026-12-05T06:47:44Z",
-      "lastAttemptAt": "2026-12-05T06:47:44Z"
+      "checkedAt": "2026-12-05T17:37:19Z",
+      "lastAttemptAt": "2026-12-05T17:37:19Z"
     },
     {
       "id": "zeigames-12368",
@@ -33322,8 +33322,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12368-you-are-empty-absolute-edition-free-download-build-26299224/|you are empty: absolute edition free download (build 26299224)|You Are Empty: Absolute Edition",
-      "checkedAt": "2026-12-05T06:47:46Z",
-      "lastAttemptAt": "2026-12-05T06:47:46Z"
+      "checkedAt": "2026-12-05T17:37:21Z",
+      "lastAttemptAt": "2026-12-05T17:37:21Z"
     },
     {
       "id": "zeigames-12367",
@@ -33399,8 +33399,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12367-napoleon-rule-of-iron-free-download-v107/|napoleon: rule of iron free download (v1.0.7)|NAPOLEON: RULE OF IRON",
-      "checkedAt": "2026-12-05T06:47:48Z",
-      "lastAttemptAt": "2026-12-05T06:47:48Z"
+      "checkedAt": "2026-12-05T17:37:22Z",
+      "lastAttemptAt": "2026-12-05T17:37:22Z"
     },
     {
       "id": "zeigames-12366",
@@ -33476,8 +33476,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12366-culdcept-the-first-free-download-build-24729591/|culdcept the first free download (build 24729591)|Culdcept The First",
-      "checkedAt": "2026-12-05T06:47:49Z",
-      "lastAttemptAt": "2026-12-05T06:47:49Z"
+      "checkedAt": "2026-12-05T17:37:24Z",
+      "lastAttemptAt": "2026-12-05T17:37:24Z"
     },
     {
       "id": "zeigames-12365",
@@ -33553,8 +33553,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12365-culdcept-begins-free-download-build-25930789-early-purchase-bonus-dlc/|culdcept begins free download (build 25930789 + early purchase bonus dlc)|Culdcept BEGINS",
-      "checkedAt": "2026-12-05T06:47:50Z",
-      "lastAttemptAt": "2026-12-05T06:47:50Z"
+      "checkedAt": "2026-12-05T17:37:25Z",
+      "lastAttemptAt": "2026-12-05T17:37:25Z"
     },
     {
       "id": "zeigames-12364",
@@ -33630,8 +33630,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12364-terrible-lizards-free-download-v1015/|terrible lizards free download (v1.0.15)|Terrible Lizards",
-      "checkedAt": "2026-12-05T06:47:52Z",
-      "lastAttemptAt": "2026-12-05T06:47:52Z"
+      "checkedAt": "2026-12-05T17:37:27Z",
+      "lastAttemptAt": "2026-12-05T17:37:27Z"
     },
     {
       "id": "zeigames-12363",
@@ -33707,8 +33707,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12363-a-weird-game-about-sausage-free-download-v123/|a weird game about sausage free download (v1.2.3)|a weird game about sausage",
-      "checkedAt": "2026-12-05T06:47:53Z",
-      "lastAttemptAt": "2026-12-05T06:47:53Z"
+      "checkedAt": "2026-12-05T17:37:28Z",
+      "lastAttemptAt": "2026-12-05T17:37:28Z"
     },
     {
       "id": "zeigames-12362",
@@ -33784,8 +33784,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12362-severance-free-download-build-26344453/|severance free download (build 26344453)|SEVERANCE",
-      "checkedAt": "2026-12-05T06:47:55Z",
-      "lastAttemptAt": "2026-12-05T06:47:55Z"
+      "checkedAt": "2026-12-05T17:37:30Z",
+      "lastAttemptAt": "2026-12-05T17:37:30Z"
     },
     {
       "id": "zeigames-12361",
@@ -33861,8 +33861,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12361-party-animals-free-download-v11720-online/|party animals free download (v1.17.2.0 + online)|Party Animals",
-      "checkedAt": "2026-12-05T06:47:56Z",
-      "lastAttemptAt": "2026-12-05T06:47:56Z"
+      "checkedAt": "2026-12-05T17:37:31Z",
+      "lastAttemptAt": "2026-12-05T17:37:31Z"
     },
     {
       "id": "zeigames-12360",
@@ -33938,8 +33938,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12360-cop-bastard-free-download-v100b3-digital-compendium-dlc/|cop bastard free download (v1.00b3 + digital compendium dlc)|COP BASTARD",
-      "checkedAt": "2026-12-05T06:47:58Z",
-      "lastAttemptAt": "2026-12-05T06:47:58Z"
+      "checkedAt": "2026-12-05T17:37:33Z",
+      "lastAttemptAt": "2026-12-05T17:37:33Z"
     },
     {
       "id": "zeigames-12359",
@@ -34029,8 +34029,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12359-limp-mode-free-download-v067/|limp mode free download (v0.67)|LIMP MODE",
-      "checkedAt": "2026-12-05T06:47:59Z",
-      "lastAttemptAt": "2026-12-05T06:47:59Z"
+      "checkedAt": "2026-12-05T17:37:34Z",
+      "lastAttemptAt": "2026-12-05T17:37:34Z"
     },
     {
       "id": "zeigames-12358",
@@ -34106,8 +34106,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12358-television-dynasty-manager-free-download-build-26297165/|television dynasty manager free download (build 26297165)|Television Dynasty Manager",
-      "checkedAt": "2026-12-05T06:48:01Z",
-      "lastAttemptAt": "2026-12-05T06:48:01Z"
+      "checkedAt": "2026-12-05T17:37:36Z",
+      "lastAttemptAt": "2026-12-05T17:37:36Z"
     },
     {
       "id": "zeigames-12357",
@@ -34159,7 +34159,7 @@
                   "fileSize": "139.3 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             },
@@ -34183,8 +34183,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12357-hubble-bubble-free-download-v042-online/|hubble bubble free download (v0.4.2 + online)|Hubble Bubble",
-      "checkedAt": "2026-12-05T06:48:02Z",
-      "lastAttemptAt": "2026-12-05T06:48:02Z"
+      "checkedAt": "2026-12-05T17:37:37Z",
+      "lastAttemptAt": "2026-12-05T17:37:37Z"
     },
     {
       "id": "zeigames-12356",
@@ -34260,8 +34260,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12356-anywhere-rpg-free-download-v018/|anywhere rpg free download (v0.18)|Anywhere RPG",
-      "checkedAt": "2026-12-05T06:48:04Z",
-      "lastAttemptAt": "2026-12-05T06:48:04Z"
+      "checkedAt": "2026-12-05T17:37:39Z",
+      "lastAttemptAt": "2026-12-05T17:37:39Z"
     },
     {
       "id": "zeigames-12355",
@@ -34361,8 +34361,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12355-onimusha-way-of-the-sword-free-download-v01000001-25-dlcs/|onimusha: way of the sword free download (v01.000.001 + 25 dlcs)|Onimusha: Way of the Sword",
-      "checkedAt": "2026-12-05T06:48:05Z",
-      "lastAttemptAt": "2026-12-05T06:48:05Z"
+      "checkedAt": "2026-12-05T17:37:40Z",
+      "lastAttemptAt": "2026-12-05T17:37:40Z"
     },
     {
       "id": "zeigames-12354",
@@ -34444,7 +34444,7 @@
                   "fileSize": "25 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             }
@@ -34454,8 +34454,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12354-planet-zoo-2-free-download-v1010-all-dlc/|planet zoo 2 free download (v1.0.10 + all dlc)|Planet Zoo 2",
-      "checkedAt": "2026-12-05T06:48:07Z",
-      "lastAttemptAt": "2026-12-05T06:48:07Z"
+      "checkedAt": "2026-12-05T17:37:42Z",
+      "lastAttemptAt": "2026-12-05T17:37:42Z"
     },
     {
       "id": "zeigames-12353",
@@ -34531,8 +34531,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12353-superhero-simulator-free-download-build-26262254/|superhero simulator free download (build 26262254)|Superhero Simulator",
-      "checkedAt": "2026-12-05T06:48:08Z",
-      "lastAttemptAt": "2026-12-05T06:48:08Z"
+      "checkedAt": "2026-12-05T17:37:43Z",
+      "lastAttemptAt": "2026-12-05T17:37:43Z"
     },
     {
       "id": "zeigames-12352",
@@ -34608,8 +34608,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12352-vampys-big-day-free-download-v104/|vampy's big day free download (v1.0.4)|Vampy's Big Day",
-      "checkedAt": "2026-12-05T06:48:10Z",
-      "lastAttemptAt": "2026-12-05T06:48:10Z"
+      "checkedAt": "2026-12-05T17:37:45Z",
+      "lastAttemptAt": "2026-12-05T17:37:45Z"
     },
     {
       "id": "zeigames-12351",
@@ -34685,8 +34685,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12351-virtue-and-a-sledgehammer-free-download-build-26242019/|virtue and a sledgehammer free download (build 26242019)|Virtue and a Sledgehammer",
-      "checkedAt": "2026-12-05T06:48:11Z",
-      "lastAttemptAt": "2026-12-05T06:48:11Z"
+      "checkedAt": "2026-12-05T17:37:46Z",
+      "lastAttemptAt": "2026-12-05T17:37:46Z"
     },
     {
       "id": "zeigames-12350",
@@ -34762,8 +34762,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12350-shawarma-legend-free-download-build-17474314/|shawarma legend free download (build 17474314)|Shawarma Legend",
-      "checkedAt": "2026-12-05T06:48:13Z",
-      "lastAttemptAt": "2026-12-05T06:48:13Z"
+      "checkedAt": "2026-12-05T17:37:48Z",
+      "lastAttemptAt": "2026-12-05T17:37:48Z"
     },
     {
       "id": "zeigames-12348",
@@ -34853,8 +34853,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12348-pc-cafe-simulator-free-download-v0125-online/|pc cafe simulator free download (v0.1.25 + online)|PC Cafe Simulator",
-      "checkedAt": "2026-12-05T06:48:14Z",
-      "lastAttemptAt": "2026-12-05T06:48:14Z"
+      "checkedAt": "2026-12-05T17:37:49Z",
+      "lastAttemptAt": "2026-12-05T17:37:49Z"
     },
     {
       "id": "zeigames-12347",
@@ -34930,8 +34930,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12347-royal-cartographer-restore-the-map-free-download-v103/|royal cartographer: restore the map free download (v1.0.3)|Royal Cartographer: Restore the Map",
-      "checkedAt": "2026-12-05T06:48:16Z",
-      "lastAttemptAt": "2026-12-05T06:48:16Z"
+      "checkedAt": "2026-12-05T17:37:51Z",
+      "lastAttemptAt": "2026-12-05T17:37:51Z"
     },
     {
       "id": "zeigames-12346",
@@ -35007,8 +35007,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12346-memeticbox-free-download-v09/|memeticbox free download (v0.9)|MemeticBox",
-      "checkedAt": "2026-12-05T06:48:17Z",
-      "lastAttemptAt": "2026-12-05T06:48:17Z"
+      "checkedAt": "2026-12-05T17:37:53Z",
+      "lastAttemptAt": "2026-12-05T17:37:53Z"
     },
     {
       "id": "zeigames-12345",
@@ -35084,8 +35084,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12345-fat-chance-free-download-v1024-online/|fat chance free download (v1.0.24 + online)|Fat Chance",
-      "checkedAt": "2026-12-05T06:48:19Z",
-      "lastAttemptAt": "2026-12-05T06:48:19Z"
+      "checkedAt": "2026-12-05T17:37:54Z",
+      "lastAttemptAt": "2026-12-05T17:37:54Z"
     },
     {
       "id": "zeigames-12344",
@@ -35161,8 +35161,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12344-raji-an-ancient-epic-free-download-build-8993266/|raji: an ancient epic free download (build 8993266)|Raji: An Ancient Epic",
-      "checkedAt": "2026-12-05T06:48:20Z",
-      "lastAttemptAt": "2026-12-05T06:48:20Z"
+      "checkedAt": "2026-12-05T17:37:55Z",
+      "lastAttemptAt": "2026-12-05T17:37:55Z"
     },
     {
       "id": "zeigames-12343",
@@ -35238,8 +35238,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12343-anomalith-free-download-build-26969006-all-dlc/|anomalith free download (build 26969006 + all dlc)|ANOMALITH",
-      "checkedAt": "2026-12-05T06:48:22Z",
-      "lastAttemptAt": "2026-12-05T06:48:22Z"
+      "checkedAt": "2026-12-05T17:37:57Z",
+      "lastAttemptAt": "2026-12-05T17:37:57Z"
     },
     {
       "id": "zeigames-12342",
@@ -35329,8 +35329,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12342-geoplanetical-free-download-v118/|geoplanetical free download (v1.1.8)|Geoplanetical",
-      "checkedAt": "2026-12-05T06:48:23Z",
-      "lastAttemptAt": "2026-12-05T06:48:23Z"
+      "checkedAt": "2026-12-05T17:37:58Z",
+      "lastAttemptAt": "2026-12-05T17:37:58Z"
     },
     {
       "id": "zeigames-12341",
@@ -35406,8 +35406,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12341-witchy-life-story-free-download-build-12454708/|witchy life story free download (build 12454708)|Witchy Life Story",
-      "checkedAt": "2026-12-05T06:48:25Z",
-      "lastAttemptAt": "2026-12-05T06:48:25Z"
+      "checkedAt": "2026-12-05T17:38:00Z",
+      "lastAttemptAt": "2026-12-05T17:38:00Z"
     },
     {
       "id": "zeigames-12340",
@@ -35483,8 +35483,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12340-supermarket-organizer-free-download-build-26327542/|supermarket organizer free download (build 26327542)|Supermarket Organizer",
-      "checkedAt": "2026-12-05T06:48:26Z",
-      "lastAttemptAt": "2026-12-05T06:48:26Z"
+      "checkedAt": "2026-12-05T17:38:01Z",
+      "lastAttemptAt": "2026-12-05T17:38:01Z"
     },
     {
       "id": "zeigames-12339",
@@ -35560,8 +35560,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12339-thymesia-free-download-build-9794966-artbook-dlc/|thymesia free download (build 9794966 + artbook dlc)|Thymesia",
-      "checkedAt": "2026-12-05T06:48:28Z",
-      "lastAttemptAt": "2026-12-05T06:48:28Z"
+      "checkedAt": "2026-12-05T17:38:03Z",
+      "lastAttemptAt": "2026-12-05T17:38:03Z"
     },
     {
       "id": "zeigames-12338",
@@ -35637,8 +35637,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12338-roommate-lover-love-in-progress-free-download-build-24811016/|roommate lover: love in progress free download (build 24811016)|Roommate Lover: Love in Progress",
-      "checkedAt": "2026-12-05T06:48:29Z",
-      "lastAttemptAt": "2026-12-05T06:48:29Z"
+      "checkedAt": "2026-12-05T17:38:04Z",
+      "lastAttemptAt": "2026-12-05T17:38:04Z"
     },
     {
       "id": "zeigames-12337",
@@ -35714,8 +35714,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12337-the-vig-free-download-build-22258541/|the vig free download (build 22258541)|THE VIG",
-      "checkedAt": "2026-12-05T06:48:31Z",
-      "lastAttemptAt": "2026-12-05T06:48:31Z"
+      "checkedAt": "2026-12-05T17:38:06Z",
+      "lastAttemptAt": "2026-12-05T17:38:06Z"
     },
     {
       "id": "zeigames-12336",
@@ -35791,8 +35791,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12336-casecracker-free-download-v111/|casecracker free download (v1.1.1)|CaseCracker",
-      "checkedAt": "2026-12-05T06:48:32Z",
-      "lastAttemptAt": "2026-12-05T06:48:32Z"
+      "checkedAt": "2026-12-05T17:38:07Z",
+      "lastAttemptAt": "2026-12-05T17:38:07Z"
     },
     {
       "id": "zeigames-12335",
@@ -35868,8 +35868,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12335-remothered-red-nuns-legacy-free-download-build-26220520/|remothered: red nun's legacy free download (build 26220520)|Remothered: Red Nun's Legacy",
-      "checkedAt": "2026-12-05T06:48:34Z",
-      "lastAttemptAt": "2026-12-05T06:48:34Z"
+      "checkedAt": "2026-12-05T17:38:09Z",
+      "lastAttemptAt": "2026-12-05T17:38:09Z"
     },
     {
       "id": "zeigames-12334",
@@ -35945,8 +35945,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12334-blightstone-free-download-build-26138403/|blightstone free download (build 26138403)|Blightstone",
-      "checkedAt": "2026-12-05T06:48:35Z",
-      "lastAttemptAt": "2026-12-05T06:48:35Z"
+      "checkedAt": "2026-12-05T17:38:10Z",
+      "lastAttemptAt": "2026-12-05T17:38:10Z"
     },
     {
       "id": "zeigames-12333",
@@ -36022,8 +36022,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12333-pink-noise-free-download-build-24804816-supporter-pack-dlc/|pink noise free download (build 24804816 + supporter pack dlc)|Pink Noise",
-      "checkedAt": "2026-12-05T06:48:37Z",
-      "lastAttemptAt": "2026-12-05T06:48:37Z"
+      "checkedAt": "2026-12-05T17:38:12Z",
+      "lastAttemptAt": "2026-12-05T17:38:12Z"
     },
     {
       "id": "zeigames-12332",
@@ -36099,8 +36099,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12332-president-simulator-free-download-v078/|president simulator free download (v0.7.8)|President Simulator",
-      "checkedAt": "2026-12-05T06:48:38Z",
-      "lastAttemptAt": "2026-12-05T06:48:38Z"
+      "checkedAt": "2026-12-05T17:38:13Z",
+      "lastAttemptAt": "2026-12-05T17:38:13Z"
     },
     {
       "id": "zeigames-12331",
@@ -36176,8 +36176,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12331-kumakuma-manga-editor-free-download-build-23759335-all-dlc/|kumakuma manga editor free download (build 23759335 + all dlc)|KumaKuma Manga Editor",
-      "checkedAt": "2026-12-05T06:48:40Z",
-      "lastAttemptAt": "2026-12-05T06:48:40Z"
+      "checkedAt": "2026-12-05T17:38:15Z",
+      "lastAttemptAt": "2026-12-05T17:38:15Z"
     },
     {
       "id": "zeigames-12330",
@@ -36253,8 +36253,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12330-manga-maker-comipo-free-download-build-9955523-all-dlc/|manga maker comipo free download (build 9955523 + all dlc)|Manga Maker Comipo",
-      "checkedAt": "2026-12-05T06:48:41Z",
-      "lastAttemptAt": "2026-12-05T06:48:41Z"
+      "checkedAt": "2026-12-05T17:38:16Z",
+      "lastAttemptAt": "2026-12-05T17:38:16Z"
     },
     {
       "id": "zeigames-12329",
@@ -36330,8 +36330,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12329-ghost-exile-free-download-v2000a-online/|ghost exile free download (v2.0.0.0a + online)|Ghost Exile",
-      "checkedAt": "2026-12-05T06:48:43Z",
-      "lastAttemptAt": "2026-12-05T06:48:43Z"
+      "checkedAt": "2026-12-05T17:38:18Z",
+      "lastAttemptAt": "2026-12-05T17:38:18Z"
     },
     {
       "id": "zeigames-12328",
@@ -36407,8 +36407,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12328-finals-week-%E2%9C%8D%F0%9F%8F%BB-free-download-v221-online/|finals week ✍🏻 free download (v2.2.1 + online)|Finals Week ✍🏻",
-      "checkedAt": "2026-12-05T06:48:44Z",
-      "lastAttemptAt": "2026-12-05T06:48:44Z"
+      "checkedAt": "2026-12-05T17:38:19Z",
+      "lastAttemptAt": "2026-12-05T17:38:19Z"
     },
     {
       "id": "zeigames-12327",
@@ -36474,7 +36474,7 @@
                   "fileSize": "330.6 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             },
@@ -36498,8 +36498,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12327-can-em-all-free-download-v011/|can 'em all free download (v0.1.1)|Can 'Em All",
-      "checkedAt": "2026-12-05T06:48:46Z",
-      "lastAttemptAt": "2026-12-05T06:48:46Z"
+      "checkedAt": "2026-12-05T17:38:21Z",
+      "lastAttemptAt": "2026-12-05T17:38:21Z"
     },
     {
       "id": "zeigames-12326",
@@ -36551,7 +36551,7 @@
                   "fileSize": "796.8 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             },
@@ -36575,8 +36575,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12326-queens-domain-free-download-v10105/|queen's domain free download (v1.01.05)|Queen's Domain",
-      "checkedAt": "2026-12-05T06:48:47Z",
-      "lastAttemptAt": "2026-12-05T06:48:47Z"
+      "checkedAt": "2026-12-05T17:38:22Z",
+      "lastAttemptAt": "2026-12-05T17:38:22Z"
     },
     {
       "id": "zeigames-12325",
@@ -36652,8 +36652,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12325-rip-it-card-collector-free-download-v107/|rip it! card collector free download (v1.0.7)|Rip It! Card Collector",
-      "checkedAt": "2026-12-05T06:48:49Z",
-      "lastAttemptAt": "2026-12-05T06:48:49Z"
+      "checkedAt": "2026-12-05T17:38:24Z",
+      "lastAttemptAt": "2026-12-05T17:38:24Z"
     },
     {
       "id": "zeigames-12323",
@@ -36719,7 +36719,7 @@
                   "fileSize": "435.3 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             }
@@ -36729,8 +36729,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12323-office-manager-free-download-v0516/|office manager free download (v0.5.1.6)|Office Manager",
-      "checkedAt": "2026-12-05T06:48:50Z",
-      "lastAttemptAt": "2026-12-05T06:48:50Z"
+      "checkedAt": "2026-12-05T17:38:25Z",
+      "lastAttemptAt": "2026-12-05T17:38:25Z"
     },
     {
       "id": "zeigames-12322",
@@ -36806,8 +36806,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12322-atmosfar-free-download-v109-online/|atmosfar free download (v1.0.9 + online)|ATMOSFAR",
-      "checkedAt": "2026-12-05T06:48:52Z",
-      "lastAttemptAt": "2026-12-05T06:48:52Z"
+      "checkedAt": "2026-12-05T17:38:27Z",
+      "lastAttemptAt": "2026-12-05T17:38:27Z"
     },
     {
       "id": "zeigames-12321",
@@ -36946,8 +36946,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12318-airport-contraband-free-download-build-26433278/|airport contraband free download (build 26433278)|Airport Contraband",
-      "checkedAt": "2026-12-05T06:48:55Z",
-      "lastAttemptAt": "2026-12-05T06:48:55Z"
+      "checkedAt": "2026-12-05T17:38:28Z",
+      "lastAttemptAt": "2026-12-05T17:38:28Z"
     },
     {
       "id": "zeigames-12317",
@@ -36999,7 +36999,7 @@
                   "fileSize": "341.9 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             },
@@ -37023,8 +37023,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12317-probably-stolen-cyberpunk-shopkeeper-sim-free-download-v10013/|probably stolen - cyberpunk shopkeeper sim free download (v1.0.0.13)|Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "checkedAt": "2026-12-05T06:48:56Z",
-      "lastAttemptAt": "2026-12-05T06:48:56Z"
+      "checkedAt": "2026-12-05T17:38:30Z",
+      "lastAttemptAt": "2026-12-05T17:38:30Z"
     },
     {
       "id": "zeigames-12316",
@@ -37100,8 +37100,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12316-drowse-free-download-v105/|drowse free download (v1.05)|DROWSE",
-      "checkedAt": "2026-12-05T06:48:58Z",
-      "lastAttemptAt": "2026-12-05T06:48:58Z"
+      "checkedAt": "2026-12-05T17:38:31Z",
+      "lastAttemptAt": "2026-12-05T17:38:31Z"
     },
     {
       "id": "zeigames-12315",
@@ -37177,8 +37177,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12315-baron-free-download-v3056/|baron free download (v3.0.56)|Baron",
-      "checkedAt": "2026-12-05T06:48:59Z",
-      "lastAttemptAt": "2026-12-05T06:48:59Z"
+      "checkedAt": "2026-12-05T17:38:33Z",
+      "lastAttemptAt": "2026-12-05T17:38:33Z"
     },
     {
       "id": "zeigames-12314",
@@ -37254,8 +37254,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12314-instruments-of-destruction-free-download-v114a/|instruments of destruction free download (v1.14a)|Instruments of Destruction",
-      "checkedAt": "2026-12-05T06:49:01Z",
-      "lastAttemptAt": "2026-12-05T06:49:01Z"
+      "checkedAt": "2026-12-05T17:38:34Z",
+      "lastAttemptAt": "2026-12-05T17:38:34Z"
     },
     {
       "id": "zeigames-12313",
@@ -37331,8 +37331,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12313-strange-jigsaws-free-download-v1038/|strange jigsaws free download (v1.0.3.8)|Strange Jigsaws",
-      "checkedAt": "2026-12-05T06:49:02Z",
-      "lastAttemptAt": "2026-12-05T06:49:02Z"
+      "checkedAt": "2026-12-05T17:38:36Z",
+      "lastAttemptAt": "2026-12-05T17:38:36Z"
     },
     {
       "id": "zeigames-12312",
@@ -37408,8 +37408,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12312-wolfsschanze-operation-g%C3%B6tterd%C3%A4mmerung-free-download-v120/|wolfsschanze – operation götterdämmerung free download (v1.2.0)|Wolfsschanze – Operation Götterdämmerung",
-      "checkedAt": "2026-12-05T06:49:04Z",
-      "lastAttemptAt": "2026-12-05T06:49:04Z"
+      "checkedAt": "2026-12-05T17:38:37Z",
+      "lastAttemptAt": "2026-12-05T17:38:37Z"
     },
     {
       "id": "zeigames-12311",
@@ -37485,8 +37485,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12311-abzu-free-download-build-5831992/|abzu free download (build 5831992)|ABZU",
-      "checkedAt": "2026-12-05T06:49:05Z",
-      "lastAttemptAt": "2026-12-05T06:49:05Z"
+      "checkedAt": "2026-12-05T17:38:39Z",
+      "lastAttemptAt": "2026-12-05T17:38:39Z"
     },
     {
       "id": "zeigames-12310",
@@ -37562,8 +37562,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12310-warpips-free-download-v2016-supporter-pack-dlc/|warpips free download (v2.0.16 + supporter pack dlc)|Warpips",
-      "checkedAt": "2026-12-05T06:49:07Z",
-      "lastAttemptAt": "2026-12-05T06:49:07Z"
+      "checkedAt": "2026-12-05T17:38:40Z",
+      "lastAttemptAt": "2026-12-05T17:38:40Z"
     },
     {
       "id": "zeigames-12309",
@@ -37639,8 +37639,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12309-director-simulator-free-download-build-15302642/|director simulator free download (build 15302642)|Director Simulator",
-      "checkedAt": "2026-12-05T06:49:08Z",
-      "lastAttemptAt": "2026-12-05T06:49:08Z"
+      "checkedAt": "2026-12-05T17:38:42Z",
+      "lastAttemptAt": "2026-12-05T17:38:42Z"
     },
     {
       "id": "zeigames-12308",
@@ -37716,8 +37716,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12308-the-great-wastes-free-download-v116/|the great wastes free download (v1.1.6)|The Great Wastes",
-      "checkedAt": "2026-12-05T06:49:10Z",
-      "lastAttemptAt": "2026-12-05T06:49:10Z"
+      "checkedAt": "2026-12-05T17:38:43Z",
+      "lastAttemptAt": "2026-12-05T17:38:43Z"
     },
     {
       "id": "zeigames-12307",
@@ -37793,8 +37793,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12307-clock-tower-rewind-free-download-v016450/|clock tower: rewind free download (v0.1.645.0)|Clock Tower: Rewind",
-      "checkedAt": "2026-12-05T06:49:11Z",
-      "lastAttemptAt": "2026-12-05T06:49:11Z"
+      "checkedAt": "2026-12-05T17:38:45Z",
+      "lastAttemptAt": "2026-12-05T17:38:45Z"
     },
     {
       "id": "zeigames-12306",
@@ -37870,8 +37870,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12306-squeakross-home-squeak-home-free-download-v91b/|squeakross: home squeak home free download (v91b)|Squeakross: Home Squeak Home",
-      "checkedAt": "2026-12-05T06:49:13Z",
-      "lastAttemptAt": "2026-12-05T06:49:13Z"
+      "checkedAt": "2026-12-05T17:38:46Z",
+      "lastAttemptAt": "2026-12-05T17:38:46Z"
     },
     {
       "id": "zeigames-12305",
@@ -37947,8 +37947,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12305-i-was-a-teenage-exocolonist-free-download-v6810/|i was a teenage exocolonist free download (v6810)|I Was a Teenage Exocolonist",
-      "checkedAt": "2026-12-05T06:49:14Z",
-      "lastAttemptAt": "2026-12-05T06:49:14Z"
+      "checkedAt": "2026-12-05T17:38:48Z",
+      "lastAttemptAt": "2026-12-05T17:38:48Z"
     },
     {
       "id": "zeigames-12304",
@@ -38024,8 +38024,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12304-cabernet-free-download-v1227-art-book-dlc/|cabernet free download (v1.2.27 + art book dlc)|Cabernet",
-      "checkedAt": "2026-12-05T06:49:16Z",
-      "lastAttemptAt": "2026-12-05T06:49:16Z"
+      "checkedAt": "2026-12-05T17:38:49Z",
+      "lastAttemptAt": "2026-12-05T17:38:49Z"
     },
     {
       "id": "zeigames-12303",
@@ -38101,8 +38101,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12303-solo-cultivation-%E7%8B%AC%E4%BF%AE-free-download-v10013/|solo cultivation 独修 free download (v1.0.0.13)|Solo Cultivation 独修",
-      "checkedAt": "2026-12-05T06:49:17Z",
-      "lastAttemptAt": "2026-12-05T06:49:17Z"
+      "checkedAt": "2026-12-05T17:38:51Z",
+      "lastAttemptAt": "2026-12-05T17:38:51Z"
     },
     {
       "id": "zeigames-12302",
@@ -38178,8 +38178,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12302-titanium-court-free-download-v1803/|titanium court free download (v1803)|Titanium Court",
-      "checkedAt": "2026-12-05T06:49:19Z",
-      "lastAttemptAt": "2026-12-05T06:49:19Z"
+      "checkedAt": "2026-12-05T17:38:52Z",
+      "lastAttemptAt": "2026-12-05T17:38:52Z"
     },
     {
       "id": "zeigames-12301",
@@ -38255,8 +38255,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12301-where-is-my-pet-free-download-v1512/|where is my pet? free download (v1.5.12)|Where is My Pet?",
-      "checkedAt": "2026-12-05T06:49:20Z",
-      "lastAttemptAt": "2026-12-05T06:49:20Z"
+      "checkedAt": "2026-12-05T17:38:54Z",
+      "lastAttemptAt": "2026-12-05T17:38:54Z"
     },
     {
       "id": "zeigames-12300",
@@ -38332,8 +38332,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12300-nomad-drive-free-download-build-26391437-online/|nomad drive free download (build 26391437 + online)|Nomad Drive",
-      "checkedAt": "2026-12-05T06:49:22Z",
-      "lastAttemptAt": "2026-12-05T06:49:22Z"
+      "checkedAt": "2026-12-05T17:38:55Z",
+      "lastAttemptAt": "2026-12-05T17:38:55Z"
     },
     {
       "id": "zeigames-12299",
@@ -38409,8 +38409,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12299-pixelboss-shattered-depths-free-download-build-26216865/|pixelboss: shattered depths free download (build 26216865)|PixelBoss: Shattered Depths",
-      "checkedAt": "2026-12-05T06:49:23Z",
-      "lastAttemptAt": "2026-12-05T06:49:23Z"
+      "checkedAt": "2026-12-05T17:38:57Z",
+      "lastAttemptAt": "2026-12-05T17:38:57Z"
     },
     {
       "id": "zeigames-12298",
@@ -38486,8 +38486,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12298-kingdom-rush-tower-defense-free-download-build-24662480/|kingdom rush - tower defense free download (build 24662480)|Kingdom Rush - Tower Defense",
-      "checkedAt": "2026-12-05T06:49:25Z",
-      "lastAttemptAt": "2026-12-05T06:49:25Z"
+      "checkedAt": "2026-12-05T17:38:58Z",
+      "lastAttemptAt": "2026-12-05T17:38:58Z"
     },
     {
       "id": "zeigames-12297",
@@ -38563,8 +38563,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12297-the-marquee-lights-camera-legacy-free-download-v054/|the marquee: lights. camera. legacy. free download (v0.5.4)|The Marquee: Lights. Camera. Legacy.",
-      "checkedAt": "2026-12-05T06:49:26Z",
-      "lastAttemptAt": "2026-12-05T06:49:26Z"
+      "checkedAt": "2026-12-05T17:39:00Z",
+      "lastAttemptAt": "2026-12-05T17:39:00Z"
     },
     {
       "id": "zeigames-12296",
@@ -38640,8 +38640,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12296-veyora-free-download-v050-online/|veyora free download (v0.5.0 + online)|Veyora",
-      "checkedAt": "2026-12-05T06:49:28Z",
-      "lastAttemptAt": "2026-12-05T06:49:28Z"
+      "checkedAt": "2026-12-05T17:39:01Z",
+      "lastAttemptAt": "2026-12-05T17:39:01Z"
     },
     {
       "id": "zeigames-12295",
@@ -38717,8 +38717,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12295-scriptorium-master-of-manuscripts-free-download-v120-supporters-pack-dlc/|scriptorium: master of manuscripts free download (v1.2.0 + supporter's pack dlc)|Scriptorium: Master of Manuscripts",
-      "checkedAt": "2026-12-05T06:49:29Z",
-      "lastAttemptAt": "2026-12-05T06:49:29Z"
+      "checkedAt": "2026-12-05T17:39:03Z",
+      "lastAttemptAt": "2026-12-05T17:39:03Z"
     },
     {
       "id": "zeigames-12294",
@@ -38794,8 +38794,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12294-ai-olympius-free-download-v105-online/|ai olympius free download (v1.0.5 + online)|AI Olympius",
-      "checkedAt": "2026-12-05T06:49:31Z",
-      "lastAttemptAt": "2026-12-05T06:49:31Z"
+      "checkedAt": "2026-12-05T17:39:04Z",
+      "lastAttemptAt": "2026-12-05T17:39:04Z"
     },
     {
       "id": "zeigames-12293",
@@ -38871,8 +38871,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12293-of-the-devil-free-download-v222920260-all-dlc/|of the devil free download (v2.2.2.9.2026.0 + all dlc)|of the Devil",
-      "checkedAt": "2026-12-05T06:49:33Z",
-      "lastAttemptAt": "2026-12-05T06:49:33Z"
+      "checkedAt": "2026-12-05T17:39:06Z",
+      "lastAttemptAt": "2026-12-05T17:39:06Z"
     },
     {
       "id": "zeigames-12292",
@@ -38948,8 +38948,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12292-hell-deck-free-download-v104/|hell deck free download (v1.0.4)|Hell Deck",
-      "checkedAt": "2026-12-05T06:49:34Z",
-      "lastAttemptAt": "2026-12-05T06:49:34Z"
+      "checkedAt": "2026-12-05T17:39:08Z",
+      "lastAttemptAt": "2026-12-05T17:39:08Z"
     },
     {
       "id": "zeigames-12291",
@@ -39025,8 +39025,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12291-chaos-chain-free-download-v11160-all-dlc/|chaos chain free download (v1.116.0 + all dlc)|Chaos Chain",
-      "checkedAt": "2026-12-05T06:49:35Z",
-      "lastAttemptAt": "2026-12-05T06:49:35Z"
+      "checkedAt": "2026-12-05T17:39:09Z",
+      "lastAttemptAt": "2026-12-05T17:39:09Z"
     },
     {
       "id": "zeigames-12290",
@@ -39102,8 +39102,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12290-loop8-summer-of-gods-free-download-v103-all-dlc/|loop8: summer of gods free download (v1.0.3 + all dlc)|Loop8: Summer of Gods",
-      "checkedAt": "2026-12-05T06:49:37Z",
-      "lastAttemptAt": "2026-12-05T06:49:37Z"
+      "checkedAt": "2026-12-05T17:39:10Z",
+      "lastAttemptAt": "2026-12-05T17:39:10Z"
     },
     {
       "id": "zeigames-12289",
@@ -39179,8 +39179,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12289-doomed-otaku-free-download-v107/|doomed otaku free download (v1.0.7)|Doomed Otaku",
-      "checkedAt": "2026-12-05T06:49:38Z",
-      "lastAttemptAt": "2026-12-05T06:49:38Z"
+      "checkedAt": "2026-12-05T17:39:12Z",
+      "lastAttemptAt": "2026-12-05T17:39:12Z"
     },
     {
       "id": "zeigames-12288",
@@ -39256,8 +39256,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12288-red-chat-ritual-tsumimi-time-free-download-build-26221133/|red chat ritual  – tsumimi time free download (build 26221133)|Red Chat Ritual – TSUMIMI TIME",
-      "checkedAt": "2026-12-05T06:49:40Z",
-      "lastAttemptAt": "2026-12-05T06:49:40Z"
+      "checkedAt": "2026-12-05T17:39:13Z",
+      "lastAttemptAt": "2026-12-05T17:39:13Z"
     },
     {
       "id": "zeigames-12287",
@@ -39333,8 +39333,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12287-lost-found-free-download-v113-online/|lost & found free download (v1.1.3 + online)|LOST & FOUND",
-      "checkedAt": "2026-12-05T06:49:41Z",
-      "lastAttemptAt": "2026-12-05T06:49:41Z"
+      "checkedAt": "2026-12-05T17:39:15Z",
+      "lastAttemptAt": "2026-12-05T17:39:15Z"
     },
     {
       "id": "zeigames-12286",
@@ -39410,8 +39410,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12286-lootkeeper-tidy-up-the-loot-free-download-v1411/|lootkeeper: tidy up the loot free download (v1.41.1)|Lootkeeper: Tidy Up the Loot",
-      "checkedAt": "2026-12-05T06:49:43Z",
-      "lastAttemptAt": "2026-12-05T06:49:43Z"
+      "checkedAt": "2026-12-05T17:39:16Z",
+      "lastAttemptAt": "2026-12-05T17:39:16Z"
     },
     {
       "id": "zeigames-12285",
@@ -39487,8 +39487,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12285-tyto-ecology-free-download-v1173-all-dlc/|tyto ecology free download (v1.17.3 + all dlc)|Tyto Ecology",
-      "checkedAt": "2026-12-05T06:49:44Z",
-      "lastAttemptAt": "2026-12-05T06:49:44Z"
+      "checkedAt": "2026-12-05T17:39:18Z",
+      "lastAttemptAt": "2026-12-05T17:39:18Z"
     },
     {
       "id": "zeigames-12284",
@@ -39564,8 +39564,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12284-punch-club-free-download-v132-soundtrack-and-artbook-dlc/|punch club free download (v1.32 + soundtrack and artbook dlc)|Punch Club",
-      "checkedAt": "2026-12-05T06:49:46Z",
-      "lastAttemptAt": "2026-12-05T06:49:46Z"
+      "checkedAt": "2026-12-05T17:39:19Z",
+      "lastAttemptAt": "2026-12-05T17:39:19Z"
     },
     {
       "id": "zeigames-12283",
@@ -39641,8 +39641,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12283-legion-breaker-free-download-v102/|legion breaker free download (v1.0.2)|Legion Breaker",
-      "checkedAt": "2026-12-05T06:49:47Z",
-      "lastAttemptAt": "2026-12-05T06:49:47Z"
+      "checkedAt": "2026-12-05T17:39:21Z",
+      "lastAttemptAt": "2026-12-05T17:39:21Z"
     },
     {
       "id": "zeigames-12282",
@@ -39704,8 +39704,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12282-online-404-free-download-v0557-online/|online: 404 free download (v0.55.7 + online)|Online: 404",
-      "checkedAt": "2026-12-05T06:49:49Z",
-      "lastAttemptAt": "2026-12-05T06:49:49Z"
+      "checkedAt": "2026-12-05T17:39:22Z",
+      "lastAttemptAt": "2026-12-05T17:39:22Z"
     },
     {
       "id": "zeigames-12281",
@@ -39795,8 +39795,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12281-pao-pao-free-download-v103911-online/|pao pao free download (v1.0.3.911 + online)|PAO PAO",
-      "checkedAt": "2026-12-05T06:49:50Z",
-      "lastAttemptAt": "2026-12-05T06:49:50Z"
+      "checkedAt": "2026-12-05T17:39:24Z",
+      "lastAttemptAt": "2026-12-05T17:39:24Z"
     },
     {
       "id": "zeigames-12280",
@@ -39872,8 +39872,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12280-shreddead-free-download-v100-supporter-pack-dlc/|shreddead free download (v1.0.0 + supporter pack dlc)|ShredDead",
-      "checkedAt": "2026-12-05T06:49:52Z",
-      "lastAttemptAt": "2026-12-05T06:49:52Z"
+      "checkedAt": "2026-12-05T17:39:25Z",
+      "lastAttemptAt": "2026-12-05T17:39:25Z"
     },
     {
       "id": "zeigames-12279",
@@ -40026,8 +40026,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12278-ten-dates-free-download-build-14427840/|ten dates free download (build 14427840)|Ten Dates",
-      "checkedAt": "2026-12-05T06:49:55Z",
-      "lastAttemptAt": "2026-12-05T06:49:55Z"
+      "checkedAt": "2026-12-05T17:39:27Z",
+      "lastAttemptAt": "2026-12-05T17:39:27Z"
     },
     {
       "id": "zeigames-12277",
@@ -40103,8 +40103,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12277-date-or-destiny-kiss-or-miss-free-download-build-19027758/|date or destiny : kiss or miss free download (build 19027758)|Date or Destiny : Kiss or Miss",
-      "checkedAt": "2026-12-05T06:49:56Z",
-      "lastAttemptAt": "2026-12-05T06:49:56Z"
+      "checkedAt": "2026-12-05T17:39:28Z",
+      "lastAttemptAt": "2026-12-05T17:39:28Z"
     },
     {
       "id": "zeigames-12276",
@@ -40180,8 +40180,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12276-metal-gear-solid-master-collection-version-free-download-v300-all-dlc/|metal gear solid - master collection version free download (v3.0.0 + all dlc)|METAL GEAR SOLID - Master Collection Version",
-      "checkedAt": "2026-12-05T06:49:58Z",
-      "lastAttemptAt": "2026-12-05T06:49:58Z"
+      "checkedAt": "2026-12-05T17:39:30Z",
+      "lastAttemptAt": "2026-12-05T17:39:30Z"
     },
     {
       "id": "zeigames-12275",
@@ -40257,8 +40257,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12275-ori-and-the-will-of-the-wisps-free-download-build-5845748/|ori and the will of the wisps free download (build 5845748)|Ori and the Will of the Wisps",
-      "checkedAt": "2026-12-05T06:49:59Z",
-      "lastAttemptAt": "2026-12-05T06:49:59Z"
+      "checkedAt": "2026-12-05T17:39:31Z",
+      "lastAttemptAt": "2026-12-05T17:39:31Z"
     },
     {
       "id": "zeigames-12274",
@@ -40334,8 +40334,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12274-the-doll-shop-free-download-v104/|the doll shop free download (v1.04)|The Doll Shop",
-      "checkedAt": "2026-12-05T06:50:01Z",
-      "lastAttemptAt": "2026-12-05T06:50:01Z"
+      "checkedAt": "2026-12-05T17:39:33Z",
+      "lastAttemptAt": "2026-12-05T17:39:33Z"
     },
     {
       "id": "zeigames-12273",
@@ -40411,8 +40411,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12273-critadel-free-download-build-11762305/|critadel free download (build 11762305)|Critadel",
-      "checkedAt": "2026-12-05T06:50:02Z",
-      "lastAttemptAt": "2026-12-05T06:50:02Z"
+      "checkedAt": "2026-12-05T17:39:34Z",
+      "lastAttemptAt": "2026-12-05T17:39:34Z"
     },
     {
       "id": "zeigames-12272",
@@ -40488,8 +40488,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12272-choice-of-robots-free-download-build-21392716/|choice of robots free download (build 21392716)|Choice of Robots",
-      "checkedAt": "2026-12-05T06:50:04Z",
-      "lastAttemptAt": "2026-12-05T06:50:04Z"
+      "checkedAt": "2026-12-05T17:39:36Z",
+      "lastAttemptAt": "2026-12-05T17:39:36Z"
     },
     {
       "id": "zeigames-12271",
@@ -40565,8 +40565,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12271-polda-55-free-download-build-25862583/|polda 5.5 free download (build 25862583)|Polda 5.5",
-      "checkedAt": "2026-12-05T06:50:05Z",
-      "lastAttemptAt": "2026-12-05T06:50:05Z"
+      "checkedAt": "2026-12-05T17:39:37Z",
+      "lastAttemptAt": "2026-12-05T17:39:37Z"
     },
     {
       "id": "zeigames-12270",
@@ -40642,8 +40642,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12270-hubert-free-download-v1030/|hubert free download (v1.0.3.0)|Hubert",
-      "checkedAt": "2026-12-05T06:50:07Z",
-      "lastAttemptAt": "2026-12-05T06:50:07Z"
+      "checkedAt": "2026-12-05T17:39:39Z",
+      "lastAttemptAt": "2026-12-05T17:39:39Z"
     },
     {
       "id": "zeigames-12269",
@@ -40719,8 +40719,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12269-allogloom-free-download-build-26072225/|allogloom free download (build 26072225)|Allogloom",
-      "checkedAt": "2026-12-05T06:50:08Z",
-      "lastAttemptAt": "2026-12-05T06:50:08Z"
+      "checkedAt": "2026-12-05T17:39:40Z",
+      "lastAttemptAt": "2026-12-05T17:39:40Z"
     },
     {
       "id": "zeigames-12268",
@@ -40796,8 +40796,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12268-the-dead-we-knew-open-world-survival-free-download-v012-online/|the dead we knew: open world survival free download (v0.1.2 + online)|THE DEAD WE KNEW: Open World Survival",
-      "checkedAt": "2026-12-05T06:50:10Z",
-      "lastAttemptAt": "2026-12-05T06:50:10Z"
+      "checkedAt": "2026-12-05T17:39:42Z",
+      "lastAttemptAt": "2026-12-05T17:39:42Z"
     },
     {
       "id": "zeigames-12267",
@@ -40863,7 +40863,7 @@
                   "fileSize": "400.7 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             }
@@ -40873,8 +40873,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12267-dearbnb-free-download-v0263/|dearbnb free download (v0.2.63)|Dearbnb",
-      "checkedAt": "2026-12-05T06:50:11Z",
-      "lastAttemptAt": "2026-12-05T06:50:11Z"
+      "checkedAt": "2026-12-05T17:39:43Z",
+      "lastAttemptAt": "2026-12-05T17:39:43Z"
     },
     {
       "id": "zeigames-12266",
@@ -40950,8 +40950,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12266-mr-right-simulator-free-download-v523/|mr right simulator free download (v5.23)|Mr Right Simulator",
-      "checkedAt": "2026-12-05T06:50:13Z",
-      "lastAttemptAt": "2026-12-05T06:50:13Z"
+      "checkedAt": "2026-12-05T17:39:46Z",
+      "lastAttemptAt": "2026-12-05T17:39:46Z"
     },
     {
       "id": "zeigames-12265",
@@ -41027,8 +41027,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12265-magicka-2-free-download-build-3982521-all-dlc/|magicka 2 free download (build 3982521 + all dlc)|Magicka 2",
-      "checkedAt": "2026-12-05T06:50:14Z",
-      "lastAttemptAt": "2026-12-05T06:50:14Z"
+      "checkedAt": "2026-12-05T17:39:46Z",
+      "lastAttemptAt": "2026-12-05T17:39:46Z"
     },
     {
       "id": "zeigames-12264",
@@ -41104,8 +41104,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12264-urge-free-download-v099/|urge free download (v0.99)|Urge",
-      "checkedAt": "2026-12-05T06:50:16Z",
-      "lastAttemptAt": "2026-12-05T06:50:16Z"
+      "checkedAt": "2026-12-05T17:39:48Z",
+      "lastAttemptAt": "2026-12-05T17:39:48Z"
     },
     {
       "id": "zeigames-12263",
@@ -41181,8 +41181,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12263-category-6-free-download-build-25654808/|category 6 free download (build 25654808)|Category 6",
-      "checkedAt": "2026-12-05T06:50:17Z",
-      "lastAttemptAt": "2026-12-05T06:50:17Z"
+      "checkedAt": "2026-12-05T17:39:49Z",
+      "lastAttemptAt": "2026-12-05T17:39:49Z"
     },
     {
       "id": "zeigames-12262",
@@ -41258,8 +41258,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12262-guild-saga-vanished-worlds-free-download-v0810/|guild saga: vanished worlds free download (v0.8.10)|Guild Saga: Vanished Worlds",
-      "checkedAt": "2026-12-05T06:50:19Z",
-      "lastAttemptAt": "2026-12-05T06:50:19Z"
+      "checkedAt": "2026-12-05T17:39:51Z",
+      "lastAttemptAt": "2026-12-05T17:39:51Z"
     },
     {
       "id": "zeigames-12261",
@@ -41335,8 +41335,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12261-scourge-of-war-gettysburg-free-download-build-25578433-all-dlc/|scourge of war - gettysburg free download (build 25578433 + all dlc)|Scourge Of War - Gettysburg",
-      "checkedAt": "2026-12-05T06:50:20Z",
-      "lastAttemptAt": "2026-12-05T06:50:20Z"
+      "checkedAt": "2026-12-05T17:39:52Z",
+      "lastAttemptAt": "2026-12-05T17:39:52Z"
     },
     {
       "id": "zeigames-12260",
@@ -41412,8 +41412,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12260-no-time-free-download-v09925/|no time free download (v0.9925)|No Time",
-      "checkedAt": "2026-12-05T06:50:22Z",
-      "lastAttemptAt": "2026-12-05T06:50:22Z"
+      "checkedAt": "2026-12-05T17:39:54Z",
+      "lastAttemptAt": "2026-12-05T17:39:54Z"
     },
     {
       "id": "zeigames-12259",
@@ -41489,8 +41489,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12259-animalia-survival-free-download-build-25594042-all-dlc-online/|animalia survival free download (build 25594042 + all dlc + online)|Animalia Survival",
-      "checkedAt": "2026-12-05T06:50:23Z",
-      "lastAttemptAt": "2026-12-05T06:50:23Z"
+      "checkedAt": "2026-12-05T17:39:55Z",
+      "lastAttemptAt": "2026-12-05T17:39:55Z"
     },
     {
       "id": "zeigames-12258",
@@ -41566,8 +41566,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12258-fallout-tactics-brotherhood-of-steel-free-download-v21012/|fallout tactics: brotherhood of steel free download (v2.1.0.12)|Fallout Tactics: Brotherhood of Steel",
-      "checkedAt": "2026-12-05T06:50:25Z",
-      "lastAttemptAt": "2026-12-05T06:50:25Z"
+      "checkedAt": "2026-12-05T17:39:57Z",
+      "lastAttemptAt": "2026-12-05T17:39:57Z"
     },
     {
       "id": "zeigames-12257",
@@ -41643,8 +41643,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12257-tidy-up-the-halloween-shop-free-download-v113/|tidy up the halloween shop free download (v1.13)|Tidy Up the Halloween Shop",
-      "checkedAt": "2026-12-05T06:50:26Z",
-      "lastAttemptAt": "2026-12-05T06:50:26Z"
+      "checkedAt": "2026-12-05T17:40:00Z",
+      "lastAttemptAt": "2026-12-05T17:40:00Z"
     },
     {
       "id": "zeigames-12256",
@@ -41720,8 +41720,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12256-keyboard-chaos-free-download-v104/|keyboard chaos free download (v1.0.4)|Keyboard Chaos",
-      "checkedAt": "2026-12-05T06:50:28Z",
-      "lastAttemptAt": "2026-12-05T06:50:28Z"
+      "checkedAt": "2026-12-05T17:40:02Z",
+      "lastAttemptAt": "2026-12-05T17:40:02Z"
     },
     {
       "id": "zeigames-12255",
@@ -41797,8 +41797,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12255-love-starts-again-free-download-build-21109844/|love starts again free download (build 21109844)|Love starts again",
-      "checkedAt": "2026-12-05T06:50:29Z",
-      "lastAttemptAt": "2026-12-05T06:50:29Z"
+      "checkedAt": "2026-12-05T17:40:03Z",
+      "lastAttemptAt": "2026-12-05T17:40:03Z"
     },
     {
       "id": "zeigames-12254",
@@ -41874,8 +41874,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12254-train-valley-2-free-download-build-24956683-all-dlc/|train valley 2 free download (build 24956683 + all dlc)|Train Valley 2",
-      "checkedAt": "2026-12-05T06:50:31Z",
-      "lastAttemptAt": "2026-12-05T06:50:31Z"
+      "checkedAt": "2026-12-05T17:40:05Z",
+      "lastAttemptAt": "2026-12-05T17:40:05Z"
     },
     {
       "id": "zeigames-12253",
@@ -41951,8 +41951,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12253-whos-cheating-free-download-v017-online/|who's cheating? free download (v0.1.7 + online)|Who's Cheating?",
-      "checkedAt": "2026-12-05T06:50:32Z",
-      "lastAttemptAt": "2026-12-05T06:50:32Z"
+      "checkedAt": "2026-12-05T17:40:06Z",
+      "lastAttemptAt": "2026-12-05T17:40:06Z"
     },
     {
       "id": "zeigames-12252",
@@ -42028,8 +42028,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12252-sky-rogue-free-download-v133/|sky rogue free download (v1.3.3)|Sky Rogue",
-      "checkedAt": "2026-12-05T06:50:34Z",
-      "lastAttemptAt": "2026-12-05T06:50:34Z"
+      "checkedAt": "2026-12-05T17:40:08Z",
+      "lastAttemptAt": "2026-12-05T17:40:08Z"
     },
     {
       "id": "zeigames-12251",
@@ -42105,8 +42105,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12251-hector-badge-of-carnage-full-series-free-download-build-25504/|hector: badge of carnage - full series free download (build 25504)|Hector: Badge of Carnage - Full Series",
-      "checkedAt": "2026-12-05T06:50:35Z",
-      "lastAttemptAt": "2026-12-05T06:50:35Z"
+      "checkedAt": "2026-12-05T17:40:09Z",
+      "lastAttemptAt": "2026-12-05T17:40:09Z"
     },
     {
       "id": "zeigames-12250",
@@ -42182,8 +42182,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12250-deleted-wiki-clean-up-the-lost-files-free-download-v1020/|deleted wiki: clean up the lost files free download (v1.0.20)|Deleted Wiki: Clean Up the Lost Files",
-      "checkedAt": "2026-12-05T06:50:37Z",
-      "lastAttemptAt": "2026-12-05T06:50:37Z"
+      "checkedAt": "2026-12-05T17:40:11Z",
+      "lastAttemptAt": "2026-12-05T17:40:11Z"
     },
     {
       "id": "zeigames-12247",
@@ -42259,8 +42259,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12247-stupid-never-dies-free-download-build-25355156-nonsense-overload-pack-dlc/|stupid never dies free download (build 25355156 + nonsense overload pack dlc)|Stupid Never Dies",
-      "checkedAt": "2026-12-05T06:50:38Z",
-      "lastAttemptAt": "2026-12-05T06:50:38Z"
+      "checkedAt": "2026-12-05T17:40:12Z",
+      "lastAttemptAt": "2026-12-05T17:40:12Z"
     },
     {
       "id": "zeigames-12246",
@@ -42360,8 +42360,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12246-final-fantasy-resonance-free-download-build-24250053-all-dlc/|final fantasy resonance free download (build 24250053 + all dlc)|FINAL FANTASY RESONANCE",
-      "checkedAt": "2026-12-05T06:50:40Z",
-      "lastAttemptAt": "2026-12-05T06:50:40Z"
+      "checkedAt": "2026-12-05T17:40:14Z",
+      "lastAttemptAt": "2026-12-05T17:40:14Z"
     },
     {
       "id": "zeigames-12245",
@@ -42437,8 +42437,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12245-tape-to-tape-free-download-v10/|tape to tape free download (v1.0)|Tape to Tape",
-      "checkedAt": "2026-12-05T06:50:41Z",
-      "lastAttemptAt": "2026-12-05T06:50:41Z"
+      "checkedAt": "2026-12-05T17:40:15Z",
+      "lastAttemptAt": "2026-12-05T17:40:15Z"
     },
     {
       "id": "zeigames-12244",
@@ -42522,8 +42522,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12244-one-piece-grand-gourmet-free-download-v107/|one piece: grand gourmet free download (v1.0.7)|ONE PIECE: Grand Gourmet",
-      "checkedAt": "2026-12-05T06:50:43Z",
-      "lastAttemptAt": "2026-12-05T06:50:43Z"
+      "checkedAt": "2026-12-05T17:40:17Z",
+      "lastAttemptAt": "2026-12-05T17:40:17Z"
     },
     {
       "id": "zeigames-12243",
@@ -42676,8 +42676,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12242-bruisers-2d-boxing-free-download-build-26902076/|bruisers 2d boxing free download (build 26902076)|Bruisers 2D Boxing",
-      "checkedAt": "2026-12-05T06:50:46Z",
-      "lastAttemptAt": "2026-12-05T06:50:46Z"
+      "checkedAt": "2026-12-05T17:40:18Z",
+      "lastAttemptAt": "2026-12-05T17:40:18Z"
     },
     {
       "id": "zeigames-12241",
@@ -42753,8 +42753,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12241-god-of-war-iii-remastered-free-download-v270/|god of war iii remastered free download (v2.7.0)|God of War III Remastered",
-      "checkedAt": "2026-12-05T06:50:48Z",
-      "lastAttemptAt": "2026-12-05T06:50:48Z"
+      "checkedAt": "2026-12-05T17:40:20Z",
+      "lastAttemptAt": "2026-12-05T17:40:20Z"
     },
     {
       "id": "zeigames-12240",
@@ -42830,8 +42830,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12240-one-way-tickets-free-download-v0802/|one way tickets free download (v0.8.0.2)|One Way Tickets",
-      "checkedAt": "2026-12-05T06:50:49Z",
-      "lastAttemptAt": "2026-12-05T06:50:49Z"
+      "checkedAt": "2026-12-05T17:40:21Z",
+      "lastAttemptAt": "2026-12-05T17:40:21Z"
     },
     {
       "id": "zeigames-12239",
@@ -42907,8 +42907,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12239-the-hidden-ones-free-download-v105-online/|the hidden ones free download (v1.0.5 + online)|The Hidden Ones",
-      "checkedAt": "2026-12-05T06:50:50Z",
-      "lastAttemptAt": "2026-12-05T06:50:50Z"
+      "checkedAt": "2026-12-05T17:40:23Z",
+      "lastAttemptAt": "2026-12-05T17:40:23Z"
     },
     {
       "id": "zeigames-12238",
@@ -42984,8 +42984,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12238-warrior-cats-clans-of-the-forest-free-download-build-24847281-all-dlc/|warrior cats: clans of the forest free download (build 24847281 + all dlc)|Warrior Cats: Clans of the Forest",
-      "checkedAt": "2026-12-05T06:50:52Z",
-      "lastAttemptAt": "2026-12-05T06:50:52Z"
+      "checkedAt": "2026-12-05T17:40:25Z",
+      "lastAttemptAt": "2026-12-05T17:40:25Z"
     },
     {
       "id": "zeigames-12237",
@@ -43061,8 +43061,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12237-moon-sweepers-free-download-v105-online/|moon sweepers free download (v1.0.5 + online)|Moon Sweepers",
-      "checkedAt": "2026-12-05T06:50:53Z",
-      "lastAttemptAt": "2026-12-05T06:50:53Z"
+      "checkedAt": "2026-12-05T17:40:26Z",
+      "lastAttemptAt": "2026-12-05T17:40:26Z"
     },
     {
       "id": "zeigames-12236",
@@ -43218,8 +43218,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12236-borderlands-4-free-download-v111-all-dlc/|borderlands 4 free download (v1.11 + all dlc)|Borderlands 4",
-      "checkedAt": "2026-12-05T06:50:55Z",
-      "lastAttemptAt": "2026-12-05T06:50:55Z"
+      "checkedAt": "2026-12-05T17:40:28Z",
+      "lastAttemptAt": "2026-12-05T17:40:28Z"
     },
     {
       "id": "zeigames-12235",
@@ -43297,8 +43297,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12235-bloodborne-free-download-v194-3-dlcs-online/|bloodborne free download (v1.9.4 + 3 dlcs + online)|Bloodborne",
-      "checkedAt": "2026-12-05T06:50:56Z",
-      "lastAttemptAt": "2026-12-05T06:50:56Z"
+      "checkedAt": "2026-12-05T17:40:29Z",
+      "lastAttemptAt": "2026-12-05T17:40:29Z"
     },
     {
       "id": "zeigames-12234",
@@ -43374,8 +43374,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12234-the-crew-motorfest-free-download-build-25268546-online/|the crew motorfest free download (build 25268546 + online)|The Crew Motorfest",
-      "checkedAt": "2026-12-05T06:50:58Z",
-      "lastAttemptAt": "2026-12-05T06:50:58Z"
+      "checkedAt": "2026-12-05T17:40:31Z",
+      "lastAttemptAt": "2026-12-05T17:40:31Z"
     },
     {
       "id": "zeigames-12233",
@@ -43451,8 +43451,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12233-cycle01-free-download-v124/|cycle01 free download (v1.2.4)|CYCLE01",
-      "checkedAt": "2026-12-05T06:50:59Z",
-      "lastAttemptAt": "2026-12-05T06:50:59Z"
+      "checkedAt": "2026-12-05T17:40:32Z",
+      "lastAttemptAt": "2026-12-05T17:40:32Z"
     },
     {
       "id": "zeigames-12232",
@@ -43528,8 +43528,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12232-growing-my-manhole-free-download-v11/|growing my manhole free download (v1.1)|Growing My Manhole",
-      "checkedAt": "2026-12-05T06:51:01Z",
-      "lastAttemptAt": "2026-12-05T06:51:01Z"
+      "checkedAt": "2026-12-05T17:40:34Z",
+      "lastAttemptAt": "2026-12-05T17:40:34Z"
     },
     {
       "id": "zeigames-12231",
@@ -43605,8 +43605,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12231-double-dealers-free-download-v011-online/|double dealers free download (v0.1.1 + online)|Double Dealers",
-      "checkedAt": "2026-12-05T06:51:02Z",
-      "lastAttemptAt": "2026-12-05T06:51:02Z"
+      "checkedAt": "2026-12-05T17:40:35Z",
+      "lastAttemptAt": "2026-12-05T17:40:35Z"
     },
     {
       "id": "zeigames-12230",
@@ -43682,8 +43682,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12230-trash-day-free-download-build-25945563-stinky-rich-supporter-pack-dlc-online/|trash day free download (build 25945563 + stinky rich supporter pack dlc + online)|Trash Day",
-      "checkedAt": "2026-12-05T06:51:04Z",
-      "lastAttemptAt": "2026-12-05T06:51:04Z"
+      "checkedAt": "2026-12-05T17:40:37Z",
+      "lastAttemptAt": "2026-12-05T17:40:37Z"
     },
     {
       "id": "zeigames-12229",
@@ -43759,8 +43759,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12229-death-penalty-free-download-build-25950191/|death penalty free download (build 25950191)|DEATH PENALTY",
-      "checkedAt": "2026-12-05T06:51:05Z",
-      "lastAttemptAt": "2026-12-05T06:51:05Z"
+      "checkedAt": "2026-12-05T17:40:38Z",
+      "lastAttemptAt": "2026-12-05T17:40:38Z"
     },
     {
       "id": "zeigames-12228",
@@ -43860,8 +43860,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12228-stronghold-definitive-edition-free-download-v135-all-dlc/|stronghold: definitive edition free download (v1.35 + all dlc)|Stronghold: Definitive Edition",
-      "checkedAt": "2026-12-05T06:51:07Z",
-      "lastAttemptAt": "2026-12-05T06:51:07Z"
+      "checkedAt": "2026-12-05T17:40:40Z",
+      "lastAttemptAt": "2026-12-05T17:40:40Z"
     },
     {
       "id": "zeigames-12227",
@@ -43923,8 +43923,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12227-escape-from-playtime-free-download-v134319-online/|escape from playtime free download (v134319 + online)|Escape from Playtime",
-      "checkedAt": "2026-12-05T06:51:08Z",
-      "lastAttemptAt": "2026-12-05T06:51:08Z"
+      "checkedAt": "2026-12-05T17:40:41Z",
+      "lastAttemptAt": "2026-12-05T17:40:41Z"
     },
     {
       "id": "zeigames-12226",
@@ -44000,8 +44000,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12226-we-were-here-tomorrow-free-download-v121-fan-edition-dlc-online/|we were here tomorrow free download (v1.2.1 + fan edition dlc + online)|We Were Here Tomorrow",
-      "checkedAt": "2026-12-05T06:51:10Z",
-      "lastAttemptAt": "2026-12-05T06:51:10Z"
+      "checkedAt": "2026-12-05T17:40:43Z",
+      "lastAttemptAt": "2026-12-05T17:40:43Z"
     },
     {
       "id": "zeigames-12225",
@@ -44077,8 +44077,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12225-human-host-free-download-v08325/|human host free download (v0.8.325)|Human Host",
-      "checkedAt": "2026-12-05T06:51:11Z",
-      "lastAttemptAt": "2026-12-05T06:51:11Z"
+      "checkedAt": "2026-12-05T17:40:44Z",
+      "lastAttemptAt": "2026-12-05T17:40:44Z"
     },
     {
       "id": "zeigames-12224",
@@ -44154,8 +44154,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12224-horns-of-deliverance-free-download-v020261016/|horns of deliverance free download (v0.2026.10.16)|Horns of Deliverance",
-      "checkedAt": "2026-12-05T06:51:13Z",
-      "lastAttemptAt": "2026-12-05T06:51:13Z"
+      "checkedAt": "2026-12-05T17:40:46Z",
+      "lastAttemptAt": "2026-12-05T17:40:46Z"
     },
     {
       "id": "zeigames-12223",
@@ -44231,8 +44231,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12223-deer-hunting-the-season-2-free-download-v156/|deer hunting - the season 2 free download (v1.5.6)|Deer Hunting - The Season 2",
-      "checkedAt": "2026-12-05T06:51:14Z",
-      "lastAttemptAt": "2026-12-05T06:51:14Z"
+      "checkedAt": "2026-12-05T17:40:47Z",
+      "lastAttemptAt": "2026-12-05T17:40:47Z"
     },
     {
       "id": "zeigames-12222",
@@ -44308,8 +44308,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12222-roman-sands-rebuild-free-download-build-25752045/|roman sands re:build free download (build 25752045)|Roman Sands RE:Build",
-      "checkedAt": "2026-12-05T06:51:16Z",
-      "lastAttemptAt": "2026-12-05T06:51:16Z"
+      "checkedAt": "2026-12-05T17:40:49Z",
+      "lastAttemptAt": "2026-12-05T17:40:49Z"
     },
     {
       "id": "zeigames-12221",
@@ -44385,8 +44385,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12221-confronted-free-download-build-23511366/|confronted free download (build 23511366)|Confronted",
-      "checkedAt": "2026-12-05T06:51:17Z",
-      "lastAttemptAt": "2026-12-05T06:51:17Z"
+      "checkedAt": "2026-12-05T17:40:50Z",
+      "lastAttemptAt": "2026-12-05T17:40:50Z"
     },
     {
       "id": "zeigames-12220",
@@ -44462,8 +44462,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12220-power-network-tycoon-free-download-v10002/|power network tycoon free download (v1.0.002)|Power Network Tycoon",
-      "checkedAt": "2026-12-05T06:51:19Z",
-      "lastAttemptAt": "2026-12-05T06:51:19Z"
+      "checkedAt": "2026-12-05T17:40:52Z",
+      "lastAttemptAt": "2026-12-05T17:40:52Z"
     },
     {
       "id": "zeigames-12219",
@@ -44539,8 +44539,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12219-sort-the-capybaras-free-download-v106-online/|sort the capybaras free download (v1.06 + online)|Sort The Capybaras",
-      "checkedAt": "2026-12-05T06:51:20Z",
-      "lastAttemptAt": "2026-12-05T06:51:20Z"
+      "checkedAt": "2026-12-05T17:40:53Z",
+      "lastAttemptAt": "2026-12-05T17:40:53Z"
     },
     {
       "id": "zeigames-12218",
@@ -44616,8 +44616,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12218-revenge-on-gold-diggers-free-download-build-24529541/|revenge on gold diggers free download (build 24529541)|Revenge on gold diggers",
-      "checkedAt": "2026-12-05T06:51:22Z",
-      "lastAttemptAt": "2026-12-05T06:51:22Z"
+      "checkedAt": "2026-12-05T17:40:55Z",
+      "lastAttemptAt": "2026-12-05T17:40:55Z"
     },
     {
       "id": "zeigames-12217",
@@ -44693,8 +44693,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12217-the-black-grimoire-cursebreaker-free-download-build-25713532/|the black grimoire: cursebreaker free download (build 25713532)|The Black Grimoire: Cursebreaker",
-      "checkedAt": "2026-12-05T06:51:23Z",
-      "lastAttemptAt": "2026-12-05T06:51:23Z"
+      "checkedAt": "2026-12-05T17:40:56Z",
+      "lastAttemptAt": "2026-12-05T17:40:56Z"
     },
     {
       "id": "zeigames-12216",
@@ -44770,8 +44770,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12216-chicken-invaders-3-free-download-v3540-all-dlc/|chicken invaders 3 free download (v35.4.0 + all dlc)|Chicken Invaders 3",
-      "checkedAt": "2026-12-05T06:51:25Z",
-      "lastAttemptAt": "2026-12-05T06:51:25Z"
+      "checkedAt": "2026-12-05T17:40:58Z",
+      "lastAttemptAt": "2026-12-05T17:40:58Z"
     },
     {
       "id": "zeigames-12215",
@@ -44847,8 +44847,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12215-barfender-co-op-bar-simulator-free-download-v01530-online/|barfender: co-op bar simulator free download (v0.15.30 + online)|Barfender: CO-OP Bar Simulator",
-      "checkedAt": "2026-12-05T06:51:26Z",
-      "lastAttemptAt": "2026-12-05T06:51:26Z"
+      "checkedAt": "2026-12-05T17:40:59Z",
+      "lastAttemptAt": "2026-12-05T17:40:59Z"
     },
     {
       "id": "zeigames-12214",
@@ -44924,8 +44924,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12214-chicken-invaders-5-free-download-v3540-all-dlc/|chicken invaders 5 free download (v35.4.0 + all dlc)|Chicken Invaders 5",
-      "checkedAt": "2026-12-05T06:51:28Z",
-      "lastAttemptAt": "2026-12-05T06:51:28Z"
+      "checkedAt": "2026-12-05T17:41:01Z",
+      "lastAttemptAt": "2026-12-05T17:41:01Z"
     },
     {
       "id": "zeigames-12213",
