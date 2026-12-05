@@ -20,9 +20,11 @@
 - [x] Wrote README.md, PROJECT.md, the knowledge notes and STATE.md.
 
 ## Open (coordinator / owner)
-- [x] Repository created by the owner: https://github.com/rtpyr/hydrasources. Pushed as `main`.
+- [x] Public repository exists at https://github.com/rtpyr/hydrasources, pushed as `main`.
 - [x] Pages set to build from GitHub Actions.
-- [ ] Trigger "Build and deploy Hydra source" once by hand to bootstrap the full catalogue (about 3 h, within the 300-minute budget). If it ends with exit 4, re-run it to resume from the cached checkpoint. Then add the Pages URL in Hydra and confirm the titles match games.
+- [x] Renamed the published source to `public/zeigames.json` (owner request, 2026-12-05).
+- [ ] Bootstrap run `47491679379` is in progress, resuming from the cached checkpoint. If it ends with exit 4, re-dispatch it. Then verify https://rtpyr.github.io/hydrasources/zeigames.json and add it in Hydra to confirm title matching.
+- [ ] Owner to confirm whether the repo should be renamed to `hydra-sources` (coordinator note). That would change the URL to `rtpyr.github.io/hydra-sources/zeigames.json`.
 
 ## Later / optional
 - [ ] Watch the size of `data/catalogue.json` (about 25 MB estimated for 6.8k topics). If repository growth becomes a problem, trim descriptions or split the file.
