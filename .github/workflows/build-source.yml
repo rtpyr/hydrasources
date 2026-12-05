@@ -24,7 +24,7 @@ on:
         required: false
         default: "150"
   schedule:
-    - cron: "17 3 * * *"   # daily, 03:17 UTC
+    - cron: "0 17 * * *"   # daily, 17:00 UTC = 00:00 Thailand (UTC+7)
 
 permissions:
   contents: read

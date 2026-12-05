@@ -83,7 +83,7 @@ Exit codes: 0 published; 1 validation failed (for example fewer than 30 valid do
 - No login and no captcha or challenge bypass.
 
 **GitHub Actions:**
-- `build-source.yml` runs daily (03:17 UTC) or by hand, with inputs `max_minutes`, `max_topics` and `refresh`. Job limit is 350 minutes.
+- `build-source.yml` runs daily (17:00 UTC = midnight Thailand) or by hand, with inputs `max_minutes`, `max_topics` and `refresh`. Job limit is 350 minutes.
 - The checkpoint is restored from and saved to the Actions cache, even when a run fails.
 - On success the workflow commits `data/` and `public/zeigames.json`, then deploys `public/` to Pages.
 - On any failure nothing is committed or deployed, and the report and checkpoint are uploaded as an artifact.
