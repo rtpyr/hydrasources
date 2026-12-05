@@ -16,6 +16,7 @@ from hydra_sources.hosters import SOURCE_ONLY_PREFIXES, hoster_for
         ("https://1fichier.com/?abc", "1fichier"),
         ("https://archive.org/download/item-1/file.zip", "Archive.org"),
         ("magnet:?xt=urn:btih:abc", "Torrent"),
+        ("https://filekeeper.net/75zvuozsfrxq/Game.rar", "FileKeeper"),  # experimental
     ],
 )
 def test_supported(uri, name):

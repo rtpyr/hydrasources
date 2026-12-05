@@ -48,13 +48,18 @@ SUPPORTED_HOSTERS: tuple[Hoster, ...] = (
     Hoster("Datanodes", "https://datanodes.to", "A Hydra account."),
     Hoster("VikingFile", "https://vikingfile.com", "Hydra Cloud."),
     Hoster("1fichier", "https://1fichier.com", "Real-Debrid."),
+    # EXPERIMENTAL (owner decision 2026-12-05): in Hydra's client source
+    # (getDownloadersForUri, MULTIPART_DOWNLOADERS) but not in the docs table,
+    # and only enabled behind the MULTIPART_HOSTER_DOWNLOADS feature. Hydra
+    # versions without it ignore these links. Ranked last so documented
+    # hosters are listed first.
+    Hoster("FileKeeper", "https://filekeeper.net/", "Experimental: Hydra multi-part hoster feature."),
 )
 
 # In client source but NOT in the docs table (or only behind the
 # MULTIPART_HOSTER_DOWNLOADS feature flag). Not emitted.
 SOURCE_ONLY_PREFIXES: tuple[str, ...] = (
     "https://fuckingfast.net",   # multipart feature only
-    "https://filekeeper.net/",   # multipart feature only, not in docs
     "https://vik1ngfile.site",   # alias in source, not in docs
 )
 
