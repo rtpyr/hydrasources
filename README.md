@@ -1,4 +1,4 @@
-# Use the source in Hydra
+# Hydra Sources
 
 Open Settings → Download sources → Add source, then paste:
 
