@@ -19,13 +19,16 @@
   - a bounded live smoke test of 5 topics
 - [x] Wrote README.md, PROJECT.md, the knowledge notes and STATE.md.
 
-## Open (coordinator / owner)
+## Done (2026-12-05)
 - [x] Public repository exists at https://github.com/rtpyr/hydrasources, pushed as `main`.
 - [x] Pages set to build from GitHub Actions.
 - [x] Moved the schedule to daily at midnight Thailand, then added an hourly sitemap-gated quick update. 109 tests pass, and a live sitemap parse read 6,900 topics in 16 requests.
 - [x] Renamed the published source to `public/zeigames.json` (owner request, 2026-12-05).
-- [ ] Bootstrap run `47491679379` is in progress, resuming from the cached checkpoint. If it ends with exit 4, re-dispatch it. Then verify https://rtpyr.github.io/hydrasources/zeigames.json and add it in Hydra to confirm title matching.
-- [ ] Owner to confirm whether the repo should be renamed to `hydra-sources` (coordinator note). That would change the URL to `rtpyr.github.io/hydra-sources/zeigames.json`.
+- [x] Full index bootstrap completed and deployed by run https://github.com/rtpyr/hydrasources/actions/runs/47491679379: 6,770/6,770 covered, 0 pending, 3 permanent page failures; 3,434 unique valid downloads, no validation errors or duplicates.
+- [x] Verified `https://rtpyr.github.io/hydrasources/zeigames.json`: HTTP 200, valid JSON, 3,434 records pass the source validator.
+
+## Open (owner)
+- [ ] Add the source URL in Hydra Settings â†’ Download sources and confirm title matching/download options.
 
 ## Later / optional
 - [ ] Watch the size of `data/catalogue.json` (about 25 MB estimated for 6.8k topics). If repository growth becomes a problem, trim descriptions or split the file.
