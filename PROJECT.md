@@ -44,3 +44,48 @@ Publish a valid Hydra Launcher download source (`source.json`) for the ZeiGames 
 - The first complete build takes about 3 hours at the polite delay, which fits in one Actions job. Later runs are incremental. Link health of unchanged topics is re-checked on a rotation of about 17 weeks at 400 topics per week.
 - `uploadDate` is the topic's `datePublished`. When a game is updated, ZeiGames renames the topic, so it is re-scraped, but the publish date may stay the original one.
 - Title matching to Hydra's catalogue happens on Hydra's servers and has not been verified from here.
+
+## Operations
+
+```sh
+python -m venv .venv
+.venv/Scripts/pip install -r requirements-dev.txt   # .venv/bin/ on Linux/macOS
+.venv/Scripts/python -m pytest -q                    # offline tests
+.venv/Scripts/python -m hydra_sources build          # incremental update of all listed topics, convert, validate, publish locally
+```
+
+| Command | What it does |
+|---|---|
+| `build [--max-minutes M] [--max-topics N] [--refresh N]` | Updates the catalogue from the full index, then converts and validates. Defaults: 300 minutes, no topic cap, 400 refreshes. Writes `data/` and `public/source.json` together, and only when every listed topic is covered and validation passes. |
+| `build --from-catalogue FILE` | Rebuilds offline from a complete catalogue. |
+| `update` | Runs the incremental scrape into `build/checkpoint.json` only. Never publishes. |
+| `convert` / `validate` | Individual stages. `validate` exits with 1 when the source is invalid. |
+| `--limit N` | Dev only: restricts the run to the newest N topics. Never publishes. |
+
+Exit codes: 0 published; 1 validation failed (for example fewer than 30 valid downloads); 2 bot challenge (never bypassed); 3 network failure or suspiciously shrunken index; 4 catalogue incomplete (re-run to resume).
+
+**Each run:**
+- Fetches the one-page index and compares it with the newer of `data/catalogue.json` and `build/checkpoint.json`.
+- Removes delisted topics, scrapes new ones (newest first), re-scrapes changed ones (slug, search text or name differ), and retries failures.
+- Re-checks the `--refresh` oldest-checked unchanged topics.
+- Checkpoints every 25 topics.
+
+**Edge cases:**
+- A topic that returns HTTP 4xx, or fails in 3 runs, counts as covered but is never published.
+- If an unchanged topic's re-check fails, its last good record is kept.
+- An index drop below 50% of the previous count aborts the run.
+
+**Politeness:**
+- Requests send a descriptive User-Agent and respect robots.txt.
+- 1.5 s delay per host and a 30 s timeout.
+- 3 retries with exponential backoff, honouring `Retry-After` in both seconds and HTTP-date forms.
+- Redirects are followed one hop at a time, each with its own robots.txt check and delay.
+- No login and no captcha or challenge bypass.
+
+**GitHub Actions:**
+- `build-source.yml` runs weekly (Monday 03:17 UTC) or by hand, with inputs `max_minutes`, `max_topics` and `refresh`. Job limit is 350 minutes.
+- The checkpoint is restored from and saved to the Actions cache, even when a run fails.
+- On success the workflow commits `data/` and `public/source.json`, then deploys `public/` to Pages.
+- On any failure nothing is committed or deployed, and the report and checkpoint are uploaded as an artifact.
+- `tests.yml` runs the tests and validates the committed `source.json` on each push to `main` and on pull requests.
+- Repo setup: Pages source is "GitHub Actions"; `github-actions[bot]` must be able to push to `main`.

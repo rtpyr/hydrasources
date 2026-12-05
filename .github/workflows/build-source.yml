@@ -101,6 +101,8 @@ jobs:
             echo "No data changes."
           else
             git commit -m "data: refresh ZeiGames Hydra source ($(date -u +%Y-%m-%d))"
+            # main may have moved during a long run; data files are only written here
+            git pull --rebase origin main
             git push
           fi
 
