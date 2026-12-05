@@ -22,6 +22,7 @@
 ## Open (coordinator / owner)
 - [x] Public repository exists at https://github.com/rtpyr/hydrasources, pushed as `main`.
 - [x] Pages set to build from GitHub Actions.
+- [x] Moved the schedule to daily at midnight Thailand, then added an hourly sitemap-gated quick update. 109 tests pass, and a live sitemap parse read 6,900 topics in 16 requests.
 - [x] Renamed the published source to `public/zeigames.json` (owner request, 2026-12-05).
 - [ ] Bootstrap run `47491679379` is in progress, resuming from the cached checkpoint. If it ends with exit 4, re-dispatch it. Then verify https://rtpyr.github.io/hydrasources/zeigames.json and add it in Hydra to confirm title matching.
 - [ ] Owner to confirm whether the repo should be renamed to `hydra-sources` (coordinator note). That would change the URL to `rtpyr.github.io/hydra-sources/zeigames.json`.

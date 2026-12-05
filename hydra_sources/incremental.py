@@ -33,6 +33,7 @@ from .config import SOURCE_NAME, ZEIGAMES_INDEX_URL
 from .hosters import HOSTER_PROVENANCE
 from .http import BlockedError, FetchError, PoliteClient
 from .scraper import scrape_topic
+from .sitemap import is_newer
 from .zeigames import IndexEntry, parse_index
 
 log = logging.getLogger(__name__)
@@ -70,10 +71,18 @@ def fingerprint(entry: IndexEntry) -> str:
     return f"{entry.url}|{entry.search_text}|{entry.name}"
 
 
-def plan_work(baseline: dict | None, entries: list[IndexEntry], refresh: int) -> Plan:
+def plan_work(
+    baseline: dict | None,
+    entries: list[IndexEntry],
+    refresh: int,
+    sitemap: dict[int, str] | None = None,
+) -> Plan:
+    """``sitemap`` (topic id -> lastmod) marks topics edited since their last
+    successful check as required, even when the listing did not change."""
     records = {g.get("topicId"): g for g in (baseline or {}).get("games") or []}
     listed = {e.topic_id for e in entries}
-    new, changed, failed, unchanged = [], [], [], []
+    sitemap = sitemap or {}
+    new, changed, edited, failed, unchanged = [], [], [], [], []
     reasons: dict[int, str] = {}
     for e in entries:  # entries are newest-first
         rec = records.get(e.topic_id)
@@ -83,6 +92,8 @@ def plan_work(baseline: dict | None, entries: list[IndexEntry], refresh: int) ->
             changed.append(e); reasons[e.topic_id] = "changed"
         elif _never_succeeded(rec) and not is_permanent_failure(rec) and rec.get("attempts", 0) < MAX_ATTEMPTS:
             failed.append(e); reasons[e.topic_id] = "retry"
+        elif is_newer(sitemap.get(e.topic_id), rec.get("checkedAt")):
+            edited.append(e); reasons[e.topic_id] = "edited"
         else:
             unchanged.append(e)
     failed.sort(key=lambda e: records[e.topic_id].get("attempts", 0))
@@ -91,7 +102,7 @@ def plan_work(baseline: dict | None, entries: list[IndexEntry], refresh: int) ->
     for e in refresh_list:
         reasons[e.topic_id] = "refresh"
     removed = sorted(tid for tid in records if tid not in listed)
-    return Plan(new + changed + failed, refresh_list, removed, reasons)
+    return Plan(new + changed + edited + failed, refresh_list, removed, reasons)
 
 
 def is_permanent_failure(rec: dict) -> bool:
@@ -108,6 +119,7 @@ def update_catalogue(
     settings: UpdateSettings,
     checkpoint: Callable[[dict], None] | None = None,
     clock: Callable[[], float] = time.monotonic,
+    sitemap: dict[int, str] | None = None,
 ) -> dict:
     started_iso = _now()
     started = clock()
@@ -123,12 +135,12 @@ def update_catalogue(
     if settings.limit > 0:
         entries = entries[: settings.limit]
 
-    plan = plan_work(baseline, entries, settings.refresh)
+    plan = plan_work(baseline, entries, settings.refresh, sitemap)
     records = {g["topicId"]: g for g in (baseline or {}).get("games") or [] if g.get("topicId") is not None}
     for tid in plan.removed:
         records.pop(tid, None)
     log.info(
-        "index %d topics; required %d (new/changed/retry), refresh %d, removed %d",
+        "index %d topics; required %d (new/changed/edited/retry), refresh %d, removed %d",
         len(entries), len(plan.required), len(plan.refresh), len(plan.removed),
     )
 

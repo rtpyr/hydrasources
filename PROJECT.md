@@ -1,7 +1,7 @@
 # Project: ZeiGames → Hydra download source
 
 ## Goal
-Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGames catalogue on GitHub Pages. Refresh it daily and on demand. Publish only when at least 30 unique, fully valid downloads exist, and never invent links or entries. The owner has confirmed rights to all ZeiGames catalogue download links and to public hosting.
+Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGames catalogue on GitHub Pages. Check for changes hourly, run a full refresh daily, and support on-demand runs. Publish only when at least 30 unique, fully valid downloads exist, and never invent links or entries. The owner has confirmed rights to all ZeiGames catalogue download links and to public hosting.
 
 ## Layout
 
@@ -13,6 +13,7 @@ Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGame
 | `hydra_sources/zeilink.py` | Parser for the ZeiLink public container API |
 | `hydra_sources/hosters.py` | Hydra-supported hoster table, with docs and source provenance |
 | `hydra_sources/scraper.py` | One topic page and its ZeiLink containers → one catalogue record |
+| `hydra_sources/sitemap.py` | Reads the ZeiGames topic sitemap (about 15 small XML files). Supplies per-topic `lastmod` for edit detection and the hourly "anything changed?" gate |
 | `hydra_sources/incremental.py` | Full-index planning (new, changed, retry, removed, refresh), time and count budgets, checkpoints, coverage and completeness, index-shrink guard |
 | `hydra_sources/schema.py` | Field rules shared by the converter and validator (size, ISO 8601, title key) |
 | `hydra_sources/converter.py` | Catalogue → exact Hydra source, plus a conversion report (rejections with reasons, duplicates) |
@@ -23,7 +24,7 @@ Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGame
 | `data/validation-report.json` | Validation result, conversion report and catalogue audit from the last successful build |
 | `public/zeigames.json`, `public/index.html` | The GitHub Pages site |
 | `tests/` | Offline tests and real-page fixtures (CSRF tokens and IDs redacted) |
-| `.github/workflows/` | `build-source.yml` (manual, daily, Pages), `tests.yml` |
+| `.github/workflows/` | `build-source.yml` (manual, hourly quick check, daily full, Pages), `tests.yml` |
 
 ## Data contracts
 
@@ -59,6 +60,8 @@ python -m venv .venv
 | `build [--max-minutes M] [--max-topics N] [--refresh N]` | Updates the catalogue from the full index, then converts and validates. Defaults: 300 minutes, no topic cap, 150 refreshes. Writes `data/` and `public/zeigames.json` together, and only when every listed topic is covered and validation passes. |
 | `build --from-catalogue FILE` | Rebuilds offline from a complete catalogue. |
 | `update` | Runs the incremental scrape into `build/checkpoint.json` only. Never publishes. |
+| `--only-if-changed` | Reads the sitemap first and stops (exit 0, nothing written) unless a listed game is new or edited since its last check. Needs a complete published catalogue. Used by the hourly run. |
+| `--no-sitemap` | Skips the sitemap. Edits that keep the title then go unnoticed until the rotating re-check. |
 | `convert` / `validate` | Individual stages. `validate` exits with 1 when the source is invalid. |
 | `--limit N` | Dev only: restricts the run to the newest N topics. Never publishes. |
 
@@ -67,6 +70,7 @@ Exit codes: 0 published; 1 validation failed (for example fewer than 30 valid do
 **Each run:**
 - Fetches the one-page index and compares it with the newer of `data/catalogue.json` and `build/checkpoint.json`.
 - Removes delisted topics, scrapes new ones (newest first), re-scrapes changed ones (slug, search text or name differ), and retries failures.
+- Reads the sitemap. A topic whose `lastmod` is later than its `checkedAt` is re-scraped ("edited"), which catches replaced links that keep the title. If the sitemap is unavailable the run continues without it.
 - Re-checks the `--refresh` oldest-checked unchanged topics.
 - Checkpoints every 25 topics.
 
@@ -83,8 +87,13 @@ Exit codes: 0 published; 1 validation failed (for example fewer than 30 valid do
 - No login and no captcha or challenge bypass.
 
 **GitHub Actions:**
-- `build-source.yml` runs daily (17:00 UTC = midnight Thailand) or by hand, with inputs `max_minutes`, `max_topics` and `refresh`. Job limit is 350 minutes.
+- `build-source.yml` has two schedules:
+  - **Quick, hourly at :23:** reads only the sitemap (about 15 requests, 1.1 MB). If no listed game is new or edited it stops without committing; otherwise it scrapes just those games and publishes. It never bootstraps.
+  - **Full, daily at 17:00 UTC (midnight Thailand):** index plus sitemap, new, changed and edited games, and a re-check of 150 old games.
+  - Manual runs choose `mode` (full or quick), `max_minutes`, `max_topics` and `refresh`. Job limit is 350 minutes.
+  - Both schedules share one concurrency group, so they never run at once. GitHub keeps only one queued run per group, so while a long run is active a newer queued run replaces an older one.
 - The checkpoint is restored from and saved to the Actions cache, even when a run fails.
+- The checkpoint is saved to the cache only when a run did not finish.
 - On success the workflow commits `data/` and `public/zeigames.json`, then deploys `public/` to Pages.
 - On any failure nothing is committed or deployed, and the report and checkpoint are uploaded as an artifact.
 - `tests.yml` runs the tests and validates the committed `zeigames.json` on each push to `main` and on pull requests.

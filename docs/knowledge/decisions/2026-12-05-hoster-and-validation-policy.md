@@ -21,5 +21,15 @@
      - Commit partial catalogues: this conflicts with "commit only from a successful validation run". Rejected.
      - Publish whatever has been scraped so far: this would publish a partial source. Rejected.
 
+8. **Hourly change detection through the sitemap** (2026-12-05, owner request).
+   - ZeiGames posts about 17 new or updated games a day, spread across all hours (sitemap `lastmod`, last 60 days), so no single run time catches them all.
+   - The topic sitemap (about 15 files, 1.1 MB, sorted by topic ID, not by date) gives per-topic `lastmod`. The hourly run stops after reading it unless a listed game's `lastmod` is later than its `checkedAt`, or a topic is newer than the last run.
+   - Unknown topic IDs (non-game forum posts) count only when newer than the catalogue, so each triggers at most one build.
+   - The full daily run also uses `lastmod` to re-scrape edited topics whose titles did not change.
+   - *Alternatives:*
+     - Fixed daily timing: misses about 23 hours of updates. Rejected.
+     - Hourly full runs: about 24 fetches of the 4 MB index a day, plus a commit every run. Rejected.
+     - The sitemap index's own per-file `lastmod`: it is the regeneration time, not a content change, so it can't signal anything. Rejected.
+
 ## Evidence
-See [research note](../research/2026-12-05-zeigames-and-hydra-format.md). Unit tests cover each rule: `tests/test_hosters.py`, `tests/test_converter.py`, `tests/test_validator.py`, `tests/test_pipeline.py`, `tests/test_incremental.py` (with the synthetic site in `tests/fakesite.py`).
+See [research note](../research/2026-12-05-zeigames-and-hydra-format.md). Unit tests cover each rule: `tests/test_hosters.py`, `tests/test_converter.py`, `tests/test_validator.py`, `tests/test_pipeline.py`, `tests/test_incremental.py`, `tests/test_sitemap.py` (with the synthetic site in `tests/fakesite.py`).

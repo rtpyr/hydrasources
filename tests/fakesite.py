@@ -8,6 +8,7 @@ from hydra_sources.config import HttpSettings
 from hydra_sources.http import PoliteClient
 
 INDEX = "https://zeigames.com/all-games/"
+SITEMAP = "https://zeigames.com/sitemap.php"
 
 
 class Resp:
@@ -27,6 +28,8 @@ class FakeSite:
     def __init__(self, n: int = 40):
         self.topics = {i: "v1" for i in range(1, n + 1)}
         self.fail: dict[str, int] = {}
+        # sitemap lastmod per topic (game or not); None = no sitemap served
+        self.lastmod: dict[int, str] | None = None
         self.calls: list[str] = []
         self.headers: dict = {}
 
@@ -68,12 +71,34 @@ class FakeSite:
             return Resp(self.fail[url], "")
         if url == INDEX:
             return Resp(200, self.index_html())
+        if url.startswith(SITEMAP) and self.lastmod is not None:
+            return self.sitemap(url)
         for tid, v in self.topics.items():
             if url == self.topic_url(tid, v):
                 return Resp(200, self.topic_html(tid, v))
             if url == f"https://zeilink.net/api/public/container/s{tid}{v.replace('.', '')}":
                 return Resp(200, self.container_json(tid, v), "application/json")
         return Resp(404, "")
+
+    def sitemap(self, url):
+        ids = sorted(self.lastmod, reverse=True)
+        halves = {"1": ids[: len(ids) // 2], "2": ids[len(ids) // 2:]}
+        if url == SITEMAP:
+            locs = "".join(
+                f"<sitemap><loc>{SITEMAP}?file=sitemap_content_forums_Topic_{k}</loc>"
+                f"<lastmod>2026-12-05T00:00:00+00:00</lastmod></sitemap>" for k in halves)
+            locs += f"<sitemap><loc>{SITEMAP}?file=sitemap_pages_1</loc></sitemap>"
+            return Resp(200, f'<?xml version="1.0"?><sitemapindex>{locs}</sitemapindex>', "text/xml")
+        key = url.rsplit("_", 1)[-1]
+        if "forums_Topic" not in url or key not in halves:
+            return Resp(404, "")
+        body = "".join(
+            f"<url><loc>https://zeigames.com/topic/{t}-x/</loc><lastmod>{self.lastmod[t]}</lastmod></url>"
+            for t in halves[key])
+        return Resp(200, f'<?xml version="1.0"?><urlset>{body}</urlset>', "text/xml")
+
+    def sitemap_calls(self) -> list[str]:
+        return [c for c in self.calls if c.startswith(SITEMAP)]
 
     def topic_calls(self) -> list[str]:
         return [c for c in self.calls if "/topic/" in c]

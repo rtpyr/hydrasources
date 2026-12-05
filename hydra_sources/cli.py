@@ -33,6 +33,7 @@ from .config import (
 from .converter import convert
 from .http import BlockedError, FetchError, PoliteClient
 from .incremental import UpdateSettings, update_catalogue
+from .sitemap import changed_topics, fetch_topic_lastmods
 from .validator import audit_catalogue, validate_source
 
 log = logging.getLogger("hydra_sources")
@@ -135,16 +136,60 @@ def load_baseline(catalogue_path: str, checkpoint_path: str) -> dict | None:
     return data
 
 
-def _update(args) -> dict:
+def set_output(name: str, value: str) -> None:
+    """Expose a step output to GitHub Actions (no-op elsewhere)."""
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write(f"{name}={value}\n")
+
+
+def _update(args) -> dict | None:
+    """Run the incremental update. Returns None when --only-if-changed finds
+    nothing to do (nothing is fetched beyond the sitemap, nothing written)."""
+    client = _client(args)
     baseline = load_baseline(args.catalogue, args.checkpoint)
+    lastmods = None
+    if args.sitemap:
+        try:
+            lastmods = fetch_topic_lastmods(client)
+        except BlockedError:
+            raise
+        except (FetchError, ValueError) as exc:
+            log.warning("sitemap unavailable (%s); edits that keep the title are not detected this run", exc)
+
+    if args.only_if_changed:
+        published = _read_optional(args.catalogue)
+        if not (published and (published.get("coverage") or {}).get("complete")):
+            log.info("--only-if-changed: no complete published catalogue yet; skipping (the full build handles bootstrap)")
+            return None
+        if lastmods is None:
+            log.info("--only-if-changed: sitemap unavailable; skipping until the next run")
+            return None
+        changed = changed_topics(published, lastmods)
+        if not changed:
+            log.info("--only-if-changed: sitemap shows no new or edited topics; nothing to do")
+            return None
+        log.info("--only-if-changed: %d topic(s) new or edited per sitemap: %s%s", len(changed),
+                 ", ".join(map(str, changed[:10])), " ..." if len(changed) > 10 else "")
+
     settings = UpdateSettings(
         max_topics=args.max_topics, max_minutes=args.max_minutes,
         refresh=args.refresh, limit=args.limit,
     )
     return update_catalogue(
-        _client(args), baseline, settings,
+        client, baseline, settings,
         checkpoint=lambda cat: write_json(args.checkpoint, cat),
+        sitemap=lastmods,
     )
+
+
+def _read_optional(path: str) -> dict | None:
+    try:
+        data = read_json(path)
+    except (FileNotFoundError, ValueError):
+        return None
+    return data if isinstance(data, dict) else None
 
 
 def _coverage_line(catalogue: dict) -> str:
@@ -155,6 +200,8 @@ def _coverage_line(catalogue: dict) -> str:
 
 def cmd_update(args) -> int:
     catalogue = _update(args)
+    if catalogue is None:
+        return 0
     log.info("checkpoint %s: %s", args.checkpoint, _coverage_line(catalogue))
     return 0 if catalogue["coverage"]["complete"] else EXIT_INCOMPLETE
 
@@ -177,6 +224,9 @@ def cmd_build(args) -> int:
         catalogue = read_json(args.from_catalogue)
     else:
         catalogue = _update(args)
+    set_output("published", "false")
+    if catalogue is None:
+        return 0
     coverage = catalogue.get("coverage") or {}
     if not coverage.get("complete"):
         log.error("catalogue incomplete (%s); nothing published. Progress kept in %s; "
@@ -210,6 +260,7 @@ def cmd_build(args) -> int:
         "validation passed: %d unique valid downloads (minimum %d); wrote %s, %s, %s",
         validation["validUniqueCount"], args.minimum, args.catalogue, args.source, args.report,
     )
+    set_output("published", "true")
     return 0
 
 
@@ -231,6 +282,11 @@ def build_parser() -> argparse.ArgumentParser:
         sp.add_argument("--limit", type=int, default=0,
                         help="DEV ONLY: restrict the index to the newest N topics; such runs never publish")
         sp.add_argument("--checkpoint", default=DEFAULT_CHECKPOINT_PATH)
+        sp.add_argument("--no-sitemap", dest="sitemap", action="store_false",
+                        help="do not read the sitemap (edits that keep the title go unnoticed)")
+        sp.add_argument("--only-if-changed", action="store_true",
+                        help="read the sitemap first and stop unless a listed topic is new or edited "
+                             "(needs a complete published catalogue; used by the hourly run)")
         sp.add_argument("--delay", type=float, default=d.delay, help="seconds between requests per host")
         sp.add_argument("--timeout", type=float, default=d.timeout)
         sp.add_argument("--retries", type=int, default=d.retries)

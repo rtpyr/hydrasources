@@ -7,10 +7,23 @@ name: Build and deploy Hydra source
 # its time budget, progress is kept in the Actions cache and the next run
 # resumes. zeigames.json is committed and deployed only when every listed topic
 # is covered AND validation passes (>= 30 unique fully valid downloads).
+#
+# Two schedules share this workflow:
+#   full  (daily 00:00 Thailand): index + sitemap, new/changed/edited topics,
+#         plus a rotating re-check of 150 old topics for dead links.
+#   quick (hourly at :23): reads only the sitemap (~15 small requests). If no
+#         listed game is new or edited it stops there; otherwise it scrapes just
+#         those topics and publishes. It never bootstraps.
 
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: "full = everything incl. re-checks; quick = only if the sitemap shows changes"
+        required: false
+        default: "full"
+        type: choice
+        options: [full, quick]
       max_minutes:
         description: "Stop starting new topics after N minutes (job limit is 350)"
         required: false
@@ -24,7 +37,8 @@ on:
         required: false
         default: "150"
   schedule:
-    - cron: "0 17 * * *"   # daily, 17:00 UTC = 00:00 Thailand (UTC+7)
+    - cron: "0 17 * * *"   # full: daily, 17:00 UTC = 00:00 Thailand (UTC+7)
+    - cron: "23 * * * *"   # quick: hourly; keep in sync with the mode check below
 
 permissions:
   contents: read
@@ -39,6 +53,8 @@ jobs:
     timeout-minutes: 350     # GitHub-hosted job limit is 360
     permissions:
       contents: write        # commit refreshed data after a successful validation
+    outputs:
+      published: ${{ steps.build.outputs.published }}
     steps:
       - uses: actions/checkout@v7.0.1
 
@@ -62,17 +78,29 @@ jobs:
           restore-keys: checkpoint-
 
       - name: Update catalogue, convert and validate
-        # Exit codes: 0 published locally; 1 validation failed (< 30 valid etc.);
-        # 2 bot challenge; 3 network/index failure; 4 catalogue incomplete.
-        # Any non-zero code fails the job, so nothing below commits or deploys.
-        run: >
-          python -m hydra_sources build
-          --max-minutes "${{ github.event.inputs.max_minutes || '300' }}"
-          --max-topics "${{ github.event.inputs.max_topics || '0' }}"
-          --refresh "${{ github.event.inputs.refresh || '150' }}"
+        id: build
+        # Exit codes: 0 ok (published=true, or nothing to do); 1 validation
+        # failed (< 30 valid etc.); 2 bot challenge; 3 network/index failure;
+        # 4 catalogue incomplete. Non-zero fails the job: nothing is committed
+        # or deployed. Steps below also require published == 'true'.
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          MODE: ${{ github.event.inputs.mode }}
+          MAX_MINUTES: ${{ github.event.inputs.max_minutes || '300' }}
+          MAX_TOPICS: ${{ github.event.inputs.max_topics || '0' }}
+          REFRESH: ${{ github.event.inputs.refresh || '150' }}
+        run: |
+          if [ "$SCHEDULE" = "23 * * * *" ] || [ "$MODE" = "quick" ]; then
+            echo "Quick mode: sitemap check, scrape only new/edited topics"
+            python -m hydra_sources build --only-if-changed --refresh 0 --max-minutes 45
+          else
+            echo "Full mode"
+            python -m hydra_sources build --max-minutes "$MAX_MINUTES" --max-topics "$MAX_TOPICS" --refresh "$REFRESH"
+          fi
 
       - name: Save resume checkpoint
-        if: always()
+        # only needed when a run did not finish; a published catalogue supersedes it
+        if: always() && steps.build.outcome != 'success'
         uses: actions/cache/save@v6.1.0
         with:
           path: build/checkpoint.json
@@ -90,9 +118,11 @@ jobs:
           retention-days: 30
 
       - name: Re-validate published file
+        if: steps.build.outputs.published == 'true'
         run: python -m hydra_sources validate --source public/zeigames.json
 
       - name: Commit refreshed data
+        if: steps.build.outputs.published == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -107,13 +137,16 @@ jobs:
           fi
 
       - uses: actions/configure-pages@v6.0.0
+        if: steps.build.outputs.published == 'true'
 
       - uses: actions/upload-pages-artifact@v5.0.0
+        if: steps.build.outputs.published == 'true'
         with:
           path: public
 
   deploy:
     needs: build
+    if: needs.build.outputs.published == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
