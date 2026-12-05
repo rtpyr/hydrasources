@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T16:10:51Z",
-  "finishedAt": "2026-12-05T16:10:58Z",
+  "scrapedAt": "2026-12-05T17:14:39Z",
+  "finishedAt": "2026-12-05T17:14:51Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 20,
+  "requestCount": 22,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 1,
-    "required": 1,
+    "scraped": 2,
+    "required": 2,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -295520,7 +295520,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/forza-horizon-6.webp.bbd2a675d76ec6d18f356b6ae966d86c.webp",
       "pageFileSize": "147.55 GB",
       "datePublished": "2026-05-10T21:07:35+00:00",
-      "dateModified": "2026-12-04T17:25:14+00:00",
+      "dateModified": "2026-12-05T17:01:35+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -295568,7 +295568,7 @@
                   "fileSize": "50 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 },
                 {
                   "url": "https://filekeeper.net/s40wkv73bo5j/ForzaHorizon6.v498.592.ZeiRexaGames.com.part2.rar",
@@ -295576,7 +295576,7 @@
                   "fileSize": "50 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 },
                 {
                   "url": "https://filekeeper.net/u3tp945tj583/ForzaHorizon6.v498.592.ZeiRexaGames.com.part3.rar",
@@ -295584,7 +295584,7 @@
                   "fileSize": "47.6 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             },
@@ -295624,8 +295624,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/9529-forza-horizon-6-free-download-v498592-all-dlc-online/|forza horizon 6 free download (v498.592 + all dlc + online)|Forza Horizon 6",
-      "checkedAt": "2026-12-05T07:56:55Z",
-      "lastAttemptAt": "2026-12-05T07:56:55Z"
+      "checkedAt": "2026-12-05T17:14:45Z",
+      "lastAttemptAt": "2026-12-05T17:14:45Z"
     },
     {
       "id": "zeigames-9527",
@@ -319923,7 +319923,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/monster-hunter-world.webp.699390c4cdc8117df22aeec51020569c.webp",
       "pageFileSize": "51.21 GB",
       "datePublished": "2026-04-21T04:42:47+00:00",
-      "dateModified": "2026-09-30T00:56:08+00:00",
+      "dateModified": "2026-12-05T16:25:26+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -320003,8 +320003,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/9254-monster-hunter-world-free-download-v152300-all-dlc-online/|monster hunter: world free download (v15.23.00 + all dlc + online)|Monster Hunter: World",
-      "checkedAt": "2026-12-05T08:03:18Z",
-      "lastAttemptAt": "2026-12-05T08:03:18Z"
+      "checkedAt": "2026-12-05T17:14:47Z",
+      "lastAttemptAt": "2026-12-05T17:14:47Z"
     },
     {
       "id": "zeigames-9253",
