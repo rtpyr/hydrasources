@@ -1,0 +1,13 @@
+[project]
+name = "hydra-sources"
+version = "1.0.0"
+description = "Builds a Hydra Launcher download source from the ZeiGames catalogue"
+requires-python = ">=3.11"
+dependencies = ["requests==2.34.2", "beautifulsoup4==4.15.0"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]

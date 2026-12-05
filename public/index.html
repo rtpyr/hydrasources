@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZeiGames Hydra Source</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1b1b1f; --bg:#fafafa; --muted:#5c5c66; --accent:#2b59c3; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8e8ec; --bg:#121216; --muted:#a0a0aa; --accent:#8fb0ff; } }
+  body { margin:0; padding:2rem 1rem; font:16px/1.6 system-ui, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width:40rem; margin:0 auto; }
+  code { word-break:break-all; }
+  a { color:var(--accent); }
+  p.small { color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ZeiGames Hydra Source</h1>
+  <p>Download source for <a href="https://hydralauncher.gg/docs/download-sources">Hydra Launcher</a>.
+     In Hydra open Settings &rarr; Download sources &rarr; Add source and paste:</p>
+  <p><code id="url">source.json</code></p>
+  <p><a href="source.json">source.json</a></p>
+  <p class="small">Rebuilt weekly. Published only when at least 30 unique, fully valid downloads pass validation.</p>
+</main>
+<script>
+  document.getElementById("url").textContent = new URL("source.json", location.href).href;
+</script>
+</body>
+</html>

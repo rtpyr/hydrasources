@@ -1,0 +1,124 @@
+name: Build and deploy Hydra source
+
+# Every run reads the full ZeiGames index (one page) and updates the catalogue
+# incrementally: new and changed topics are scraped, delisted topics are
+# removed, and a rotating batch of unchanged topics is re-checked. The first run
+# (bootstrap, ~6.8k topics at ~1.5 s each = ~3 h) fits in one job. If a run hits
+# its time budget, progress is kept in the Actions cache and the next run
+# resumes. source.json is committed and deployed only when every listed topic
+# is covered AND validation passes (>= 30 unique fully valid downloads).
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: "Stop starting new topics after N minutes (job limit is 350)"
+        required: false
+        default: "300"
+      max_topics:
+        description: "Max topic pages this run (0 = no limit)"
+        required: false
+        default: "0"
+      refresh:
+        description: "Unchanged topics re-checked this run, oldest first"
+        required: false
+        default: "400"
+  schedule:
+    - cron: "17 3 * * 1"   # weekly, Monday 03:17 UTC
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-source
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350     # GitHub-hosted job limit is 360
+    permissions:
+      contents: write        # commit refreshed data after a successful validation
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install
+        run: pip install -r requirements-dev.txt
+
+      - name: Unit tests
+        run: python -m pytest -q
+
+      - name: Restore resume checkpoint
+        uses: actions/cache/restore@v6.1.0
+        with:
+          path: build/checkpoint.json
+          key: checkpoint-${{ github.run_id }}
+          restore-keys: checkpoint-
+
+      - name: Update catalogue, convert and validate
+        # Exit codes: 0 published locally; 1 validation failed (< 30 valid etc.);
+        # 2 bot challenge; 3 network/index failure; 4 catalogue incomplete.
+        # Any non-zero code fails the job, so nothing below commits or deploys.
+        run: >
+          python -m hydra_sources build
+          --max-minutes "${{ github.event.inputs.max_minutes || '300' }}"
+          --max-topics "${{ github.event.inputs.max_topics || '0' }}"
+          --refresh "${{ github.event.inputs.refresh || '400' }}"
+
+      - name: Save resume checkpoint
+        if: always()
+        uses: actions/cache/save@v6.1.0
+        with:
+          path: build/checkpoint.json
+          key: checkpoint-${{ github.run_id }}
+
+      - name: Upload run reports
+        if: failure()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: run-reports
+          path: |
+            build/validation-report.json
+            build/checkpoint.json
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Re-validate published file
+        run: python -m hydra_sources validate --source public/source.json
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalogue.json data/validation-report.json public/source.json
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "data: refresh ZeiGames Hydra source ($(date -u +%Y-%m-%d))"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v6.0.0
+
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}source.json
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5.0.1
