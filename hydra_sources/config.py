@@ -23,7 +23,7 @@ USER_AGENT = (
 MIN_VALID_DOWNLOADS = 30
 
 DEFAULT_CATALOGUE_PATH = "data/catalogue.json"
-DEFAULT_SOURCE_PATH = "public/source.json"
+DEFAULT_SOURCE_PATH = "public/zeigames.json"
 DEFAULT_REPORT_PATH = "data/validation-report.json"
 # Resume state for incomplete runs. Never published; CI keeps it in the Actions cache.
 DEFAULT_CHECKPOINT_PATH = "build/checkpoint.json"

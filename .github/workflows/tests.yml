@@ -22,4 +22,4 @@ jobs:
       - run: python -m pytest -q
       - name: Validate committed source
         run: |
-          if [ -f public/source.json ]; then python -m hydra_sources validate --source public/source.json; fi
+          if [ -f public/zeigames.json ]; then python -m hydra_sources validate --source public/zeigames.json; fi

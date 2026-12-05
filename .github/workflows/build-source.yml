@@ -5,7 +5,7 @@ name: Build and deploy Hydra source
 # removed, and a rotating batch of unchanged topics is re-checked. The first run
 # (bootstrap, ~6.8k topics at ~1.5 s each = ~3 h) fits in one job. If a run hits
 # its time budget, progress is kept in the Actions cache and the next run
-# resumes. source.json is committed and deployed only when every listed topic
+# resumes. zeigames.json is committed and deployed only when every listed topic
 # is covered AND validation passes (>= 30 unique fully valid downloads).
 
 on:
@@ -90,13 +90,13 @@ jobs:
           retention-days: 30
 
       - name: Re-validate published file
-        run: python -m hydra_sources validate --source public/source.json
+        run: python -m hydra_sources validate --source public/zeigames.json
 
       - name: Commit refreshed data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/catalogue.json data/validation-report.json public/source.json
+          git add data/catalogue.json data/validation-report.json public/zeigames.json
           if git diff --cached --quiet; then
             echo "No data changes."
           else
@@ -120,7 +120,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}source.json
+      url: ${{ steps.deployment.outputs.page_url }}zeigames.json
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5.0.1

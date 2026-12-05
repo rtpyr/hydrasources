@@ -2,8 +2,8 @@
 
 Commands
   update    incremental scrape (full index, bounded work) -> checkpoint only
-  convert   catalogue JSON -> Hydra source.json (+ conversion report)
-  validate  check a source.json (exit 1 when invalid / below minimum)
+  convert   catalogue JSON -> Hydra source file (public/zeigames.json) (+ conversion report)
+  validate  check a source file (exit 1 when invalid / below minimum)
   build     update + convert + validate. Outputs are promoted into data/ and
             public/ ONLY when the catalogue covers every listed topic AND
             validation passes. Otherwise progress stays in the checkpoint.
@@ -240,13 +240,13 @@ def build_parser() -> argparse.ArgumentParser:
     sp.add_argument("--catalogue", default=DEFAULT_CATALOGUE_PATH, help="published catalogue used as baseline")
     sp.set_defaults(func=cmd_update)
 
-    sp = sub.add_parser("convert", help="catalogue -> Hydra source.json")
+    sp = sub.add_parser("convert", help="catalogue -> Hydra source file (public/zeigames.json)")
     sp.add_argument("--catalogue", default=DEFAULT_CATALOGUE_PATH)
     sp.add_argument("--source", default=DEFAULT_SOURCE_PATH)
     sp.add_argument("--compact", action="store_true")
     sp.set_defaults(func=cmd_convert)
 
-    sp = sub.add_parser("validate", help="validate a Hydra source.json")
+    sp = sub.add_parser("validate", help="validate a Hydra source file (public/zeigames.json)")
     sp.add_argument("--source", default=DEFAULT_SOURCE_PATH)
     sp.add_argument("--minimum", type=int, default=MIN_VALID_DOWNLOADS)
     sp.set_defaults(func=cmd_validate)

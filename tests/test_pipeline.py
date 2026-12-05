@@ -19,7 +19,7 @@ def _run_build(tmp_path, monkeypatch, n):
 
 def test_build_publishes_when_valid(tmp_path, monkeypatch):
     assert _run_build(tmp_path, monkeypatch, 30) == 0
-    source = json.loads((tmp_path / "public/source.json").read_text(encoding="utf-8"))
+    source = json.loads((tmp_path / "public/zeigames.json").read_text(encoding="utf-8"))
     assert len(source["downloads"]) == 30
     assert (tmp_path / "data/catalogue.json").exists()
     report = json.loads((tmp_path / "data/validation-report.json").read_text(encoding="utf-8"))
@@ -28,7 +28,7 @@ def test_build_publishes_when_valid(tmp_path, monkeypatch):
 
 def test_build_publishes_nothing_below_minimum(tmp_path, monkeypatch):
     assert _run_build(tmp_path, monkeypatch, 29) == 1
-    assert not (tmp_path / "public/source.json").exists()
+    assert not (tmp_path / "public/zeigames.json").exists()
     assert not (tmp_path / "data/catalogue.json").exists()
     report = json.loads((tmp_path / "build/validation-report.json").read_text(encoding="utf-8"))
     assert report["valid"] is False
@@ -36,9 +36,9 @@ def test_build_publishes_nothing_below_minimum(tmp_path, monkeypatch):
 
 def test_failed_build_keeps_previous_published_files(tmp_path, monkeypatch):
     assert _run_build(tmp_path, monkeypatch, 30) == 0
-    before = (tmp_path / "public/source.json").read_bytes()
+    before = (tmp_path / "public/zeigames.json").read_bytes()
     assert _run_build(tmp_path, monkeypatch, 5) == 1
-    assert (tmp_path / "public/source.json").read_bytes() == before
+    assert (tmp_path / "public/zeigames.json").read_bytes() == before
 
 
 def test_from_catalogue_without_complete_coverage_publishes_nothing(tmp_path, monkeypatch):
@@ -46,7 +46,7 @@ def test_from_catalogue_without_complete_coverage_publishes_nothing(tmp_path, mo
     cat = tmp_path / "in.json"
     cat.write_text(json.dumps(make_catalogue(40, complete=False)), encoding="utf-8")
     assert cli.main(["build", "--from-catalogue", str(cat)]) == cli.EXIT_INCOMPLETE
-    assert not (tmp_path / "public/source.json").exists()
+    assert not (tmp_path / "public/zeigames.json").exists()
 
 
 def test_validate_command_exit_codes(tmp_path, monkeypatch, capsys):
@@ -97,7 +97,7 @@ def test_scrape_offline_with_fixtures(fixture_text):
 def test_publish_is_all_or_nothing(tmp_path, monkeypatch):
     import os
     assert _run_build(tmp_path, monkeypatch, 30) == 0
-    files = ["data/catalogue.json", "public/source.json", "data/validation-report.json"]
+    files = ["data/catalogue.json", "public/zeigames.json", "data/validation-report.json"]
     before = {f: (tmp_path / f).read_bytes() for f in files}
 
     real_replace = os.replace

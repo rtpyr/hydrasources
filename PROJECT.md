@@ -1,7 +1,7 @@
 # Project: ZeiGames → Hydra download source
 
 ## Goal
-Publish a valid Hydra Launcher download source (`source.json`) for the ZeiGames catalogue on GitHub Pages. Refresh it weekly and on demand. Publish only when at least 30 unique, fully valid downloads exist, and never invent links or entries. The owner has confirmed rights to all ZeiGames catalogue download links and to public hosting.
+Publish a valid Hydra Launcher download source (`zeigames.json`) for the ZeiGames catalogue on GitHub Pages. Refresh it weekly and on demand. Publish only when at least 30 unique, fully valid downloads exist, and never invent links or entries. The owner has confirmed rights to all ZeiGames catalogue download links and to public hosting.
 
 ## Layout
 
@@ -21,7 +21,7 @@ Publish a valid Hydra Launcher download source (`source.json`) for the ZeiGames 
 | `data/catalogue.json` | Full structured catalogue of every listed topic: descriptions, versions, publisher, developer, category, cover, all mirrors and dates. Includes `coverage` and `lastRun`. Generated on the first complete build (about 25 MB estimated). |
 | `build/checkpoint.json` | Resume state for incomplete runs. Gitignored; CI keeps it in the Actions cache. |
 | `data/validation-report.json` | Validation result, conversion report and catalogue audit from the last successful build |
-| `public/source.json`, `public/index.html` | The GitHub Pages site |
+| `public/zeigames.json`, `public/index.html` | The GitHub Pages site |
 | `tests/` | Offline tests and real-page fixtures (CSRF tokens and IDs redacted) |
 | `.github/workflows/` | `build-source.yml` (manual, weekly, Pages), `tests.yml` |
 
@@ -56,7 +56,7 @@ python -m venv .venv
 
 | Command | What it does |
 |---|---|
-| `build [--max-minutes M] [--max-topics N] [--refresh N]` | Updates the catalogue from the full index, then converts and validates. Defaults: 300 minutes, no topic cap, 400 refreshes. Writes `data/` and `public/source.json` together, and only when every listed topic is covered and validation passes. |
+| `build [--max-minutes M] [--max-topics N] [--refresh N]` | Updates the catalogue from the full index, then converts and validates. Defaults: 300 minutes, no topic cap, 400 refreshes. Writes `data/` and `public/zeigames.json` together, and only when every listed topic is covered and validation passes. |
 | `build --from-catalogue FILE` | Rebuilds offline from a complete catalogue. |
 | `update` | Runs the incremental scrape into `build/checkpoint.json` only. Never publishes. |
 | `convert` / `validate` | Individual stages. `validate` exits with 1 when the source is invalid. |
@@ -85,7 +85,7 @@ Exit codes: 0 published; 1 validation failed (for example fewer than 30 valid do
 **GitHub Actions:**
 - `build-source.yml` runs weekly (Monday 03:17 UTC) or by hand, with inputs `max_minutes`, `max_topics` and `refresh`. Job limit is 350 minutes.
 - The checkpoint is restored from and saved to the Actions cache, even when a run fails.
-- On success the workflow commits `data/` and `public/source.json`, then deploys `public/` to Pages.
+- On success the workflow commits `data/` and `public/zeigames.json`, then deploys `public/` to Pages.
 - On any failure nothing is committed or deployed, and the report and checkpoint are uploaded as an artifact.
-- `tests.yml` runs the tests and validates the committed `source.json` on each push to `main` and on pull requests.
+- `tests.yml` runs the tests and validates the committed `zeigames.json` on each push to `main` and on pull requests.
 - Repo setup: Pages source is "GitHub Actions"; `github-actions[bot]` must be able to push to `main`.

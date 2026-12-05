@@ -144,14 +144,14 @@ def site_cli(monkeypatch, tmp_path):
 def test_cli_incomplete_build_publishes_nothing_and_resumes(site_cli):
     site, tmp = site_cli
     assert cli.main(["build", "--max-topics", "20"]) == cli.EXIT_INCOMPLETE
-    assert not (tmp / "public/source.json").exists()
+    assert not (tmp / "public/zeigames.json").exists()
     assert not (tmp / "data/catalogue.json").exists()
     assert json.loads((tmp / "build/checkpoint.json").read_text("utf-8"))["coverage"]["recorded"] == 20
 
     site.calls.clear()
     assert cli.main(["build", "--refresh", "0"]) == 0
     assert len(site.topic_calls()) == 20
-    source = json.loads((tmp / "public/source.json").read_text("utf-8"))
+    source = json.loads((tmp / "public/zeigames.json").read_text("utf-8"))
     assert len(source["downloads"]) == 40
     report = json.loads((tmp / "data/validation-report.json").read_text("utf-8"))
     assert report["coverage"]["complete"] is True
@@ -165,27 +165,27 @@ def test_cli_weekly_build_uses_published_catalogue(site_cli):
     site.calls.clear()
     assert cli.main(["build", "--refresh", "3"]) == 0
     assert len(site.topic_calls()) == 1 + 3
-    assert len(json.loads((tmp / "public/source.json").read_text("utf-8"))["downloads"]) == 41
+    assert len(json.loads((tmp / "public/zeigames.json").read_text("utf-8"))["downloads"]) == 41
 
 
 def test_cli_complete_but_under_minimum_publishes_nothing(site_cli):
     site, tmp = site_cli
     site.topics = {i: "v1" for i in range(1, 30)}
     assert cli.main(["build"]) == 1
-    assert not (tmp / "public/source.json").exists()
+    assert not (tmp / "public/zeigames.json").exists()
 
 
 def test_cli_dev_limit_never_publishes(site_cli):
     _, tmp = site_cli
     assert cli.main(["build", "--limit", "35"]) == cli.EXIT_INCOMPLETE
-    assert not (tmp / "public/source.json").exists()
+    assert not (tmp / "public/zeigames.json").exists()
 
 
 def test_cli_update_never_publishes(site_cli):
     _, tmp = site_cli
     assert cli.main(["update"]) == 0
     assert (tmp / "build/checkpoint.json").exists()
-    assert not (tmp / "public/source.json").exists()
+    assert not (tmp / "public/zeigames.json").exists()
 
 
 def test_load_baseline_prefers_newer(tmp_path):
