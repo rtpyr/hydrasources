@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T11:16:55Z",
-  "finishedAt": "2026-12-05T11:17:12Z",
+  "scrapedAt": "2026-12-05T13:33:50Z",
+  "finishedAt": "2026-12-05T13:34:02Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 32,
+  "requestCount": 26,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 7,
-    "required": 7,
+    "scraped": 4,
+    "required": 4,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -2127,7 +2127,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_12/humankind.webp.387e67e6e279485854831a868f729bf9.webp",
       "pageFileSize": "16.58 GB",
       "datePublished": "2026-12-04T23:04:10+00:00",
-      "dateModified": "2026-12-04T23:04:10+00:00",
+      "dateModified": "2026-12-05T12:51:45+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -2183,8 +2183,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12775-humankind-free-download-v10314851-all-dlc/|humankind free download (v1.0.31.4851 + all dlc)|HUMANKIND",
-      "checkedAt": "2026-12-05T09:29:03Z",
-      "lastAttemptAt": "2026-12-05T09:29:03Z"
+      "checkedAt": "2026-12-05T13:33:59Z",
+      "lastAttemptAt": "2026-12-05T13:33:59Z"
     },
     {
       "id": "zeigames-12774",
@@ -39893,7 +39893,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_10/crack.webp.c12cd0b10f4cfd3671c82305998b28fc.webp",
       "pageFileSize": "963 MB",
       "datePublished": "2026-10-27T02:18:45+00:00",
-      "dateModified": "2026-10-30T12:52:39+00:00",
+      "dateModified": "2026-12-05T12:26:48+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -39949,8 +39949,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12279-crack-free-download-v207-online/|crack free download (v2.0.7 + online)|CRACK",
-      "checkedAt": "2026-12-05T11:17:06Z",
-      "lastAttemptAt": "2026-12-05T11:17:06Z"
+      "checkedAt": "2026-12-05T13:34:00Z",
+      "lastAttemptAt": "2026-12-05T13:34:00Z"
     },
     {
       "id": "zeigames-12278",
@@ -51817,12 +51817,12 @@
     {
       "id": "zeigames-12131",
       "topicId": 12131,
-      "topicUrl": "https://zeigames.com/topic/12131-goldilock-one-the-mists-of-jakaira-free-download-build-25837887/",
-      "topicTitle": "Goldilock One: The Mists of Jakaira Free Download (Build 25837887)",
+      "topicUrl": "https://zeigames.com/topic/12131-goldilock-one-the-mists-of-jakaira-free-download-build-26794009/",
+      "topicTitle": "Goldilock One: The Mists of Jakaira Free Download (Build 26794009)",
       "name": "Goldilock One: The Mists of Jakaira",
-      "versionLabel": "Build 25837887",
+      "versionLabel": "Build 26794009",
       "releaseName": "Goldilock One: The Mists of Jakaira",
-      "version": "Build 25837887",
+      "version": "Build 26794009",
       "releaseDate": "3 Feb, 2026",
       "publisher": "Shed of Ideas, SHEDWORKS",
       "developer": "Shed of Ideas",
@@ -51830,7 +51830,7 @@
       "category": "Survival",
       "description": "The inhospitable open-air prison on the icy side of a distant planet, where the worst criminals are sent with their memories erased. Venture forth and immerse yourself in a dense plot filled with dilemmas and choices that will reveal the different faces of a reality previously unknown as you seek to understand the reason for your own exile.\nAs a warrior, every battle is also an opportunity to learn. Observe how powerful enemies move, attack, and use their special abilities. By defeating them, you can absorb their techniques and transform them into new special attacks, adapted to your character’s combat style.\nDevelop relationships with various NPCs; depending on your decisions, some may join your adventure as companions. Switch control between them in real-time, accessing unique challenges and previously inaccessible areas.\nUse N'skita Crystals to imbue your equipment with special properties. Insert them into available sockets and witness the results—both in the attributes of your gear (damage type, defense, etc.) and in the visual effects seen in your attacks.\nChallenge creatures ranging from native beings of a new planet to genetically modified creatures and even futuristic machines. Encounter creations inspired by mythological elements from various cultures and Brazilian folklore.\nGather and loot resources to be used in crafting recipes that can be completed with NPCs. If managed well, your results can bring advantages to your journey, including potions, food, and even eq…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_10/goldilock-one-the-mists-of-jakaira.webp.a39585591aafa53cc397b43b3fb48d0d.webp",
-      "pageFileSize": "8.35 GB",
+      "pageFileSize": "9.26 GB",
       "datePublished": "2026-10-12T11:42:29+00:00",
       "dateModified": "2026-11-30T11:36:51+00:00",
       "otherLinks": [],
@@ -51841,13 +51841,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/c6rx1clpdc3p/Goldilock.One.The.Mists.of.Jakaira.ZeiGames.com.zip",
-                  "fileName": "Goldilock.One.The.Mists.of.Jakaira.ZeiGames.com.zip",
-                  "fileSize": "8.4 GB",
+                  "url": "https://filesyard.com/f/SvhnzUNJee",
+                  "fileName": "Goldilock.One.The.Mists.of.Jakaíra.v90.4.ZeiRexaGames.com.rar",
+                  "fileSize": "9.3 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -51855,16 +51855,16 @@
               ]
             },
             {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://fileq.net/b0lunmgzfp34.html",
-                  "fileName": "Goldilock.One.The.Mists.of.Jakaira.ZeiGames.com.zip",
-                  "fileSize": "8.4 GB",
+                  "url": "https://datanodes.to/069eefet5m1n/Goldilock.One.The.Mists.of.Jakaíra.v90.4.ZeiRexaGames.com.rar",
+                  "fileName": "Goldilock.One.The.Mists.of.Jaka�ra.v90.4.ZeiRexaGames.com.rar",
+                  "fileSize": "9.3 GB",
                   "label": null,
-                  "active": false,
-                  "hydraHoster": null
+                  "active": true,
+                  "hydraHoster": "Datanodes"
                 }
               ]
             },
@@ -51873,9 +51873,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/asOG2THgDx",
-                  "fileName": "Goldilock.One.The.Mists.of.Jakaira.ZeiGames.com.zip",
-                  "fileSize": "8.4 GB",
+                  "url": "https://vikingfile.com/f/3xTHo6ZXa3",
+                  "fileName": "Goldilock.One.The.Mists.of.JakaÃ­ra.v90.4.ZeiRexaGames.com.rar",
+                  "fileSize": "9.3 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -51887,9 +51887,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12131-goldilock-one-the-mists-of-jakaira-free-download-build-25837887/|goldilock one: the mists of jakaira free download (build 25837887)|Goldilock One: The Mists of Jakaira",
-      "checkedAt": "2026-12-05T06:53:31Z",
-      "lastAttemptAt": "2026-12-05T06:53:31Z"
+      "indexFingerprint": "https://zeigames.com/topic/12131-goldilock-one-the-mists-of-jakaira-free-download-build-26794009/|goldilock one: the mists of jakaira free download (build 26794009)|Goldilock One: The Mists of Jakaira",
+      "checkedAt": "2026-12-05T13:33:55Z",
+      "lastAttemptAt": "2026-12-05T13:33:55Z"
     },
     {
       "id": "zeigames-12130",
@@ -148755,12 +148755,12 @@
     {
       "id": "zeigames-11128",
       "topicId": 11128,
-      "topicUrl": "https://zeigames.com/topic/11128-forest-doesnt-care-free-download-build-24638618-online/",
-      "topicTitle": "Forest Doesn’t Care Free Download (Build 24638618 + Online)",
+      "topicUrl": "https://zeigames.com/topic/11128-forest-doesnt-care-free-download-build-26814722-online/",
+      "topicTitle": "Forest Doesn’t Care Free Download (Build 26814722 + Online)",
       "name": "Forest Doesn’t Care",
-      "versionLabel": "Build 24638618 + Online",
+      "versionLabel": "Build 26814722 + Online",
       "releaseName": "Forest Doesn’t Care",
-      "version": "Build 24638618",
+      "version": "Build 26814722",
       "releaseDate": "29 Aug, 2025",
       "publisher": "MOROZ GAMES",
       "developer": "MOROZ GAMES",
@@ -148768,7 +148768,7 @@
       "category": "Survival",
       "description": "You came to the forest for something simple. To breathe. To walk. To fish, hunt, gather mushrooms — and disappear from the noise for a while.\nThen something found you first. You wake up alone in the middle of the woods, disoriented.\nSomewhere in the distance, you spot an old fire lookout tower. It’s the only landmark you have.\nMaybe the only chance you have left.\nForest Doesn’t Care throws you into a dense, living wilderness inspired by real terrain: deep forests, swamps, hills, abandoned places, hidden paths, and long stretches of silence that feel almost too real.\nWhat begins as a desperate search for help slowly turns into something much stranger.\nReach remote towers. Search abandoned places. Follow traces left by people who came before you. Meet the few who still live here — and decide whether they are helping you, using you, or lying to you.\nThis is not a base-building sandbox.\nYou won’t be cutting down forests or constructing massive structures. Survival here is practical, limited, and grounded in reality. You are not here to conquer the forest. You are here to survive it.\nWhether you want a quiet life in the woods or a brutal fight to survive, the game offers multiple ways to play:\nPeaceful — explore, fish, gather, and enjoy the forest at your own pace Survival — balance freedom, danger, and the need to stay alive Hardcore — harsher conditions, higher risk, less forgiveness One Life — no second chances\nWhat starts as a search for help can turn into a calm life in the…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/forest-doesn-t-care.webp.bc8b746a47b04325bc744aa5bc4c439e.webp",
-      "pageFileSize": "21.81 GB",
+      "pageFileSize": "18.98 GB",
       "datePublished": "2026-08-11T06:33:32+00:00",
       "dateModified": "2026-08-11T06:33:32+00:00",
       "otherLinks": [],
@@ -148779,13 +148779,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/ukiy4a5dps9e/Forest.Doesnt.Care.ZeiGames.com.zip",
-                  "fileName": "Forest.Doesnt.Care.ZeiGames.com.zip",
-                  "fileSize": "21.8 GB",
+                  "url": "https://filesyard.com/f/aBtYhyJZb8",
+                  "fileName": "Forest.Doesnt.Care.ZeiRexaGames.com.rar",
+                  "fileSize": "19 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -148793,16 +148793,16 @@
               ]
             },
             {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://fileq.net/r8pp9bd1t71v.html",
-                  "fileName": "Forest.Doesnt.Care.ZeiGames.com.zip",
-                  "fileSize": "21.8 GB",
+                  "url": "https://datanodes.to/t5e3mpyjkqnm/Forest.Doesnt.Care.ZeiRexaGames.com.rar",
+                  "fileName": "Forest.Doesnt.Care.ZeiRexaGames.com.rar",
+                  "fileSize": "19 GB",
                   "label": null,
-                  "active": false,
-                  "hydraHoster": null
+                  "active": true,
+                  "hydraHoster": "Datanodes"
                 }
               ]
             },
@@ -148811,26 +148811,12 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/ItyZL2i7FF",
-                  "fileName": "Forest.Doesnt.Care.ZeiGames.com.zip",
-                  "fileSize": "21.8 GB",
+                  "url": "https://vikingfile.com/f/MhTQsUMZNM",
+                  "fileName": "Forest.Doesnt.Care.ZeiRexaGames.com.rar",
+                  "fileSize": "19 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
-                }
-              ]
-            },
-            {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
-              "parts": [
-                {
-                  "url": "https://fileditchfiles.st/alpha24/a017866dd45f85fd8f76/Forest.Doesnt.Care.ZeiGames.com.zip",
-                  "fileName": "Forest.Doesnt.Care.ZeiGames.com.zip",
-                  "fileSize": "21.8 GB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
                 }
               ]
             }
@@ -148839,9 +148825,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/11128-forest-doesnt-care-free-download-build-24638618-online/|forest doesn’t care free download (build 24638618 + online)|Forest Doesn’t Care",
-      "checkedAt": "2026-12-05T07:18:58Z",
-      "lastAttemptAt": "2026-12-05T07:18:58Z"
+      "indexFingerprint": "https://zeigames.com/topic/11128-forest-doesnt-care-free-download-build-26814722-online/|forest doesn’t care free download (build 26814722 + online)|Forest Doesn’t Care",
+      "checkedAt": "2026-12-05T13:33:58Z",
+      "lastAttemptAt": "2026-12-05T13:33:58Z"
     },
     {
       "id": "zeigames-11127",

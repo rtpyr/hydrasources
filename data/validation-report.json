@@ -1,6 +1,6 @@
 {
   "valid": true,
-  "scrapedAt": "2026-12-05T11:16:55Z",
+  "scrapedAt": "2026-12-05T13:33:50Z",
   "coverage": {
     "listed": 6786,
     "recorded": 6786,
@@ -9,8 +9,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 7,
-    "required": 7,
+    "scraped": 4,
+    "required": 4,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -4835,10 +4835,9 @@
       },
       {
         "id": "zeigames-12131",
-        "title": "Goldilock One: The Mists of Jakaira (Build 25837887)",
+        "title": "Goldilock One: The Mists of Jakaira (Build 26794009)",
         "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: FileQ"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -11086,11 +11085,9 @@
       },
       {
         "id": "zeigames-11128",
-        "title": "Forest Doesn’t Care (Build 24638618 + Online)",
+        "title": "Forest Doesn’t Care (Build 26814722 + Online)",
         "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: FileQ",
-          "unsupported hoster: Fileditch"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -74629,21 +74626,21 @@
     },
     "supportedLinksByHoster": {
       "vikingfile": 6668,
-      "datanodes": 1364,
+      "datanodes": 1366,
       "filekeeper": 1066,
       "rootz": 2
     },
     "unsupportedLinksByHoster": {
-      "filesyard": 1091,
-      "fileditch": 3267,
-      "fileq": 4978,
-      "datavaults": 5913,
+      "filesyard": 1093,
+      "fileditch": 3266,
+      "fileq": 4976,
+      "datavaults": 5911,
       "cloudfam": 298,
       "vikingfile": 1,
       "akirabox": 2083,
       "transfer": 16,
       "rootz": 3
     },
-    "inactiveLinks": 12259
+    "inactiveLinks": 12257
   }
 }
