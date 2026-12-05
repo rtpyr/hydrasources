@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T10:41:57Z",
-  "finishedAt": "2026-12-05T10:42:12Z",
+  "scrapedAt": "2026-12-05T11:16:55Z",
+  "finishedAt": "2026-12-05T11:17:12Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 26,
+  "requestCount": 32,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 4,
-    "required": 4,
+    "scraped": 7,
+    "required": 7,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -12400,12 +12400,12 @@
     {
       "id": "zeigames-12643",
       "topicId": 12643,
-      "topicUrl": "https://zeigames.com/topic/12643-pc-store-together-free-download-v121-online/",
-      "topicTitle": "PC Store Together Free Download (v1.2.1 + Online)",
+      "topicUrl": "https://zeigames.com/topic/12643-pc-store-together-free-download-v140-online/",
+      "topicTitle": "PC Store Together Free Download (v1.4.0 + Online)",
       "name": "PC Store Together",
-      "versionLabel": "v1.2.1 + Online",
+      "versionLabel": "v1.4.0 + Online",
       "releaseName": "PC Store Together",
-      "version": "v1.2.1 | Build 26985459",
+      "version": "v1.4.0 | Build 27149238",
       "releaseDate": "24 Nov, 2026",
       "publisher": "Sykes Games, Nightmare Studios",
       "developer": "Sykes Games, Nightmare Studios",
@@ -12413,7 +12413,7 @@
       "category": "Simulation",
       "description": "You and your friends pooled everything you had, signed the lease on an empty unit and hung a sign in the window. Bare shelves, one workbench, just enough cash to fill a single order.\nBuild it. Fix it. Sell it. Try not to argue over who's stuck on the register.\nEvery build is done by hand. Mount the CPU, seat the RAM, screw in the motherboard, close the panel and pray it posts.\nReal part-by-part assembly: CPU, cooler, RAM, GPU, PSU, storage, fans. Compatibility actually matters. Wrong socket, wrong slot, not enough watts, no boot Thermals, wattage and performance are simulated, so a bad build is a bad build Benchmark the finished rig and slap a price tag on it\nCustomers drag in machines that \"just stopped working.\" No error message. No details. Sometimes no side panel.\nTest components one at a time to find the faulty part Repair, replace or upgrade, then bill accordingly Deliver a working PC back to a customer who still insists it was fine before\nExpand the shop, add workbenches, testing stations and display areas Unlock better hardware tiers as your reputation grows Decorate and lay out the store exactly how you want it Turn a one-room repair shop into the biggest hardware store in the city\nFull online co-op from the first minute. No solo-only career mode, no unlocking multiplayer later.\nPlay with up to 4 players in the same shop Split the jobs: one on builds, one on repairs, one on the register, one \"supervising\" Work the same PC together, hand parts back and forth, fix eac…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_11/pc-store-together.webp.f1f7ffe0dcb0e3a1d50cde59a9b5e23a.webp",
-      "pageFileSize": "1.73 GB",
+      "pageFileSize": "1.83 GB",
       "datePublished": "2026-11-24T23:26:00+00:00",
       "dateModified": "2026-12-03T09:34:43+00:00",
       "otherLinks": [],
@@ -12428,26 +12428,12 @@
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/Au8TcHderg",
-                  "fileName": "PC.Store.Together.v1.2.1.ZeiGames.com.rar",
-                  "fileSize": "1.7 GB",
+                  "url": "https://filesyard.com/f/pGEnragseY",
+                  "fileName": "PC.Store.SIm.v1.4.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.8 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "datanodes",
-              "hosterName": "Datanodes",
-              "parts": [
-                {
-                  "url": "https://datanodes.to/ywdxrzv1q619/PC.Store.Together.v1.2.1.ZeiGames.com.rar",
-                  "fileName": "PC.Store.Together.v1.2.1.ZeiGames.com.rar",
-                  "fileSize": "1.7 GB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": "Datanodes"
                 }
               ]
             },
@@ -12456,12 +12442,26 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/ZRJZ0qcOOC",
-                  "fileName": "PC.Store.Together.v1.2.1.ZeiGames.com.rar",
-                  "fileSize": "1.7 GB",
+                  "url": "https://vikingfile.com/f/d1tRadjfUH",
+                  "fileName": "PC.Store.SIm.v1.4.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.8 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/g16sic2843ol/PC.Store.SIm.v1.4.0.ZeiRexaGames.com.rar",
+                  "fileName": "PC.Store.SIm.v1.4.0.ZeiRexaGames.com.rar",
+                  "fileSize": "1.8 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -12470,9 +12470,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12643-pc-store-together-free-download-v121-online/|pc store together free download (v1.2.1 + online)|PC Store Together",
-      "checkedAt": "2026-12-05T09:32:23Z",
-      "lastAttemptAt": "2026-12-05T09:32:23Z"
+      "indexFingerprint": "https://zeigames.com/topic/12643-pc-store-together-free-download-v140-online/|pc store together free download (v1.4.0 + online)|PC Store Together",
+      "checkedAt": "2026-12-05T11:17:00Z",
+      "lastAttemptAt": "2026-12-05T11:17:00Z"
     },
     {
       "id": "zeigames-12642",
@@ -12568,12 +12568,12 @@
     {
       "id": "zeigames-12641",
       "topicId": 12641,
-      "topicUrl": "https://zeigames.com/topic/12641-no-asteroids-free-download-v107-online/",
-      "topicTitle": "No Asteroids Free Download (v1.0.7 + Online)",
+      "topicUrl": "https://zeigames.com/topic/12641-no-asteroids-free-download-v1015-online/",
+      "topicTitle": "No Asteroids Free Download (v1.0.15 + Online)",
       "name": "No Asteroids",
-      "versionLabel": "v1.0.7 + Online",
+      "versionLabel": "v1.0.15 + Online",
       "releaseName": "No Asteroids",
-      "version": "v1.0.7 | Build 26947642",
+      "version": "v1.0.15 | Build 27142596",
       "releaseDate": "24 Nov, 2026",
       "publisher": "Unruled Games",
       "developer": "Unruled Games",
@@ -12581,7 +12581,7 @@
       "category": "Simulation",
       "description": "An asteroid of 5,000,000 m³ will hit Earth in 90 days. The government already spent 90 days arguing about who pays. Then one miner came to the tender with his own pickaxe. He asked for no money and said the asteroid would pay for itself. The vote was unanimous, for the first time in history. You are that miner. Every day you fly down and dig while your air lasts. Back on the ship you sell the ore and buy bigger tools and guns. A big counter shows how many m³ are left. On the first day it hardly moves. Later your ship fires at the rock while you dig, and the number goes down much faster.\nFrom a pickaxe to a missile swarm\nYou start with the pickaxe you brought. The last tool is a swarm of small homing missiles. Big pieces break off and float away, and you can ride them.\nThe ship shoots too\nEarth has rockets that are already paid for, but they are aimed at the neighbors. So your ship starts with no guns, and you buy them with the ore money. They fire at the asteroid on their own. The most expensive one shoots a black hole into the rock.\nBring a crew\nThe contract is for one miner, but the government does not check how many came. Up to 8 players can dig the same asteroid in online co-op. The pay is still zero. The ore money goes into one wallet, and the host decides who can spend it. Anyone who sits in the lander can start a 10-second count, or kick a friend out of the hatch. If you are not in the lander when it leaves the asteroid, you black out and lose your cargo. The campaign…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_11/no-asteroids.webp.9eb9414b9357d0a3410be8ca7773f2a6.webp",
-      "pageFileSize": "484 MB",
+      "pageFileSize": "596 MB",
       "datePublished": "2026-11-24T23:02:29+00:00",
       "dateModified": "2026-11-24T23:02:29+00:00",
       "otherLinks": [],
@@ -12596,9 +12596,9 @@
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/QJdkPRT3Ej",
-                  "fileName": "No.Asteroids.v1.0.7.ZeiGames.com.rar",
-                  "fileSize": "483.7 MB",
+                  "url": "https://filesyard.com/f/tPfbSUCW9w",
+                  "fileName": "No.Asteroids.v1.0.15.ZeiRexaGames.com.rar",
+                  "fileSize": "595.7 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -12610,9 +12610,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/Q8OFdavcIt",
-                  "fileName": "No.Asteroids.v1.0.7.ZeiGames.com.rar",
-                  "fileSize": "483.7 MB",
+                  "url": "https://vikingfile.com/f/oC6UaYc1Go",
+                  "fileName": "No.Asteroids.v1.0.15.ZeiRexaGames.com.rar",
+                  "fileSize": "595.7 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -12624,26 +12624,12 @@
               "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://datanodes.to/p5ldj67wn7vf/No.Asteroids.v1.0.7.ZeiGames.com.rar",
-                  "fileName": "No.Asteroids.v1.0.7.ZeiGames.com.rar",
-                  "fileSize": "483.7 MB",
+                  "url": "https://datanodes.to/c74hfs2ravch/No.Asteroids.v1.0.15.ZeiRexaGames.com.rar",
+                  "fileName": "No.Asteroids.v1.0.15.ZeiRexaGames.com.rar",
+                  "fileSize": "595.7 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "Datanodes"
-                }
-              ]
-            },
-            {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
-              "parts": [
-                {
-                  "url": "https://itsfileditchfiles.st/balpha52/026f8cbe63d9aa637ef8/No.Asteroids.v1.0.7.ZeiGames.com.rar",
-                  "fileName": "No.Asteroids.v1.0.7.ZeiGames.com.rar",
-                  "fileSize": "483.7 MB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
                 }
               ]
             }
@@ -12652,9 +12638,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12641-no-asteroids-free-download-v107-online/|no asteroids free download (v1.0.7 + online)|No Asteroids",
-      "checkedAt": "2026-12-05T09:32:26Z",
-      "lastAttemptAt": "2026-12-05T09:32:26Z"
+      "indexFingerprint": "https://zeigames.com/topic/12641-no-asteroids-free-download-v1015-online/|no asteroids free download (v1.0.15 + online)|No Asteroids",
+      "checkedAt": "2026-12-05T11:17:03Z",
+      "lastAttemptAt": "2026-12-05T11:17:03Z"
     },
     {
       "id": "zeigames-12640",
@@ -30437,12 +30423,12 @@
     {
       "id": "zeigames-12407",
       "topicId": 12407,
-      "topicUrl": "https://zeigames.com/topic/12407-playrooms-free-download-build-26488509-support-dlc/",
-      "topicTitle": "Playrooms Free Download (Build 26488509 + Support DLC)",
+      "topicUrl": "https://zeigames.com/topic/12407-playrooms-free-download-v103-support-dlc/",
+      "topicTitle": "Playrooms Free Download (v1.0.3 + Support DLC)",
       "name": "Playrooms",
-      "versionLabel": "Build 26488509 + Support DLC",
+      "versionLabel": "v1.0.3 + Support DLC",
       "releaseName": "Playrooms",
-      "version": "v1.0.0 | Build 26488509",
+      "version": "v1.0.3 | Build 27049430",
       "releaseDate": "4 Nov, 2026",
       "publisher": "Two Pixels UG",
       "developer": "Two Pixels UG",
@@ -30450,7 +30436,7 @@
       "category": "Simulation",
       "description": "Thousands of balls lie scattered across the Playrooms. Someone should put them back, and there's no one else here. Almost no one.\nYou don't know how long you've been working here, but you know what needs doing: over 200,000 balls are scattered everywhere, and you bring them back to their ball pits. Nobody told you why.\nYour Job\nCollect the balls. Bring them back. Fill the ball pits. Full ball pits unlock new abilities, and collected balls are your currency. Eventually you'll have enough for the key to the next area. The work stays the same, only the room changes. Tiles, water, endless corridors, a hallway with more doors than it should have.\nTools\nThe more balls you collect, the more equipment you can afford. A scoop or a flashlight. Everything you need to keep working.\nObserve Working Hours\nWhen your shift is over, the lights start to go out one by one. Then there is only one thing that matters: stay in the light! Because you don't want to find out what is waiting for you in the darkness.\nFlexible Working Arrangements\nNo fear at all, the way it’s meant to be, or no second chances? You decide how dangerous your job gets.",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_11/playrooms.webp.6701f19d5ce6c72c063e2e293b9c3ad4.webp",
-      "pageFileSize": "3.10 GB",
+      "pageFileSize": "3.08 GB",
       "datePublished": "2026-11-05T08:53:38+00:00",
       "dateModified": "2026-11-05T09:31:10+00:00",
       "otherLinks": [],
@@ -30465,8 +30451,8 @@
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/H4rhq4BcYm",
-                  "fileName": "Playrooms.ZeiGames.com.rar",
+                  "url": "https://filesyard.com/f/NdDahZwZQq",
+                  "fileName": "Playrooms.v1.0.3.ZeiRexaGames.com.rar",
                   "fileSize": "3.1 GB",
                   "label": null,
                   "active": true,
@@ -30475,30 +30461,30 @@
               ]
             },
             {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://itsfileditchfiles.st/balpha44/bf3d3e0f8abc9f64fdc8/Playrooms.ZeiGames.com.rar",
-                  "fileName": "Playrooms.ZeiGames.com.rar",
+                  "url": "https://vikingfile.com/f/Y2iqzQu89c",
+                  "fileName": "Playrooms.v1.0.3.ZeiRexaGames.com.rar",
                   "fileSize": "3.1 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "VikingFile"
                 }
               ]
             },
             {
-              "hoster": "filekeeper",
-              "hosterName": "FileKeeper",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://filekeeper.net/uqdnmotyg3ar/Playrooms.ZeiGames.com.rar",
-                  "fileName": "Playrooms.ZeiGames.com.rar",
+                  "url": "https://datanodes.to/1bvtmmcki18w/Playrooms.v1.0.3.ZeiRexaGames.com.rar",
+                  "fileName": "Playrooms.v1.0.3.ZeiRexaGames.com.rar",
                   "fileSize": "3.1 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -30507,9 +30493,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12407-playrooms-free-download-build-26488509-support-dlc/|playrooms free download (build 26488509 + support dlc)|Playrooms",
-      "checkedAt": "2026-12-05T09:38:03Z",
-      "lastAttemptAt": "2026-12-05T09:38:03Z"
+      "indexFingerprint": "https://zeigames.com/topic/12407-playrooms-free-download-v103-support-dlc/|playrooms free download (v1.0.3 + support dlc)|Playrooms",
+      "checkedAt": "2026-12-05T11:17:04Z",
+      "lastAttemptAt": "2026-12-05T11:17:04Z"
     },
     {
       "id": "zeigames-12406",
@@ -39892,12 +39878,12 @@
     {
       "id": "zeigames-12279",
       "topicId": 12279,
-      "topicUrl": "https://zeigames.com/topic/12279-crack-free-download-v1112-online/",
-      "topicTitle": "CRACK Free Download (v1.1.12 + Online)",
+      "topicUrl": "https://zeigames.com/topic/12279-crack-free-download-v207-online/",
+      "topicTitle": "CRACK Free Download (v2.0.7 + Online)",
       "name": "CRACK",
-      "versionLabel": "v1.1.12 + Online",
+      "versionLabel": "v2.0.7 + Online",
       "releaseName": "CRACK",
-      "version": "v1.1.12 | Build 26332957",
+      "version": "v2.0.7 | Build 27117602",
       "releaseDate": "26 Oct, 2026",
       "publisher": "Rafoli",
       "developer": "Rafoli",
@@ -39905,7 +39891,7 @@
       "category": "Adventure",
       "description": "CRACK is a 1-4 player co-op adventure where you and your friends work together to uncover what's inside a mysterious giant egg.\nThere is an egg.\nIt is very big.\nYour job is simple: crack it open. Don’t ask why.\nWho built this laboratory?\nWhy are you here?\nUnlock hidden rooms and upgrade your tools throughout the facility.\nThe Egg reacts to you.\nListen closely.\nFind out what's inside. Whatever happens after that is above your pay grade.\nI’m building CRACK in public from Day 1! Follow the development on social media, and tell me what to develop next.",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_10/crack.webp.c12cd0b10f4cfd3671c82305998b28fc.webp",
-      "pageFileSize": "856 MB",
+      "pageFileSize": "963 MB",
       "datePublished": "2026-10-27T02:18:45+00:00",
       "dateModified": "2026-10-30T12:52:39+00:00",
       "otherLinks": [],
@@ -39920,9 +39906,9 @@
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/br6lQKL91T",
-                  "fileName": "CRACK.v1.1.12.ZeiGames.com.rar",
-                  "fileSize": "856.1 MB",
+                  "url": "https://filesyard.com/f/dvxpXvzvEK",
+                  "fileName": "CRACK.v2.0.7.ZeiRexaGames.com.rar",
+                  "fileSize": "963.1 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -39934,9 +39920,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/6pr9jKUNoG",
-                  "fileName": "CRACK.v1.1.12.ZeiGames.com.rar",
-                  "fileSize": "856.1 MB",
+                  "url": "https://vikingfile.com/f/pyy3Gq9WXe",
+                  "fileName": "CRACK.v2.0.7.ZeiRexaGames.com.rar",
+                  "fileSize": "963.1 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -39944,16 +39930,16 @@
               ]
             },
             {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://itsfileditchfiles.st/alpha41/0f48c5ada9c6a48a3cd8/CRACK.v1.1.12.ZeiGames.com.rar",
-                  "fileName": "CRACK.v1.1.12.ZeiGames.com.rar",
-                  "fileSize": "856.1 MB",
+                  "url": "https://datanodes.to/yud4p5xradnn/CRACK.v2.0.7.ZeiRexaGames.com.rar",
+                  "fileName": "CRACK.v2.0.7.ZeiRexaGames.com.rar",
+                  "fileSize": "963.1 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -39962,9 +39948,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12279-crack-free-download-v1112-online/|crack free download (v1.1.12 + online)|CRACK",
-      "checkedAt": "2026-12-05T06:49:53Z",
-      "lastAttemptAt": "2026-12-05T06:49:53Z"
+      "indexFingerprint": "https://zeigames.com/topic/12279-crack-free-download-v207-online/|crack free download (v2.0.7 + online)|CRACK",
+      "checkedAt": "2026-12-05T11:17:06Z",
+      "lastAttemptAt": "2026-12-05T11:17:06Z"
     },
     {
       "id": "zeigames-12278",
@@ -77039,12 +77025,12 @@
     {
       "id": "zeigames-11870",
       "topicId": 11870,
-      "topicUrl": "https://zeigames.com/topic/11870-dressmaker-free-download-build-25955471/",
-      "topicTitle": "Dressmaker Free Download (Build 25955471)",
+      "topicUrl": "https://zeigames.com/topic/11870-dressmaker-free-download-build-26869276/",
+      "topicTitle": "Dressmaker Free Download (Build 26869276)",
       "name": "Dressmaker",
-      "versionLabel": "Build 25955471",
+      "versionLabel": "Build 26869276",
       "releaseName": "Dressmaker",
-      "version": "Build 25955471",
+      "version": "Build 26869276",
       "releaseDate": "21 Sep, 2026",
       "publisher": "Free Lives",
       "developer": "Cozy Lives",
@@ -77052,7 +77038,7 @@
       "category": "Simulation",
       "description": "Choose fabric, arrange and cut out patterns, sew garments and add decorations. Dressmaker is a cozy simulation game where every part of making a dress is under your control.\nWhether your pattern is aligned to the grain or cut on bias, how you choose to arrange and cut out your fabric is what appears on the final dress. Take full control over what fabric to use for each panel of your garment.\nFeed your fabric through the sewing machine to stitch it together.\nDecorate your dress with buttons, bows and appliqué. Add lace trims and other accessories wherever you like with complete creative freedom.\nMeet a whole town of people hoping to fill their wardrobes with custom-made dresses tailored specially to important events and their individual tastes. Create dresses to impress them, or display your own designs in your shop window and sell pre-made dresses off of the rack.\nBuy from a wide range of fabrics, including cotton, linen, wool, silk and velvet. Design and colour your dress in your sketchbook, adding fabric samples and appliqué. Arrange and cut out your dress pattern, preview them on a mannequin and sew them together. Turn in your dresses to your customers to gain both reputation and coin. Pet the kitty.",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_09/dressmaker.webp.32f3adb405ed3cb342a81302cde43054.webp",
-      "pageFileSize": "319 MB",
+      "pageFileSize": "313 MB",
       "datePublished": "2026-09-21T14:36:17+00:00",
       "dateModified": "2026-11-27T19:26:39+00:00",
       "otherLinks": [],
@@ -77063,41 +77049,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
-              "parts": [
-                {
-                  "url": "https://datavaults.co/jkwo7r7gsxm5/Dressmaker.ZeiGames.com.zip",
-                  "fileName": "Dressmaker.ZeiGames.com.zip",
-                  "fileSize": "319.3 MB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
               "hoster": "filesyard",
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/i9ib5V8j2K",
-                  "fileName": "Dressmaker.ZeiGames.com.zip",
-                  "fileSize": "319.3 MB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
-              "parts": [
-                {
-                  "url": "https://fileq.net/5c3g4w15abt6.html",
-                  "fileName": "Dressmaker.ZeiGames.com.zip",
-                  "fileSize": "319.3 MB",
+                  "url": "https://filesyard.com/f/vugEtSxJbK",
+                  "fileName": "Dressmaker.ZeiRexaGames.com.rar",
+                  "fileSize": "312.7 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -77109,9 +77067,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/Ojt3pdkNpE",
-                  "fileName": "Dressmaker.ZeiGames.com.zip",
-                  "fileSize": "319.3 MB",
+                  "url": "https://vikingfile.com/f/qBWqD6MCs2",
+                  "fileName": "Dressmaker.ZeiRexaGames.com.rar",
+                  "fileSize": "312.7 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -77119,16 +77077,16 @@
               ]
             },
             {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://itsfileditchfiles.st/balpha31/4b067d143806492303d0/Dressmaker.ZeiGames.com.zip",
-                  "fileName": "Dressmaker.ZeiGames.com.zip",
-                  "fileSize": "319.3 MB",
+                  "url": "https://datanodes.to/vkewkbct81zr/Dressmaker.ZeiRexaGames.com.rar",
+                  "fileName": "Dressmaker.ZeiRexaGames.com.rar",
+                  "fileSize": "312.7 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -77137,9 +77095,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/11870-dressmaker-free-download-build-25955471/|dressmaker free download (build 25955471)|Dressmaker",
-      "checkedAt": "2026-12-05T07:00:52Z",
-      "lastAttemptAt": "2026-12-05T07:00:52Z"
+      "indexFingerprint": "https://zeigames.com/topic/11870-dressmaker-free-download-build-26869276/|dressmaker free download (build 26869276)|Dressmaker",
+      "checkedAt": "2026-12-05T11:17:07Z",
+      "lastAttemptAt": "2026-12-05T11:17:07Z"
     },
     {
       "id": "zeigames-11869",
@@ -294756,12 +294714,12 @@
     {
       "id": "zeigames-9538",
       "topicId": 9538,
-      "topicUrl": "https://zeigames.com/topic/9538-everything-is-crab-the-animal-evolution-roguelite-free-download-build-23052099-supporter-pack-dlc/",
-      "topicTitle": "Everything is Crab: The Animal Evolution Roguelite Free Download (Build 23052099 + Supporter Pack DLC)",
+      "topicUrl": "https://zeigames.com/topic/9538-everything-is-crab-the-animal-evolution-roguelite-free-download-v130-supporter-pack-dlc/",
+      "topicTitle": "Everything is Crab: The Animal Evolution Roguelite Free Download (v1.3.0 + Supporter Pack DLC)",
       "name": "Everything is Crab: The Animal Evolution Roguelite",
-      "versionLabel": "Build 23052099 + Supporter Pack DLC",
+      "versionLabel": "v1.3.0 + Supporter Pack DLC",
       "releaseName": "Everything is Crab: The Animal Evolution Roguelite",
-      "version": "v1.0.0.8074 | Build 23052099",
+      "version": "v1.3.0 | Build 26367943",
       "releaseDate": "8 May, 2026",
       "publisher": "Secret Mode",
       "developer": "Odd Dreams Digital",
@@ -294769,7 +294727,7 @@
       "category": "Action",
       "description": "Set in a living ecosystem , 'Everything is Crab' is a cute, challenging, highly replayable action roguelite . Make animal inspired evolutionary choices to concoct your own unique creature every run, both mechanically and visually.\nIt's Spore meets Modern Roguelites\nAs everybody knows, eventually, every organism ends up evolving into a crab. Right?\nWell, except for you. Choose your own evolutionary path and strategy to thrive and defeat convergent evolution. Take that, science!\nOver 125 abilities combine to create a plethora of different builds and playstyles: Become a wily trickster, a ferocious predator, a gregarious leader, a nimble nomad, or take on any number of other survival strategies.\nLegs! Claws! Pincers! Wings! More Legs! Fur! Tail! Scales! Tentacles! I SAID MORE LEGS!!! Build your formidable, visually awkward chimera or get Darwin'd in the process.",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/everything-is-crab-the-animal-evolution-roguelite.webp.cec023be5e2bdc553b91fb6ceab816d7.webp",
-      "pageFileSize": "235 MB",
+      "pageFileSize": "256 MB",
       "datePublished": "2026-05-11T01:14:52+00:00",
       "dateModified": "2026-05-12T14:19:14+00:00",
       "otherLinks": [],
@@ -294780,29 +294738,15 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/vmkih10c5xag/Everything.is.Crab.v1.0.0.8074.ZeiGames.com.zip",
-                  "fileName": "Everything.is.Crab.v1.0.0.8074.ZeiGames.com.zip",
-                  "fileSize": "235 MB",
+                  "url": "https://filesyard.com/f/pqmub23yRD",
+                  "fileName": "Everything.is.Crab.v1.3.0.ZeiRexaGames.com.rar",
+                  "fileSize": "255.9 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
-              "parts": [
-                {
-                  "url": "https://fileq.net/tvrrscu1wtue.html",
-                  "fileName": "Everything.is.Crab.v1.0.0.8074.ZeiGames.com.zip",
-                  "fileSize": "235 MB",
-                  "label": null,
-                  "active": false,
                   "hydraHoster": null
                 }
               ]
@@ -294812,9 +294756,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/b2ipfXB7ix",
-                  "fileName": "Everything.is.Crab.v1.0.0.8074.ZeiGames.com.zip",
-                  "fileSize": "235 MB",
+                  "url": "https://vikingfile.com/f/hbTsD9KqI1",
+                  "fileName": "Everything.is.Crab.v1.3.0.ZeiRexaGames.com.rar",
+                  "fileSize": "255.9 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -294822,16 +294766,16 @@
               ]
             },
             {
-              "hoster": "akirabox",
-              "hosterName": "Akirabox",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://akirabox.com/M2BGwW0kPGj4/file",
-                  "fileName": "Everything.is.Crab.v1.0.0.8074.ZeiGames.com.zip",
-                  "fileSize": "234.96 MB",
+                  "url": "https://datanodes.to/1wli8n4hdj70/Everything.is.Crab.v1.3.0.ZeiRexaGames.com.rar",
+                  "fileName": "Everything.is.Crab.v1.3.0.ZeiRexaGames.com.rar",
+                  "fileSize": "255.9 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -294840,9 +294784,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/9538-everything-is-crab-the-animal-evolution-roguelite-free-download-build-23052099-supporter-pack-dlc/|everything is crab: the animal evolution roguelite free download (build 23052099 + supporter pack dlc)|Everything is Crab: The Animal Evolution Roguelite",
-      "checkedAt": "2026-12-05T07:56:42Z",
-      "lastAttemptAt": "2026-12-05T07:56:42Z"
+      "indexFingerprint": "https://zeigames.com/topic/9538-everything-is-crab-the-animal-evolution-roguelite-free-download-v130-supporter-pack-dlc/|everything is crab: the animal evolution roguelite free download (v1.3.0 + supporter pack dlc)|Everything is Crab: The Animal Evolution Roguelite",
+      "checkedAt": "2026-12-05T11:17:09Z",
+      "lastAttemptAt": "2026-12-05T11:17:09Z"
     },
     {
       "id": "zeigames-9537",
@@ -411488,7 +411432,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/jianghu-chronicles.webp.3bcb912a34acff1d03f9966eb15a4109.webp",
       "pageFileSize": "1.46 GB",
       "datePublished": "2025-12-21T10:29:02+00:00",
-      "dateModified": "2026-12-05T10:18:53+00:00",
+      "dateModified": "2026-12-05T10:37:23+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -411544,8 +411488,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/7644-jianghu-chronicles-free-download-v130/|jianghu chronicles free download (v1.3.0)|JIANGHU CHRONICLES",
-      "checkedAt": "2026-12-05T10:20:19Z",
-      "lastAttemptAt": "2026-12-05T10:20:19Z"
+      "checkedAt": "2026-12-05T11:17:10Z",
+      "lastAttemptAt": "2026-12-05T11:17:10Z"
     },
     {
       "id": "zeigames-7643",

@@ -1,6 +1,6 @@
 {
   "valid": true,
-  "scrapedAt": "2026-12-05T10:41:57Z",
+  "scrapedAt": "2026-12-05T11:16:55Z",
   "coverage": {
     "listed": 6786,
     "recorded": 6786,
@@ -9,8 +9,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 4,
-    "required": 4,
+    "scraped": 7,
+    "required": 7,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -1169,7 +1169,7 @@
       },
       {
         "id": "zeigames-12643",
-        "title": "PC Store Together (v1.2.1 + Online)",
+        "title": "PC Store Together (v1.4.0 + Online)",
         "notes": [
           "unsupported hoster: Filesyard"
         ]
@@ -1184,10 +1184,9 @@
       },
       {
         "id": "zeigames-12641",
-        "title": "No Asteroids (v1.0.7 + Online)",
+        "title": "No Asteroids (v1.0.15 + Online)",
         "notes": [
-          "unsupported hoster: Filesyard",
-          "unsupported hoster: Fileditch"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -2830,10 +2829,9 @@
       },
       {
         "id": "zeigames-12407",
-        "title": "Playrooms (Build 26488509 + Support DLC)",
+        "title": "Playrooms (v1.0.3 + Support DLC)",
         "notes": [
-          "unsupported hoster: Filesyard",
-          "unsupported hoster: Fileditch"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -3727,10 +3725,9 @@
       },
       {
         "id": "zeigames-12279",
-        "title": "CRACK (v1.1.12 + Online)",
+        "title": "CRACK (v2.0.7 + Online)",
         "notes": [
-          "unsupported hoster: Filesyard",
-          "unsupported hoster: Fileditch"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -6909,12 +6906,9 @@
       },
       {
         "id": "zeigames-11870",
-        "title": "Dressmaker (Build 25955471)",
+        "title": "Dressmaker (Build 26869276)",
         "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: Filesyard",
-          "unsupported hoster: FileQ",
-          "unsupported hoster: Fileditch"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -17667,11 +17661,9 @@
       },
       {
         "id": "zeigames-9538",
-        "title": "Everything is Crab: The Animal Evolution Roguelite (Build 23052099 + Supporter Pack DLC)",
+        "title": "Everything is Crab: The Animal Evolution Roguelite (v1.3.0 + Supporter Pack DLC)",
         "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: FileQ",
-          "unsupported hoster: Akirabox"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -74636,22 +74628,22 @@
       ]
     },
     "supportedLinksByHoster": {
-      "vikingfile": 6667,
-      "datanodes": 1360,
-      "filekeeper": 1067,
+      "vikingfile": 6668,
+      "datanodes": 1364,
+      "filekeeper": 1066,
       "rootz": 2
     },
     "unsupportedLinksByHoster": {
-      "filesyard": 1090,
-      "fileditch": 3271,
-      "fileq": 4980,
-      "datavaults": 5915,
+      "filesyard": 1091,
+      "fileditch": 3267,
+      "fileq": 4978,
+      "datavaults": 5913,
       "cloudfam": 298,
       "vikingfile": 1,
-      "akirabox": 2084,
+      "akirabox": 2083,
       "transfer": 16,
       "rootz": 3
     },
-    "inactiveLinks": 12260
+    "inactiveLinks": 12259
   }
 }
