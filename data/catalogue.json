@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T10:19:43Z",
-  "finishedAt": "2026-12-05T10:20:22Z",
+  "scrapedAt": "2026-12-05T10:41:57Z",
+  "finishedAt": "2026-12-05T10:42:12Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 62,
+  "requestCount": 26,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 22,
-    "required": 22,
+    "scraped": 4,
+    "required": 4,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -42542,12 +42542,12 @@
     {
       "id": "zeigames-12243",
       "topicId": 12243,
-      "topicUrl": "https://zeigames.com/topic/12243-groundwork-simulator-free-download-v0135-online/",
-      "topicTitle": "Groundwork Simulator Free Download (v0.1.3.5 + Online)",
+      "topicUrl": "https://zeigames.com/topic/12243-groundwork-simulator-free-download-v01410-online/",
+      "topicTitle": "Groundwork Simulator Free Download (v0.1.4.10 + Online)",
       "name": "Groundwork Simulator",
-      "versionLabel": "v0.1.3.5 + Online",
+      "versionLabel": "v0.1.4.10 + Online",
       "releaseName": "Groundwork Simulator",
-      "version": "v0.1.3.5 | Build 26656261",
+      "version": "v0.1.4.10 | Build 27121279",
       "releaseDate": "22 Oct, 2026",
       "publisher": "XYZ STUDIO",
       "developer": "XYZ STUDIO",
@@ -42555,7 +42555,7 @@
       "category": "Simulation",
       "description": "WELCOME TO GROUNDWORK SIMULATOR\nGroundwork Simulator puts you behind the controls of heavy machinery, with a landscape to reshape and gold to uncover. Dig into the hillside, haul material across your site and set up the equipment that turns a bucket of dirt into your next gold recovery. Work at your own pace or share the job with friends.\nEVERY BUCKET CHANGES THE LANDSCAPE\nDig trenches, cut into hillsides and build up piles as you shape your worksite. Every scoop changes the ground you work on, creating new routes, steeper slopes and fresh challenges. Plan your approach, the ground you leave behind becomes the foundation for your next job.\nREALISTIC PHYSICS\nDig with a realistic excavation engine and simulated hydraulic feedback that brings resistance to every scoop. Feel your machine respond as the bucket meets the ground and material builds up inside it. Adjust your angle and work with the available hydraulic power to cut through the terrain, fill your bucket and lift the load.\nFROM DIRT TO GOLD\nExplore the land in search of gold-rich ground. Drill and test for deposits, choose your digging spot and set up your wash plant. Excavate promising material, wash it through the sluice boxes and process the concentrate on the shaking table, from your first test hole to your next gold recovery.\nWORK SOLO OR SHARE THE SITE\nRun the operation yourself or divide the work in online co-op. Take the excavator while a friend handles transport, or keep material moving together between the di…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_10/groundwork-simulator.webp.6c1b6ee05d661b529df910fe64466c80.webp",
-      "pageFileSize": "7.32 GB",
+      "pageFileSize": "8.26 GB",
       "datePublished": "2026-10-24T16:04:18+00:00",
       "dateModified": "2026-10-24T16:04:18+00:00",
       "otherLinks": [],
@@ -42570,26 +42570,12 @@
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/W6u3eCGuPT",
-                  "fileName": "Groundwork.Simulator.v0.1.3.5.ZeiGames.com.rar",
-                  "fileSize": "7.3 GB",
+                  "url": "https://filesyard.com/f/VWxvfuaqrY",
+                  "fileName": "Groundwork.Simulator.v0.1.4.10.ZeiRexaGames.com.rar",
+                  "fileSize": "8.3 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "datanodes",
-              "hosterName": "Datanodes",
-              "parts": [
-                {
-                  "url": "https://datanodes.to/lp4xuswnd6jt/Groundwork.Simulator.v0.1.3.5.ZeiGames.com.rar",
-                  "fileName": "Groundwork.Simulator.v0.1.3.5.ZeiGames.com.rar",
-                  "fileSize": "7.3 GB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": "Datanodes"
                 }
               ]
             },
@@ -42598,9 +42584,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/yW72XB8ITb",
-                  "fileName": "Groundwork.Simulator.v0.1.3.5.ZeiGames.com.rar",
-                  "fileSize": "7.3 GB",
+                  "url": "https://vikingfile.com/f/pPDELPOAYR",
+                  "fileName": "Groundwork.Simulator.v0.1.4.10.ZeiRexaGames.com.rar",
+                  "fileSize": "8.3 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -42608,16 +42594,16 @@
               ]
             },
             {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://itsfileditchfiles.st/balpha49/8290ee5a683562dbe7e2/Groundwork.Simulator.v0.1.3.5.ZeiGames.com.rar",
-                  "fileName": "Groundwork.Simulator.v0.1.3.5.ZeiGames.com.rar",
-                  "fileSize": "7.3 GB",
+                  "url": "https://datanodes.to/tv7r5i0dsdkj/Groundwork.Simulator.v0.1.4.10.ZeiRexaGames.com.rar",
+                  "fileName": "Groundwork.Simulator.v0.1.4.10.ZeiRexaGames.com.rar",
+                  "fileSize": "8.3 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -42626,9 +42612,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12243-groundwork-simulator-free-download-v0135-online/|groundwork simulator free download (v0.1.3.5 + online)|Groundwork Simulator",
-      "checkedAt": "2026-12-05T06:50:44Z",
-      "lastAttemptAt": "2026-12-05T06:50:44Z"
+      "indexFingerprint": "https://zeigames.com/topic/12243-groundwork-simulator-free-download-v01410-online/|groundwork simulator free download (v0.1.4.10 + online)|Groundwork Simulator",
+      "checkedAt": "2026-12-05T10:42:05Z",
+      "lastAttemptAt": "2026-12-05T10:42:05Z"
     },
     {
       "id": "zeigames-12242",
@@ -49717,12 +49703,12 @@
     {
       "id": "zeigames-12156",
       "topicId": 12156,
-      "topicUrl": "https://zeigames.com/topic/12156-over-the-hill-free-download-build-26326013-supporter-edition-dlc-online/",
-      "topicTitle": "over the hill Free Download (Build 26326013 + Supporter Edition DLC + Online)",
+      "topicUrl": "https://zeigames.com/topic/12156-over-the-hill-free-download-build-26790649-supporter-edition-dlc-online/",
+      "topicTitle": "over the hill Free Download (Build 26790649 + Supporter Edition DLC + Online)",
       "name": "over the hill",
-      "versionLabel": "Build 26326013 + Supporter Edition DLC + Online",
+      "versionLabel": "Build 26790649 + Supporter Edition DLC + Online",
       "releaseName": "over the hill",
-      "version": "Build 26326013",
+      "version": "Build 26790649",
       "releaseDate": "14 Oct, 2026",
       "publisher": "Funselektor Labs Inc.",
       "developer": "Funselektor Labs Inc.",
@@ -49730,9 +49716,9 @@
       "category": "Adventure",
       "description": "Explore, navigate, and uncover the vast wilderness of over the hill, the newest installation from the creator of art of rally. Ramble your way through varied biomes inspired by real-world locations, from valleys to mountains and everything in between.\nTake to the trails solo or with up to three friends. Cruise through scenic landscapes, tackle challenging off-road routes, and work together to overcome the obstacles standing between you and your destination.\nDifferent situations call for different solutions. Use planks to cross gaps, deploy winches to recover vehicles and navigate difficult terrain, and bring the right equipment to help you overcome the challenges ahead. Whether you're carefully planning your route or improvising your way through a tricky situation, the journey is always in your hands.\nExplore forests, lakesides, and mountains as you uncover remote cabins, scenic viewpoints, natural landmarks, meteorites that have fallen from the sky, and portals that can take you to new areas. Dynamic weather and day/night cycles can transform the world around you and change the conditions of your journey.\nSpot native wildlife and use the in-game camera to document your discoveries. Photograph the animals you encounter to fill out your wildlife compendium, or stop to capture an awe-inspiring landscape, a beautiful sunset, or any other moment worth remembering.\nFind upgrades and equipment throughout the world to help you take on the terrain ahead. Stop at merchants and cabins…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_10/over-the-hill.webp.18fde7635a3cb502b50acc11d66efed5.webp",
-      "pageFileSize": "3.06 GB",
+      "pageFileSize": "3.08 GB",
       "datePublished": "2026-10-14T18:58:20+00:00",
-      "dateModified": "2026-11-30T00:37:18+00:00",
+      "dateModified": "2026-12-05T10:38:05+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -49745,8 +49731,8 @@
               "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://filesyard.com/f/Q6YEYBQfw9",
-                  "fileName": "over.the.hill.ZeiGames.com.rar",
+                  "url": "https://filesyard.com/f/28gdGBtFQc",
+                  "fileName": "over.the.hill.ZeiRexaGames.com.rar",
                   "fileSize": "3.1 GB",
                   "label": null,
                   "active": true,
@@ -49759,8 +49745,8 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/4zYy6VVWbS",
-                  "fileName": "over.the.hill.ZeiGames.com.rar",
+                  "url": "https://vikingfile.com/f/qDD86Vfq49",
+                  "fileName": "over.the.hill.ZeiRexaGames.com.rar",
                   "fileSize": "3.1 GB",
                   "label": null,
                   "active": true,
@@ -49769,16 +49755,16 @@
               ]
             },
             {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://itsfileditchfiles.st/balpha40/7793da9b7585aa0352f1/over.the.hill.ZeiGames.com.rar",
-                  "fileName": "over.the.hill.ZeiGames.com.rar",
+                  "url": "https://datanodes.to/yfpqv9isf7ht/over.the.hill.ZeiRexaGames.com.rar",
+                  "fileName": "over.the.hill.ZeiRexaGames.com.rar",
                   "fileSize": "3.1 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -49787,9 +49773,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/12156-over-the-hill-free-download-build-26326013-supporter-edition-dlc-online/|over the hill free download (build 26326013 + supporter edition dlc + online)|over the hill",
-      "checkedAt": "2026-12-05T06:52:55Z",
-      "lastAttemptAt": "2026-12-05T06:52:55Z"
+      "indexFingerprint": "https://zeigames.com/topic/12156-over-the-hill-free-download-build-26790649-supporter-edition-dlc-online/|over the hill free download (build 26790649 + supporter edition dlc + online)|over the hill",
+      "checkedAt": "2026-12-05T10:42:08Z",
+      "lastAttemptAt": "2026-12-05T10:42:08Z"
     },
     {
       "id": "zeigames-12155",
@@ -143589,12 +143575,12 @@
     {
       "id": "zeigames-11183",
       "topicId": 11183,
-      "topicUrl": "https://zeigames.com/topic/11183-sort-them-ducks-free-download-build-24748635/",
-      "topicTitle": "Sort Them Ducks Free Download (Build 24748635)",
+      "topicUrl": "https://zeigames.com/topic/11183-sort-them-ducks-free-download-build-26995653-online/",
+      "topicTitle": "Sort Them Ducks Free Download (Build 26995653 + Online)",
       "name": "Sort Them Ducks",
-      "versionLabel": "Build 24748635",
+      "versionLabel": "Build 26995653 + Online",
       "releaseName": "Sort Them Ducks",
-      "version": "Build 24748635",
+      "version": "Build 26995653",
       "releaseDate": "13 Aug, 2026",
       "publisher": "Mr.Duck",
       "developer": "Mr.Duck",
@@ -143602,7 +143588,7 @@
       "category": "Simulation",
       "description": "Sort Them Ducks is a cozy organizing simulator where your goal is simple: pick up rubber ducks and place them on the correct shelves. Discover thousands of unique ducks, unlock helpful abilities, and transform a cluttered store into a perfectly organized collection—one duck at a time.\nThousands of rubber ducks have been delivered, but they're completely mixed up. Pirate ducks, wizard ducks, astronauts, knights, chefs, dinosaurs, and many more are scattered throughout the store. It's your job to sort every duck into its proper category and bring order back to the shelves.\nNo rush. No pressure. Just ducks.\nEvery shelf starts empty, and ducks are everywhere.\nAs you organize the store, shelves slowly fill with colorful collections, making every section feel more complete. Watching the store transform from a mess into a perfectly organized display is satisfying every step of the way.\nPick up ducks from around the store, identify their category, and place them on the correct shelf.\nThe better you know your ducks, the faster you'll organize the store. Every correctly sorted duck earns money to help you improve your abilities.\nUnlock powerful upgrades that make organizing even more satisfying.\nCarry more ducks at once, move faster, highlight matching ducks, reveal the correct shelf, automatically collect nearby ducks, and unlock even more abilities as your collection grows.\n🦆 Sort over 4,000 unique rubber ducks into their correct shelves.\n🏪 Organize a colorful duck store filled with…",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/sort-them-ducks.webp.c11b5b700045f19a6f9e5e603deeded4.webp",
-      "pageFileSize": "574 MB",
+      "pageFileSize": "1.28 GB",
       "datePublished": "2026-08-14T10:22:48+00:00",
       "dateModified": "2026-08-14T10:22:48+00:00",
       "otherLinks": [],
@@ -143613,27 +143599,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/9nylww0pj8tt/Sort.Them.Ducks.ZeiGames.com.zip",
-                  "fileName": "Sort.Them.Ducks.ZeiGames.com.zip",
-                  "fileSize": "574.5 MB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
-              "parts": [
-                {
-                  "url": "https://fileq.net/6xzhbnlf7gs6.html",
-                  "fileName": "Sort.Them.Ducks.ZeiGames.com.zip",
-                  "fileSize": "574.5 MB",
+                  "url": "https://filesyard.com/f/28A7EnaH93",
+                  "fileName": "Sort.Them.Ducks.ZeiRexaGames.com.rar",
+                  "fileSize": "1.3 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -143645,9 +143617,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/a8ETOKkSpm",
-                  "fileName": "Sort.Them.Ducks.ZeiGames.com.zip",
-                  "fileSize": "574.5 MB",
+                  "url": "https://vikingfile.com/f/Uy1Yyw22qV",
+                  "fileName": "Sort.Them.Ducks.ZeiRexaGames.com.rar",
+                  "fileSize": "1.3 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -143655,16 +143627,16 @@
               ]
             },
             {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://fileditchfiles.st/balpha5/cff97168951e2b1bd6d4/Sort.Them.Ducks.ZeiGames.com.zip",
-                  "fileName": "Sort.Them.Ducks.ZeiGames.com.zip",
-                  "fileSize": "574.5 MB",
+                  "url": "https://datanodes.to/56qk76gksndm/Sort.Them.Ducks.ZeiRexaGames.com.rar",
+                  "fileName": "Sort.Them.Ducks.ZeiRexaGames.com.rar",
+                  "fileSize": "1.3 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -143673,9 +143645,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/11183-sort-them-ducks-free-download-build-24748635/|sort them ducks free download (build 24748635)|Sort Them Ducks",
-      "checkedAt": "2026-12-05T07:17:37Z",
-      "lastAttemptAt": "2026-12-05T07:17:37Z"
+      "indexFingerprint": "https://zeigames.com/topic/11183-sort-them-ducks-free-download-build-26995653-online/|sort them ducks free download (build 26995653 + online)|Sort Them Ducks",
+      "checkedAt": "2026-12-05T10:42:09Z",
+      "lastAttemptAt": "2026-12-05T10:42:09Z"
     },
     {
       "id": "zeigames-11182",
@@ -348706,12 +348678,12 @@
     {
       "id": "zeigames-8888",
       "topicId": 8888,
-      "topicUrl": "https://zeigames.com/topic/8888-workers-resources-soviet-republic-free-download-v1117-all-dlc/",
-      "topicTitle": "Workers & Resources: Soviet Republic Free Download (v1.1.1.7 + ALL DLC)",
+      "topicUrl": "https://zeigames.com/topic/8888-workers-resources-soviet-republic-free-download-v1209-all-dlc/",
+      "topicTitle": "Workers & Resources: Soviet Republic Free Download (v1.2.0.9 + ALL DLC)",
       "name": "Workers & Resources: Soviet Republic",
-      "versionLabel": "v1.1.1.7 + ALL DLC",
+      "versionLabel": "v1.2.0.9 + ALL DLC",
       "releaseName": "Workers & Resources: Soviet Republic",
-      "version": "v1.1.1.7 | Build 22505847",
+      "version": "v1.2.0.9 | Build 26953348",
       "releaseDate": "20 Jun, 2024",
       "publisher": "Hooded Horse",
       "developer": "3Division",
@@ -348719,9 +348691,9 @@
       "category": "Simulation",
       "description": "Manage all aspects of your republic in this soviet-themed city builder game. A planned economy puts you in control of everything from mining resources to manufacturing goods and providing services – use this power to make decisions that impact your citizens’ day-to-day lives and their ultimate loyalty to the nation. Whether it’s construction, transportation, trade, healthcare, education, entertainment, tourism, or any of the countless other facets of a full-fledged city, it’s up to you to determine availability, accessibility, and quality. Contend with a deep simulation of global supply chains as you seek fertile soils, ore veins, and viable lands upon which to build your nation – let the radio stations sing your praises and the citizens rejoice in their glorious soviet republic.\nMultiple complex simulations work together to bring your cities to life in Workers & Resources: Soviet Republic – whether it’s the price of goods in the global market, the proper distribution of electricity and water, or the increased supply of heat during the winter months, everything can be manipulated with the right actions. Adjust your game settings based on your appetite for complexity in particular areas – civil engineers, urban planners, economists, and simulation enthusiasts will all be able to experience the mechanics they love.",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/workers-and-resources-soviet-republic.webp.abbb6b466fc83747894aeb08156bb404.webp",
-      "pageFileSize": "7.51 GB",
+      "pageFileSize": "8.70 GB",
       "datePublished": "2026-03-19T15:26:14+00:00",
-      "dateModified": "2026-11-25T01:51:51+00:00",
+      "dateModified": "2026-12-05T10:38:21+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -348730,41 +348702,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/9rbh1ogcsvy1/SovietRepublic.ZeiGames.com.zip",
-                  "fileName": "SovietRepublic.ZeiGames.com.zip",
-                  "fileSize": "7.5 GB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
-              "parts": [
-                {
-                  "url": "https://fileq.net/ddkiyx8bpjl8",
-                  "fileName": "SovietRepublic.ZeiGames.com.zip",
-                  "fileSize": "7.5 GB",
-                  "label": null,
-                  "active": false,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "akirabox",
-              "hosterName": "Akirabox",
-              "parts": [
-                {
-                  "url": "https://akirabox.com/Xkrzok1E5zBO/file",
-                  "fileName": "SovietRepublic.ZeiGames.com.zip",
-                  "fileSize": "7.51 GB",
+                  "url": "https://filesyard.com/f/s3kd7Mj8Qk",
+                  "fileName": "SovietRepublic.v1.2.0.9.ZeiRexaGames.com.rar",
+                  "fileSize": "8.7 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -348776,9 +348720,9 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/z1F7XVhP4T",
-                  "fileName": "SovietRepublic.ZeiGames.com.zip",
-                  "fileSize": "7.5 GB",
+                  "url": "https://vikingfile.com/f/wOGi0GablV",
+                  "fileName": "SovietRepublic.v1.2.0.9.ZeiRexaGames.com.rar",
+                  "fileSize": "8.7 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
@@ -348786,16 +348730,16 @@
               ]
             },
             {
-              "hoster": "filekeeper",
-              "hosterName": "FileKeeper",
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://filekeeper.net/pa13rqm1yhji",
-                  "fileName": "SovietRepublic.ZeiGames.com.zip",
-                  "fileSize": "7.5 GB",
+                  "url": "https://datanodes.to/7netrv9e4l2i/SovietRepublic.v1.2.0.9.ZeiRexaGames.com.rar",
+                  "fileName": "SovietRepublic.v1.2.0.9.ZeiRexaGames.com.rar",
+                  "fileSize": "8.7 GB",
                   "label": null,
-                  "active": false,
-                  "hydraHoster": null
+                  "active": true,
+                  "hydraHoster": "Datanodes"
                 }
               ]
             }
@@ -348804,9 +348748,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/8888-workers-resources-soviet-republic-free-download-v1117-all-dlc/|workers & resources: soviet republic free download (v1.1.1.7 + all dlc)|Workers & Resources: Soviet Republic",
-      "checkedAt": "2026-12-05T08:11:09Z",
-      "lastAttemptAt": "2026-12-05T08:11:09Z"
+      "indexFingerprint": "https://zeigames.com/topic/8888-workers-resources-soviet-republic-free-download-v1209-all-dlc/|workers & resources: soviet republic free download (v1.2.0.9 + all dlc)|Workers & Resources: Soviet Republic",
+      "checkedAt": "2026-12-05T10:42:11Z",
+      "lastAttemptAt": "2026-12-05T10:42:11Z"
     },
     {
       "id": "zeigames-8887",
