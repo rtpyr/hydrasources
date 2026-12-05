@@ -1,7 +1,7 @@
 # Hydra Sources
 
 Open Settings → Download sources → Add source, then paste:
-
+zeigames:
 ```
 https://rtpyr.github.io/hydrasources/zeigames.json
 ```
