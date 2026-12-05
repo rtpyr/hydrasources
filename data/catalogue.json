@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T13:33:50Z",
-  "finishedAt": "2026-12-05T13:34:02Z",
+  "scrapedAt": "2026-12-05T16:10:51Z",
+  "finishedAt": "2026-12-05T16:10:58Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 26,
+  "requestCount": 20,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 4,
-    "required": 4,
+    "scraped": 1,
+    "required": 1,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -77040,7 +77040,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_09/dressmaker.webp.32f3adb405ed3cb342a81302cde43054.webp",
       "pageFileSize": "313 MB",
       "datePublished": "2026-09-21T14:36:17+00:00",
-      "dateModified": "2026-11-27T19:26:39+00:00",
+      "dateModified": "2026-12-05T14:21:53+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -77096,8 +77096,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/11870-dressmaker-free-download-build-26869276/|dressmaker free download (build 26869276)|Dressmaker",
-      "checkedAt": "2026-12-05T11:17:07Z",
-      "lastAttemptAt": "2026-12-05T11:17:07Z"
+      "checkedAt": "2026-12-05T16:10:56Z",
+      "lastAttemptAt": "2026-12-05T16:10:56Z"
     },
     {
       "id": "zeigames-11869",
