@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-06T01:43:30Z",
-  "finishedAt": "2026-12-06T01:43:43Z",
+  "scrapedAt": "2026-12-06T03:17:40Z",
+  "finishedAt": "2026-12-06T03:17:54Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6789,
   "scrapeLimit": 0,
-  "requestCount": 26,
+  "requestCount": 28,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 4,
-    "required": 4,
+    "scraped": 5,
+    "required": 5,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -248774,7 +248774,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/rayman-legends.webp.a602b34a4eb785107a9ba2168e9ed409.webp",
       "pageFileSize": "4.88 GB",
       "datePublished": "2026-06-11T00:52:21+00:00",
-      "dateModified": "2026-12-05T20:19:07+00:00",
+      "dateModified": "2026-12-06T02:13:02+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -248844,8 +248844,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/10062-rayman-legends-free-download-build-11244312-online/|rayman legends free download (build 11244312 + online)|Rayman Legends",
-      "checkedAt": "2026-12-05T21:12:25Z",
-      "lastAttemptAt": "2026-12-05T21:12:25Z"
+      "checkedAt": "2026-12-06T03:17:46Z",
+      "lastAttemptAt": "2026-12-06T03:17:46Z"
     },
     {
       "id": "zeigames-10061",
@@ -295751,7 +295751,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/forza-horizon-6.webp.bbd2a675d76ec6d18f356b6ae966d86c.webp",
       "pageFileSize": "147.55 GB",
       "datePublished": "2026-05-10T21:07:35+00:00",
-      "dateModified": "2026-12-05T20:28:45+00:00",
+      "dateModified": "2026-12-06T02:08:38+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -295855,8 +295855,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/9529-forza-horizon-6-free-download-v498592-all-dlc-online/|forza horizon 6 free download (v498.592 + all dlc + online)|Forza Horizon 6",
-      "checkedAt": "2026-12-05T21:12:26Z",
-      "lastAttemptAt": "2026-12-05T21:12:26Z"
+      "checkedAt": "2026-12-06T03:17:48Z",
+      "lastAttemptAt": "2026-12-06T03:17:48Z"
     },
     {
       "id": "zeigames-9527",
@@ -334024,7 +334024,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/f1-25.webp.91be519f36692368036e0729fb72f890.webp",
       "pageFileSize": "93.80 GB",
       "datePublished": "2026-04-08T11:52:01+00:00",
-      "dateModified": "2026-12-05T18:52:45+00:00",
+      "dateModified": "2026-12-06T02:14:27+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -334120,8 +334120,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/9098-f1-25-free-download-build-25251167-all-dlc/|f1 25 free download (build 25251167 + all dlc)|F1 25",
-      "checkedAt": "2026-12-05T19:23:21Z",
-      "lastAttemptAt": "2026-12-05T19:23:21Z"
+      "checkedAt": "2026-12-06T03:17:50Z",
+      "lastAttemptAt": "2026-12-06T03:17:50Z"
     },
     {
       "id": "zeigames-9097",
@@ -550723,7 +550723,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/travellers-rest.webp.db265ed1521afe98ff4245c97f73d654.webp",
       "pageFileSize": "603 MB",
       "datePublished": "2025-07-24T00:36:46+00:00",
-      "dateModified": "2025-12-23T09:35:38+00:00",
+      "dateModified": "2026-12-06T02:09:50+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -550779,8 +550779,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/4416-travellers-rest-free-download-v076190-online/|travellers rest free download (v0.7.6.19.0 + online)|Travellers Rest",
-      "checkedAt": "2026-12-06T00:04:54Z",
-      "lastAttemptAt": "2026-12-06T00:04:54Z"
+      "checkedAt": "2026-12-06T03:17:51Z",
+      "lastAttemptAt": "2026-12-06T03:17:51Z"
     },
     {
       "id": "zeigames-4415",
@@ -550877,7 +550877,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/wandering-sword.webp.23b8d6245262de5519dd407e2617f3dc.webp",
       "pageFileSize": "5.39 GB",
       "datePublished": "2025-07-24T00:31:40+00:00",
-      "dateModified": "2025-11-30T14:55:24+00:00",
+      "dateModified": "2026-12-06T02:10:19+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -550933,8 +550933,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/4414-wandering-sword-free-download-v12432-all-dlc/|wandering sword free download (v1.24.32 + all dlc)|Wandering Sword",
-      "checkedAt": "2026-12-06T01:43:41Z",
-      "lastAttemptAt": "2026-12-06T01:43:41Z"
+      "checkedAt": "2026-12-06T03:17:53Z",
+      "lastAttemptAt": "2026-12-06T03:17:53Z"
     },
     {
       "id": "zeigames-4413",

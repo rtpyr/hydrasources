@@ -1,6 +1,6 @@
 {
   "valid": true,
-  "scrapedAt": "2026-12-06T01:43:30Z",
+  "scrapedAt": "2026-12-06T03:17:40Z",
   "coverage": {
     "listed": 6789,
     "recorded": 6789,
@@ -9,8 +9,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 4,
-    "required": 4,
+    "scraped": 5,
+    "required": 5,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
