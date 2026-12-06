@@ -1,6 +1,6 @@
 {
   "valid": true,
-  "scrapedAt": "2026-12-05T21:12:16Z",
+  "scrapedAt": "2026-12-06T00:04:49Z",
   "coverage": {
     "listed": 6786,
     "recorded": 6786,
@@ -9,8 +9,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 4,
-    "required": 4,
+    "scraped": 2,
+    "required": 2,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -29288,12 +29288,9 @@
       },
       {
         "id": "zeigames-4416",
-        "title": "Travellers Rest (v0.7.6.12.0 + Online)",
+        "title": "Travellers Rest (v0.7.6.19.0 + Online)",
         "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: FileQ",
-          "unsupported hoster: Fileditch",
-          "inactive link: Datanodes"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -74631,16 +74628,16 @@
       "rootz": 2
     },
     "unsupportedLinksByHoster": {
-      "filesyard": 1093,
-      "fileditch": 3266,
-      "fileq": 4976,
-      "datavaults": 5911,
+      "filesyard": 1094,
+      "fileditch": 3265,
+      "fileq": 4975,
+      "datavaults": 5910,
       "cloudfam": 298,
       "vikingfile": 1,
       "akirabox": 2083,
       "transfer": 16,
       "rootz": 3
     },
-    "inactiveLinks": 12257
+    "inactiveLinks": 12255
   }
 }

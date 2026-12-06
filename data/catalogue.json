@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-05T21:12:16Z",
-  "finishedAt": "2026-12-05T21:12:28Z",
+  "scrapedAt": "2026-12-06T00:04:49Z",
+  "finishedAt": "2026-12-06T00:04:58Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6786,
   "scrapeLimit": 0,
-  "requestCount": 26,
+  "requestCount": 22,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 4,
-    "required": 4,
+    "scraped": 2,
+    "required": 2,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -818,7 +818,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_12/goobies-2.webp.96d70bbbd25c42748c09bb0e888ac3f4.webp",
       "pageFileSize": "490 MB",
       "datePublished": "2026-12-05T08:35:01+00:00",
-      "dateModified": "2026-12-05T08:35:01+00:00",
+      "dateModified": "2026-12-05T22:05:18+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -874,8 +874,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12793-goobies-2-free-download-v1031-online/|goobies 2 free download (v1.0.3.1 + online)|Goobies 2",
-      "checkedAt": "2026-12-05T10:20:04Z",
-      "lastAttemptAt": "2026-12-05T10:20:04Z"
+      "checkedAt": "2026-12-06T00:04:56Z",
+      "lastAttemptAt": "2026-12-06T00:04:56Z"
     },
     {
       "id": "zeigames-12792",
@@ -550477,12 +550477,12 @@
     {
       "id": "zeigames-4416",
       "topicId": 4416,
-      "topicUrl": "https://zeigames.com/topic/4416-travellers-rest-free-download-v076120-online/",
-      "topicTitle": "Travellers Rest Free Download (v0.7.6.12.0 + Online)",
+      "topicUrl": "https://zeigames.com/topic/4416-travellers-rest-free-download-v076190-online/",
+      "topicTitle": "Travellers Rest Free Download (v0.7.6.19.0 + Online)",
       "name": "Travellers Rest",
-      "versionLabel": "v0.7.6.12.0 + Online",
+      "versionLabel": "v0.7.6.19.0 + Online",
       "releaseName": "Travellers Rest",
-      "version": "v0.7.6.12.0 | Build 25184139",
+      "version": "v0.7.6.19.0 | Build 26345768",
       "releaseDate": "28 Jul, 2020",
       "publisher": "Isolated Games, IndieArk",
       "developer": "Isolated Games",
@@ -550490,7 +550490,7 @@
       "category": "RPG",
       "description": "Craft, farm, build and cook! In Travellers Rest you will have to use all the available tools to become the best tavern keeper in the realm. Create unique dishes and drinks to please your customers as you discover the world and its colorful characters. Take your establishment to the top in this exciting new adventure!\nExpand and manage your own fantasy tavern. Customize it with furniture and other decorative elements to improve your reputation. Do not stop until you have the tavern of your dreams!\nHundreds of customers are waiting to be tended to – serve them a nice mug of beer or kick them out if they start to bother the others! Earn mountains of gold and become the best tavern keeper in the land.\nDiscover new recipes and create unique dishes and drinks to please your customers. Of course, you will have to get your hands on the best products to keep them satisfied – craft hundreds of items and furniture to take your establishment to the highest level!\nThe realm is full of colorful characters and things to do. Take a couple of days off and explore to discover all that the realm has to offer – you are sure to find something useful for your tavern on your journeys!\nHave fun playing online in games of up to 4 players! Team up with your friends to explore the world, or set them to work at your tavern! (And you won't have to pay them any gold for it!)",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/travellers-rest.webp.db265ed1521afe98ff4245c97f73d654.webp",
-      "pageFileSize": "655 MB",
+      "pageFileSize": "603 MB",
       "datePublished": "2025-07-24T00:36:46+00:00",
       "dateModified": "2025-12-23T09:35:38+00:00",
       "otherLinks": [],
@@ -550501,29 +550501,15 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/wiu825wurygr/TravellersRest.v0.7.6.12.0.ZeiZavoGames.com.zip",
-                  "fileName": "TravellersRest.v0.7.6.12.0.ZeiZavoGames.com.zip",
-                  "fileSize": "655 MB",
+                  "url": "https://filesyard.com/f/rjFxc7ZbaT",
+                  "fileName": "TravellersRest.v0.7.6.19.0.ZeiRexaGames.com.rar",
+                  "fileSize": "603.5 MB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
-              "parts": [
-                {
-                  "url": "https://fileq.net/wjm10fl11ax9.html",
-                  "fileName": "TravellersRest.v0.7.6.12.0.ZeiZavoGames.com.zip",
-                  "fileSize": "655 MB",
-                  "label": null,
-                  "active": false,
                   "hydraHoster": null
                 }
               ]
@@ -550533,26 +550519,12 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/MsjIEC7HBY",
-                  "fileName": "TravellersRest.v0.7.6.12.0.ZeiZavoGames.com.zip",
-                  "fileSize": "655 MB",
+                  "url": "https://vikingfile.com/f/ZSViYiyXtV",
+                  "fileName": "TravellersRest.v0.7.6.19.0.ZeiRexaGames.com.rar",
+                  "fileSize": "603.5 MB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
-                }
-              ]
-            },
-            {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
-              "parts": [
-                {
-                  "url": "https://fileditchfiles.st/balpha17/0eb0a29696fc6bfa223a/TravellersRest.v0.7.6.12.0.ZeiZavoGames.com.zip",
-                  "fileName": "TravellersRest.v0.7.6.12.0.ZeiZavoGames.com.zip",
-                  "fileSize": "655 MB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
                 }
               ]
             },
@@ -550561,11 +550533,11 @@
               "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://datanodes.to/58o07xwxhxj6",
-                  "fileName": "TravellersRest.v0.7.6.12.0.ZeiZavoGames.com.zip",
-                  "fileSize": "655 MB",
+                  "url": "https://datanodes.to/1z38wcdg4ubq/TravellersRest.v0.7.6.19.0.ZeiRexaGames.com.rar",
+                  "fileName": "TravellersRest.v0.7.6.19.0.ZeiRexaGames.com.rar",
+                  "fileSize": "603.5 MB",
                   "label": null,
-                  "active": false,
+                  "active": true,
                   "hydraHoster": "Datanodes"
                 }
               ]
@@ -550575,9 +550547,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/4416-travellers-rest-free-download-v076120-online/|travellers rest free download (v0.7.6.12.0 + online)|Travellers Rest",
-      "checkedAt": "2026-12-05T09:14:12Z",
-      "lastAttemptAt": "2026-12-05T09:14:12Z"
+      "indexFingerprint": "https://zeigames.com/topic/4416-travellers-rest-free-download-v076190-online/|travellers rest free download (v0.7.6.19.0 + online)|Travellers Rest",
+      "checkedAt": "2026-12-06T00:04:54Z",
+      "lastAttemptAt": "2026-12-06T00:04:54Z"
     },
     {
       "id": "zeigames-4415",
