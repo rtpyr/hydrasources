@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-06T07:42:00Z",
-  "finishedAt": "2026-12-06T07:42:07Z",
+  "scrapedAt": "2026-12-06T09:15:44Z",
+  "finishedAt": "2026-12-06T09:15:53Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6789,
   "scrapeLimit": 0,
@@ -454309,7 +454309,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/conan-exiles-enhanced.webp.3e15145ffcd5efd359d48169060a55b0.webp",
       "pageFileSize": "54 GB",
       "datePublished": "2025-10-26T06:21:47+00:00",
-      "dateModified": "2026-12-04T11:04:32+00:00",
+      "dateModified": "2026-12-06T07:54:58+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -454365,8 +454365,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/6309-conan-exiles-enhanced-free-download-v320-all-dlc/|conan exiles enhanced free download (v3.2.0 + all dlc)|Conan Exiles Enhanced",
-      "checkedAt": "2026-12-06T06:18:21Z",
-      "lastAttemptAt": "2026-12-06T06:18:21Z"
+      "checkedAt": "2026-12-06T09:15:50Z",
+      "lastAttemptAt": "2026-12-06T09:15:50Z"
     },
     {
       "id": "zeigames-6308",
