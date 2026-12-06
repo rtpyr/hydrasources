@@ -1,6 +1,6 @@
 {
   "valid": true,
-  "scrapedAt": "2026-12-06T03:17:40Z",
+  "scrapedAt": "2026-12-06T06:18:15Z",
   "coverage": {
     "listed": 6789,
     "recorded": 6789,
@@ -9,8 +9,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 5,
-    "required": 5,
+    "scraped": 3,
+    "required": 3,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -24232,11 +24232,9 @@
       },
       {
         "id": "zeigames-6309",
-        "title": "Conan Exiles Enhanced (Build 24785316 + ALL DLC)",
+        "title": "Conan Exiles Enhanced (v3.2.0 + ALL DLC)",
         "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: Fileditch",
-          "inactive link: Datanodes"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -74648,16 +74646,16 @@
       "rootz": 2
     },
     "unsupportedLinksByHoster": {
-      "filesyard": 1098,
-      "fileditch": 3265,
+      "filesyard": 1099,
+      "fileditch": 3264,
       "fileq": 4974,
-      "datavaults": 5909,
+      "datavaults": 5908,
       "cloudfam": 298,
       "vikingfile": 1,
       "akirabox": 2083,
       "transfer": 16,
       "rootz": 3
     },
-    "inactiveLinks": 12254
+    "inactiveLinks": 12253
   }
 }

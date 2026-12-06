@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-06T03:17:40Z",
-  "finishedAt": "2026-12-06T03:17:54Z",
+  "scrapedAt": "2026-12-06T06:18:15Z",
+  "finishedAt": "2026-12-06T06:18:26Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6789,
   "scrapeLimit": 0,
-  "requestCount": 28,
+  "requestCount": 24,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -23,8 +23,8 @@
     "complete": true
   },
   "lastRun": {
-    "scraped": 5,
-    "required": 5,
+    "scraped": 3,
+    "required": 3,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -5606,7 +5606,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_12/mayday-airways.webp.9a06e2927b6417b4455e13ebbf9c3420.webp",
       "pageFileSize": "142 MB",
       "datePublished": "2026-12-01T19:10:25+00:00",
-      "dateModified": "2026-12-02T22:05:13+00:00",
+      "dateModified": "2026-12-06T04:04:31+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -5662,8 +5662,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12733-mayday-airways-free-download-build-27058145-online/|mayday airways free download (build 27058145 + online)|Mayday Airways",
-      "checkedAt": "2026-12-05T09:30:06Z",
-      "lastAttemptAt": "2026-12-05T09:30:06Z"
+      "checkedAt": "2026-12-06T06:18:23Z",
+      "lastAttemptAt": "2026-12-06T06:18:23Z"
     },
     {
       "id": "zeigames-12732",
@@ -367949,7 +367949,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/hatsune-miku-project-diva-mega-mix-plus.webp.f01723666761f50e65e7df7704787102.webp",
       "pageFileSize": "32.54 GB",
       "datePublished": "2026-02-18T20:46:24+00:00",
-      "dateModified": "2026-04-02T02:21:47+00:00",
+      "dateModified": "2026-12-06T04:04:45+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -368029,8 +368029,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/8634-hatsune-miku-project-diva-mega-mix-free-download-v104-all-dlc/|hatsune miku: project diva mega mix+ free download (v1.04 + all dlc)|Hatsune Miku: Project DIVA Mega Mix+",
-      "checkedAt": "2026-12-05T08:17:08Z",
-      "lastAttemptAt": "2026-12-05T08:17:08Z"
+      "checkedAt": "2026-12-06T06:18:25Z",
+      "lastAttemptAt": "2026-12-06T06:18:25Z"
     },
     {
       "id": "zeigames-8632",
@@ -454294,12 +454294,12 @@
     {
       "id": "zeigames-6309",
       "topicId": 6309,
-      "topicUrl": "https://zeigames.com/topic/6309-conan-exiles-enhanced-free-download-build-24785316-all-dlc/",
-      "topicTitle": "Conan Exiles Enhanced Free Download (Build 24785316 + ALL DLC)",
+      "topicUrl": "https://zeigames.com/topic/6309-conan-exiles-enhanced-free-download-v320-all-dlc/",
+      "topicTitle": "Conan Exiles Enhanced Free Download (v3.2.0 + ALL DLC)",
       "name": "Conan Exiles Enhanced",
-      "versionLabel": "Build 24785316 + ALL DLC",
+      "versionLabel": "v3.2.0 + ALL DLC",
       "releaseName": "Conan Exiles Enhanced",
-      "version": "v2.0.2 | Build 24785316",
+      "version": "v3.2.0 | Build 27040835",
       "releaseDate": "8 May, 2018",
       "publisher": "Funcom",
       "developer": "Funcom, Inflexion Games",
@@ -454307,7 +454307,7 @@
       "category": "Survival",
       "description": "Conan Exiles Enhanced is an Open World Survival game set in the mythical lands of Conan the Barbarian. In single-player, co-op, or persistent multiplayer, you must learn to survive the wilds of Hyboria before building your own home or even a shared city. Survive freezing cold temperatures, explore loot-filled dungeons, develop your character from scavenging survivor to mighty barbarian and powerful sorcerer, and fight to dominate your enemies in epic siege wars.\nConan Exiles Enhanced includes a free Unreal Engine 5 upgrade that offers enhanced visuals, improved performance, and a more integrated world.\nAfter Conan himself saves your life by cutting you down from the corpse tree, you must quickly learn to survive. Weather scouring sandstorms, shield yourself from intense temperatures and hunt animals for food and resources. Explore a vast and seamless world, from the burning desert in the south to the snow-capped mountains of the north.\nForge the legacy of your clan as you fight to reclaim and dominate the Exiled Lands. Use the powerful building system to create anything from a small home to entire cities piece by piece. Wage war using swords, sorcery, bows, and siege weapons, even taking control of giant avatars of the gods to crush the homes of your enemies in epic battles.",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/conan-exiles-enhanced.webp.3e15145ffcd5efd359d48169060a55b0.webp",
-      "pageFileSize": "55.82 GB",
+      "pageFileSize": "54 GB",
       "datePublished": "2025-10-26T06:21:47+00:00",
       "dateModified": "2026-12-04T11:04:32+00:00",
       "otherLinks": [],
@@ -454318,41 +454318,13 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/qoovgfum44a3/Conan.Exiles.ZeiGames.com.zip",
-                  "fileName": "Conan.Exiles.ZeiGames.com.zip",
-                  "fileSize": "55.8 GB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": null
-                }
-              ]
-            },
-            {
-              "hoster": "vikingfile",
-              "hosterName": "Vikingfile",
-              "parts": [
-                {
-                  "url": "https://vikingfile.com/f/Z7sIEgVsz9",
-                  "fileName": "Conan.Exiles.ZeiGames.com.zip",
-                  "fileSize": "55.8 GB",
-                  "label": null,
-                  "active": true,
-                  "hydraHoster": "VikingFile"
-                }
-              ]
-            },
-            {
-              "hoster": "fileditch",
-              "hosterName": "Fileditch",
-              "parts": [
-                {
-                  "url": "https://fileditchfiles.st/balpha5/82b7c1fd69d2bce7bccd/Conan.Exiles.ZeiGames.com.zip",
-                  "fileName": "Conan.Exiles.ZeiGames.com.zip",
-                  "fileSize": "55.8 GB",
+                  "url": "https://filesyard.com/f/9sg9Ma3qpz",
+                  "fileName": "Conan.Exiles.v3.2.0.ZeiRexaGames.com.rar",
+                  "fileSize": "54 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
@@ -454364,12 +454336,26 @@
               "hosterName": "Datanodes",
               "parts": [
                 {
-                  "url": "https://datanodes.to/gtm045bdtm5i/Conan.Exiles.ZeiGames.com.zip",
-                  "fileName": "Conan.Exiles.ZeiGames.com.zip",
-                  "fileSize": "55.8 GB",
+                  "url": "https://datanodes.to/eslnv9jkporw/Conan.Exiles.v3.2.0.ZeiRexaGames.com.rar",
+                  "fileName": "Conan.Exiles.v3.2.0.ZeiRexaGames.com.rar",
+                  "fileSize": "54 GB",
                   "label": null,
-                  "active": false,
+                  "active": true,
                   "hydraHoster": "Datanodes"
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/ywut2KAyoP",
+                  "fileName": "Conan.Exiles.v3.2.0.ZeiRexaGames.com.rar",
+                  "fileSize": "54 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
                 }
               ]
             }
@@ -454378,9 +454364,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/6309-conan-exiles-enhanced-free-download-build-24785316-all-dlc/|conan exiles enhanced free download (build 24785316 + all dlc)|Conan Exiles Enhanced",
-      "checkedAt": "2026-12-05T08:44:45Z",
-      "lastAttemptAt": "2026-12-05T08:44:45Z"
+      "indexFingerprint": "https://zeigames.com/topic/6309-conan-exiles-enhanced-free-download-v320-all-dlc/|conan exiles enhanced free download (v3.2.0 + all dlc)|Conan Exiles Enhanced",
+      "checkedAt": "2026-12-06T06:18:21Z",
+      "lastAttemptAt": "2026-12-06T06:18:21Z"
     },
     {
       "id": "zeigames-6308",
