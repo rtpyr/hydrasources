@@ -1,16 +1,16 @@
 {
   "valid": true,
-  "scrapedAt": "2026-12-06T00:04:49Z",
+  "scrapedAt": "2026-12-06T01:43:30Z",
   "coverage": {
-    "listed": 6786,
-    "recorded": 6786,
+    "listed": 6789,
+    "recorded": 6789,
     "pending": 0,
     "failingTopics": 3,
     "complete": true
   },
   "lastRun": {
-    "scraped": 2,
-    "required": 2,
+    "scraped": 4,
+    "required": 4,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
@@ -25,17 +25,38 @@
   "validation": {
     "valid": true,
     "errors": [],
-    "downloadCount": 3676,
-    "validUniqueCount": 3676,
+    "downloadCount": 3679,
+    "validUniqueCount": 3679,
     "minimumRequired": 30,
     "invalidDownloads": [],
     "duplicateDownloads": []
   },
   "conversion": {
-    "catalogueRecords": 6786,
-    "emitted": 3676,
+    "catalogueRecords": 6789,
+    "emitted": 3679,
     "rejected": 3110,
     "emittedRecords": [
+      {
+        "id": "zeigames-12806",
+        "title": "Summa Expeditionis (v1.1.2)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12805",
+        "title": "Scawy Game (Build 26957018 + Supporter Pack DLC)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
+      {
+        "id": "zeigames-12804",
+        "title": "Voxel Playground (Build 26555555)",
+        "notes": [
+          "unsupported hoster: Filesyard"
+        ]
+      },
       {
         "id": "zeigames-12803",
         "title": "Toads of the Bayou (v20.51)",
@@ -29303,10 +29324,9 @@
       },
       {
         "id": "zeigames-4414",
-        "title": "Wandering Sword (v1.24.24 + ALL DLC)",
+        "title": "Wandering Sword (v1.24.32 + ALL DLC)",
         "notes": [
-          "unsupported hoster: Datavaults",
-          "unsupported hoster: FileQ"
+          "unsupported hoster: Filesyard"
         ]
       },
       {
@@ -74131,7 +74151,7 @@
     ]
   },
   "catalogueAudit": {
-    "records": 6786,
+    "records": 6789,
     "missingFields": {
       "versionLabel": [
         "zeigames-11093",
@@ -74622,22 +74642,22 @@
       ]
     },
     "supportedLinksByHoster": {
-      "vikingfile": 6668,
-      "datanodes": 1366,
+      "datanodes": 1370,
+      "vikingfile": 6671,
       "filekeeper": 1066,
       "rootz": 2
     },
     "unsupportedLinksByHoster": {
-      "filesyard": 1094,
+      "filesyard": 1098,
       "fileditch": 3265,
-      "fileq": 4975,
-      "datavaults": 5910,
+      "fileq": 4974,
+      "datavaults": 5909,
       "cloudfam": 298,
       "vikingfile": 1,
       "akirabox": 2083,
       "transfer": 16,
       "rootz": 3
     },
-    "inactiveLinks": 12255
+    "inactiveLinks": 12254
   }
 }

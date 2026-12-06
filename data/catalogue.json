@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-06T00:04:49Z",
-  "finishedAt": "2026-12-06T00:04:58Z",
+  "scrapedAt": "2026-12-06T01:43:30Z",
+  "finishedAt": "2026-12-06T01:43:43Z",
   "indexUrl": "https://zeigames.com/all-games/",
-  "indexTopicCount": 6786,
+  "indexTopicCount": 6789,
   "scrapeLimit": 0,
-  "requestCount": 22,
+  "requestCount": 26,
   "hosterPolicy": {
     "checked": "2026-12-05",
     "docs_url": "https://hydralauncher.gg/docs/download-sources",
@@ -16,20 +16,251 @@
     "hydra_commit": "1582ab8490bf43945539c292f5cb305cb7e67f20"
   },
   "coverage": {
-    "listed": 6786,
-    "recorded": 6786,
+    "listed": 6789,
+    "recorded": 6789,
     "pending": 0,
     "failingTopics": 3,
     "complete": true
   },
   "lastRun": {
-    "scraped": 2,
-    "required": 2,
+    "scraped": 4,
+    "required": 4,
     "refreshPlanned": 0,
     "removed": [],
     "stoppedEarly": null
   },
   "games": [
+    {
+      "id": "zeigames-12806",
+      "topicId": 12806,
+      "topicUrl": "https://zeigames.com/topic/12806-summa-expeditionis-free-download-v112/",
+      "topicTitle": "Summa Expeditionis Free Download (v1.1.2)",
+      "name": "Summa Expeditionis",
+      "versionLabel": "v1.1.2",
+      "releaseName": "Summa Expeditionis",
+      "version": "v1.1.2 | Build 27153305",
+      "releaseDate": "6 May, 2026",
+      "publisher": "Megalevel",
+      "developer": "Lobico Games",
+      "basedOn": "CSF & Goldberg",
+      "category": "Simulation",
+      "description": "Establish Rome’s frontier in untamed barbarian territory. Build a legionary camp, command your soldiers, and carve a Roman stronghold out of the wilderness.\nYou are a Roman legionary sent to the edge of the Empire. In the wild north of Hispania, far from the safety of Rome, your mission is simple: establish a foothold, secure the territory, and survive whatever the frontier throws at you.\nStart with a small expedition camp and transform it into a thriving Roman stronghold. Gather resources, construct fortifications, recruit and manage your soldiers, and lead your people through a harsh and unpredictable land. As your influence grows, so will your responsibilities... and your path from common legionary to respected centurion.\nBUILD A ROMAN CAMP\nConstruct barracks, workshops, and defenses to turn a small expedition into a thriving frontier camp.\nCOMMAND YOUR LEGIONARIES\nAssign soldiers to gather resources, craft equipment, and defend your settlement.\nSURVIVE THE FRONTIER\nFace hostile tribes, harsh conditions, and the dangers of unexplored lands.\nRISE THROUGH THE RANKS\nGrow from a lone legionary into a respected commander of Rome’s expedition.",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/summa-expeditionis.webp.ef8a166e7912f120d3369722e1b99693.webp",
+      "pageFileSize": "2.13 GB",
+      "datePublished": "2026-12-06T01:12:55+00:00",
+      "dateModified": "2026-12-06T01:12:55+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/az9gw8om",
+          "title": "Summa Expeditionis",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/zGvStpzn78",
+                  "fileName": "Summa.Expeditionis.v1.1.2.ZeiRexaGames.com.rar",
+                  "fileSize": "2.1 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/jrb0lryiv4kw/Summa.Expeditionis.v1.1.2.ZeiRexaGames.com.rar",
+                  "fileName": "Summa.Expeditionis.v1.1.2.ZeiRexaGames.com.rar",
+                  "fileSize": "2.1 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/GYUHrbe0uu",
+                  "fileName": "Summa.Expeditionis.v1.1.2.ZeiRexaGames.com.rar",
+                  "fileSize": "2.1 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12806-summa-expeditionis-free-download-v112/|summa expeditionis free download (v1.1.2)|Summa Expeditionis",
+      "checkedAt": "2026-12-06T01:43:36Z",
+      "lastAttemptAt": "2026-12-06T01:43:36Z"
+    },
+    {
+      "id": "zeigames-12805",
+      "topicId": 12805,
+      "topicUrl": "https://zeigames.com/topic/12805-scawy-game-free-download-build-26957018-supporter-pack-dlc/",
+      "topicTitle": "Scawy Game Free Download (Build 26957018 + Supporter Pack DLC)",
+      "name": "Scawy Game",
+      "versionLabel": "Build 26957018 + Supporter Pack DLC",
+      "releaseName": "Scawy Game",
+      "version": "Build 26957018",
+      "releaseDate": "12 Nov, 2026",
+      "publisher": "Swytapp Games",
+      "developer": "Swytapp Games",
+      "basedOn": "CSF & Goldberg",
+      "category": "Horror",
+      "description": "Scawy Game is an absurd first-person parody horror game about Kenguin Sting, a failed horror writer who buys a cheap asset house in the middle of nowhere to write his next book.\nHe arrives with his daughter and dog. The house seems cheap, suspiciously familiar , and almost normal. It comes with one simple responsibility.\nSurvive 4 days and 4 nights in the house, feed the cats, unlock bizarre skills, and try to defeat the entity hiding inside.\nONE SIMPLE TASK: FEED THE CATS\nThe previous owner had only one request before she died: feed her three cats every day. Find them. Feed them. Try not to question why one of them is named CheMeowvara.\nWHAT YOU'LL ACTUALLY BE DOING\n- Explore a suspiciously normal home - Complete strange objectives - Squeeze an inflatable chicken to reduce panic - Unlock bizarre skills - Survive 4 days and 4 nights - Try to defeat the entity hiding inside the house ( there's always one)\nHORROR, HUMOR, SARCASM, AND PARODY\nWe like horror. We also like dumb jokes. Scawy Game combines both: sarcasm, parody, absurd situations, and scares that do not always work the way they should. Keep an open mind.",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/scawy-game.webp.3476e4895937febe96b44697bbea8aa1.webp",
+      "pageFileSize": "3.22 GB",
+      "datePublished": "2026-12-06T00:54:08+00:00",
+      "dateModified": "2026-12-06T00:54:08+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/pfdhjwzq",
+          "title": "Scawy Game",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/e7K4tmWNAp",
+                  "fileName": "Scawy.Game.ZeiRexaGames.com.rar",
+                  "fileSize": "3.2 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/fhyvi2z4e8ml/Scawy.Game.ZeiRexaGames.com.rar",
+                  "fileName": "Scawy.Game.ZeiRexaGames.com.rar",
+                  "fileSize": "3.2 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/r3TMXUUqEw",
+                  "fileName": "Scawy.Game.ZeiRexaGames.com.rar",
+                  "fileSize": "3.2 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12805-scawy-game-free-download-build-26957018-supporter-pack-dlc/|scawy game free download (build 26957018 + supporter pack dlc)|Scawy Game",
+      "checkedAt": "2026-12-06T01:43:38Z",
+      "lastAttemptAt": "2026-12-06T01:43:38Z"
+    },
+    {
+      "id": "zeigames-12804",
+      "topicId": 12804,
+      "topicUrl": "https://zeigames.com/topic/12804-voxel-playground-free-download-build-26555555/",
+      "topicTitle": "Voxel Playground Free Download (Build 26555555)",
+      "name": "Voxel Playground",
+      "versionLabel": "Build 26555555",
+      "releaseName": "Voxel Playground",
+      "version": "Build 26555555",
+      "releaseDate": "27 Oct, 2026",
+      "publisher": "Cydream",
+      "developer": "Cydream",
+      "basedOn": "CSF & Goldberg",
+      "category": "VR",
+      "description": "Voxel Playground is a fully destructible VR physics sandbox, you can enjoy the game without VR!\nSurvive the night\nCraft a base and hold off zombie waves, or fight guards, drones, and prison squads. Reloading is physical, and bodies break apart.\nSandbox\nSkip the scenario and use the sandbox. Spawn physics objects and change the rules when you just want to smash the room.",
+      "coverImage": "https://zeigames.com/uploads/monthly_2026_12/voxel-playground.webp.5fd0f9f32f5be6170279d91bcba15293.webp",
+      "pageFileSize": "464 MB",
+      "datePublished": "2026-12-06T00:46:29+00:00",
+      "dateModified": "2026-12-06T00:46:29+00:00",
+      "otherLinks": [],
+      "containers": [
+        {
+          "url": "https://zeilink.net/c/y57ecdk8",
+          "title": "Voxel Playground",
+          "error": null,
+          "mirrors": [
+            {
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
+              "parts": [
+                {
+                  "url": "https://filesyard.com/f/c9DkeUA9PF",
+                  "fileName": "Voxel.Playground.ZeiRexaGames.com.rar",
+                  "fileSize": "464 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/86q9ihms1s30/Voxel.Playground.ZeiRexaGames.com.rar",
+                  "fileName": "Voxel.Playground.ZeiRexaGames.com.rar",
+                  "fileSize": "464 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
+                }
+              ]
+            },
+            {
+              "hoster": "vikingfile",
+              "hosterName": "Vikingfile",
+              "parts": [
+                {
+                  "url": "https://vikingfile.com/f/AkfZBSLmTN",
+                  "fileName": "Voxel.Playground.ZeiRexaGames.com.rar",
+                  "fileSize": "464 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "VikingFile"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scrapeErrors": [],
+      "attempts": 0,
+      "indexFingerprint": "https://zeigames.com/topic/12804-voxel-playground-free-download-build-26555555/|voxel playground free download (build 26555555)|Voxel Playground",
+      "checkedAt": "2026-12-06T01:43:40Z",
+      "lastAttemptAt": "2026-12-06T01:43:40Z"
+    },
     {
       "id": "zeigames-12803",
       "topicId": 12803,
@@ -550631,12 +550862,12 @@
     {
       "id": "zeigames-4414",
       "topicId": 4414,
-      "topicUrl": "https://zeigames.com/topic/4414-wandering-sword-free-download-v12424-all-dlc/",
-      "topicTitle": "Wandering Sword Free Download (v1.24.24 + ALL DLC)",
+      "topicUrl": "https://zeigames.com/topic/4414-wandering-sword-free-download-v12432-all-dlc/",
+      "topicTitle": "Wandering Sword Free Download (v1.24.32 + ALL DLC)",
       "name": "Wandering Sword",
-      "versionLabel": "v1.24.24 + ALL DLC",
+      "versionLabel": "v1.24.32 + ALL DLC",
       "releaseName": "Wandering Sword",
-      "version": "v1.24.24 | Build 18938539",
+      "version": "v1.24.32 | Build 21798996",
       "releaseDate": "14 Sep, 2023",
       "publisher": "Spiral Up Games",
       "developer": "The Swordman Studio",
@@ -550644,7 +550875,7 @@
       "category": "RPG",
       "description": "Journey through over 75 breathtaking locations across 5 diverse regions, each echoing the richness and allure of ancient China's tradition and landscape. Explore a world filled with bustling ancient Chinese towns, scenic mountains, picturesque rivers, dangerous lairs, treacherous terrains and more!\nUtilizing Unreal Engine 4, Wandering Sword portrays a captivating blend of traditional pixel art graphics seamlessly layered onto immersive 3D landscapes. Drawing upon the charm of classic pixel-based martial arts games, the game infuses modern visual effects to elevate every moment in its Wuxia world.\nWandering Sword introduces an innovative combat system that operates on a tiled board and offers players the flexibility to switch between turn-based and real-time mode. This dual mode approach caters to both traditional RPG players who prefer a slower pace and those who enjoy real-time action that demands quick reflexes.\nWandering Sword brings to life a diverse array of martial arts moves and weaponry. As you traverse the land, you'll unravel hundreds of martial arts techniques and weapon styles. Cultivate your energy through meridian points, gain expertise in both external and internal forms, and achieve true mastery of martial prowess.",
       "coverImage": "https://zeigames.com/uploads/monthly_2026_08/wandering-sword.webp.23b8d6245262de5519dd407e2617f3dc.webp",
-      "pageFileSize": "5.38 GB",
+      "pageFileSize": "5.39 GB",
       "datePublished": "2025-07-24T00:31:40+00:00",
       "dateModified": "2025-11-30T14:55:24+00:00",
       "otherLinks": [],
@@ -550655,16 +550886,30 @@
           "error": null,
           "mirrors": [
             {
-              "hoster": "datavaults",
-              "hosterName": "Datavaults",
+              "hoster": "filesyard",
+              "hosterName": "Filesyard",
               "parts": [
                 {
-                  "url": "https://datavaults.co/kbz2j22tmcwr",
-                  "fileName": "Wandering Sword v1.24.24 RexaGames.com.rar",
+                  "url": "https://filesyard.com/f/fkbDhWb2FA",
+                  "fileName": "Wandering.Sword.ZeiRexaGames.com.rar",
                   "fileSize": "5.4 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": null
+                }
+              ]
+            },
+            {
+              "hoster": "datanodes",
+              "hosterName": "Datanodes",
+              "parts": [
+                {
+                  "url": "https://datanodes.to/5b4lb6npzp5q/Wandering.Sword.ZeiRexaGames.com.rar",
+                  "fileName": "Wandering.Sword.ZeiRexaGames.com.rar",
+                  "fileSize": "5.4 GB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": "Datanodes"
                 }
               ]
             },
@@ -550673,26 +550918,12 @@
               "hosterName": "Vikingfile",
               "parts": [
                 {
-                  "url": "https://vikingfile.com/f/xhXEL9IF8m",
-                  "fileName": "Wandering Sword v1.24.24 RexaGames.com.rar",
+                  "url": "https://vikingfile.com/f/7QaKOha7YX",
+                  "fileName": "Wandering.Sword.ZeiRexaGames.com.rar",
                   "fileSize": "5.4 GB",
                   "label": null,
                   "active": true,
                   "hydraHoster": "VikingFile"
-                }
-              ]
-            },
-            {
-              "hoster": "fileq",
-              "hosterName": "FileQ",
-              "parts": [
-                {
-                  "url": "https://fileq.net/kpfnr1ktofr6",
-                  "fileName": "Wandering Sword v1.24.24 RexaGames.com.rar",
-                  "fileSize": "5.4 GB",
-                  "label": null,
-                  "active": false,
-                  "hydraHoster": null
                 }
               ]
             }
@@ -550701,9 +550932,9 @@
       ],
       "scrapeErrors": [],
       "attempts": 0,
-      "indexFingerprint": "https://zeigames.com/topic/4414-wandering-sword-free-download-v12424-all-dlc/|wandering sword free download (v1.24.24 + all dlc)|Wandering Sword",
-      "checkedAt": "2026-12-05T09:14:15Z",
-      "lastAttemptAt": "2026-12-05T09:14:15Z"
+      "indexFingerprint": "https://zeigames.com/topic/4414-wandering-sword-free-download-v12432-all-dlc/|wandering sword free download (v1.24.32 + all dlc)|Wandering Sword",
+      "checkedAt": "2026-12-06T01:43:41Z",
+      "lastAttemptAt": "2026-12-06T01:43:41Z"
     },
     {
       "id": "zeigames-4413",
