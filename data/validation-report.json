@@ -1,6 +1,6 @@
 {
   "valid": true,
-  "scrapedAt": "2026-12-06T09:15:44Z",
+  "scrapedAt": "2026-12-06T12:10:36Z",
   "coverage": {
     "listed": 6789,
     "recorded": 6789,
@@ -74646,7 +74646,7 @@
       "rootz": 2
     },
     "unsupportedLinksByHoster": {
-      "filesyard": 1099,
+      "filesyard": 1100,
       "fileditch": 3264,
       "fileq": 4974,
       "datavaults": 5908,

@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "source": "ZeiGames",
   "generator": "hydra_sources 1.0.0",
-  "scrapedAt": "2026-12-06T09:15:44Z",
-  "finishedAt": "2026-12-06T09:15:53Z",
+  "scrapedAt": "2026-12-06T12:10:36Z",
+  "finishedAt": "2026-12-06T12:10:45Z",
   "indexUrl": "https://zeigames.com/all-games/",
   "indexTopicCount": 6789,
   "scrapeLimit": 0,
@@ -23365,7 +23365,7 @@
       "coverImage": "https://zeigames.com/uploads/monthly_2026_11/The-Legend-of-Zelda-Ocarina-of-Time-header.webp.5d8431301d80136eebf99797838de467.webp",
       "pageFileSize": "26.31 GB",
       "datePublished": "2026-11-12T22:55:26+00:00",
-      "dateModified": "2026-12-05T02:07:40+00:00",
+      "dateModified": "2026-12-06T10:08:33+00:00",
       "otherLinks": [],
       "containers": [
         {
@@ -23384,6 +23384,14 @@
                   "label": null,
                   "active": true,
                   "hydraHoster": null
+                },
+                {
+                  "url": "https://filesyard.com/f/Kvuxww2Vv5",
+                  "fileName": "LongshotLauncher-v1.0.0-rc.9-windows-x64-portable.rar",
+                  "fileSize": "34.1 MB",
+                  "label": null,
+                  "active": true,
+                  "hydraHoster": null
                 }
               ]
             },
@@ -23397,7 +23405,7 @@
                   "fileSize": "26.3 GB",
                   "label": null,
                   "active": true,
-                  "hydraHoster": null
+                  "hydraHoster": "FileKeeper"
                 }
               ]
             },
@@ -23421,8 +23429,8 @@
       "scrapeErrors": [],
       "attempts": 0,
       "indexFingerprint": "https://zeigames.com/topic/12508-the-legend-of-zelda-ocarina-of-time-remake-free-download-recomp/|the legend of zelda: ocarina of time remake free download (recomp)|The Legend of Zelda: Ocarina of Time Remake",
-      "checkedAt": "2026-12-05T09:35:35Z",
-      "lastAttemptAt": "2026-12-05T09:35:35Z"
+      "checkedAt": "2026-12-06T12:10:43Z",
+      "lastAttemptAt": "2026-12-06T12:10:43Z"
     },
     {
       "id": "zeigames-12507",
